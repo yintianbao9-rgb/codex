@@ -4,7 +4,7 @@
     "title": "Codex Changelog",
     "url": "https://developers.openai.com/codex/changelog",
     "type": "official",
-    "fetched_at": "20261204T005855Z",
+    "fetched_at": "20261205T073230Z",
     "status": 200,
     "error": null,
     "page_title": "ChatGPT & Codex changelog | ChatGPT Learn",
@@ -27,11 +27,11 @@
       },
       {
         "keyword": "automation",
-        "excerpt": "gents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
+        "excerpt": "Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
       },
       {
         "keyword": "automations",
-        "excerpt": "gents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
+        "excerpt": "Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
       },
       {
         "keyword": "browser",
@@ -63,7 +63,7 @@
       },
       {
         "keyword": "memory",
-        "excerpt": "erview Create a site Data and connections Publish and share Manage a site Usage and cost dots Meet dots Getting started Messaging Tasks and memory Computers and apps Controls ChatGPT Space Overview Getting started Pages Work with agents Collaboration Reference Commands Slash commands Settings Troubleshooting Overview Customization Overview Memories Computer History Config file Config Basics Advanced Config Config Ref"
+        "excerpt": "CSAM classifier Overview Agents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Fun"
       },
       {
         "keyword": "model",
@@ -75,15 +75,15 @@
       },
       {
         "keyword": "developer",
-        "excerpt": "on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and support for builders Overview Features Configuration Developers Security Administration Use Cases Resources Search the"
+        "excerpt": "on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models API playground Try the APIs and explore the code behind each example Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and support for builders Overview Features Configurat"
       },
       {
         "keyword": "Claude",
-        "excerpt": "reference Conversion specs Restaurant reservation spec Get Quote spec Product checkout spec Guides UI guidelines Optimize Metadata Submit a Claude Code plugin Widget origin migration Security & Privacy Troubleshooting Resources Changelog Plugin guidelines MCP server review requirements Plugin UI reference Checkout API reference Home Quickstart Request a client ID Identity On your website In your ChatGPT plugin Accoun"
+        "excerpt": "reference Conversion specs Restaurant reservation spec Get Quote spec Product checkout spec Guides UI guidelines Optimize Metadata Submit a Claude Code plugin Widget origin migration Security & Privacy Troubleshooting Resources Changelog Plugin guidelines MCP server review requirements Plugin UI reference Checkout API reference Home Quickstart Request a client ID Identity On your website In your iOS or Android app In"
       },
       {
         "keyword": "workflow",
-        "excerpt": "Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models Learn Docs, videos, and demo apps f"
+        "excerpt": "Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models API playground Try the APIs and exp"
       },
       {
         "keyword": "computer use",
@@ -95,21 +95,21 @@
       },
       {
         "keyword": "config",
-        "excerpt": "I models Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and support for builders Overview Features Configuration Developers Security Administration Use Cases Resources Search the docs Search docs Suggested responses create reasoning_effort realtime prompt caching Primary navigation API ChatGPT Docs Use cases Training Resources Resources Search docs Suggested responses create r"
+        "excerpt": "example Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and support for builders Overview Features Configuration Developers Security Administration Use Cases Resources Search the docs Search docs Suggested responses create reasoning_effort realtime prompt caching Primary navigation API ChatGPT Docs Use cases Training Resources Resources Search docs Suggested responses create r"
       },
       {
         "keyword": "authentication",
-        "excerpt": "& Budgets Targeting Product Feeds Hotel Feeds (limited beta) Conversion Tracking Reporting Troubleshooting Account Management API Reference Authentication Ad Account Audit Logs Campaigns Ad Groups Ads Insights Files Conversion Setup Home Get started Trigger workspace agent runs Authenticate with Workspace Agent access tokens Overview Features Configuration Developers Security Administration Use Cases Resources Docs O"
+        "excerpt": "ets Hotel Feeds (limited beta) Conversion Tracking Reporting Insights queries Troubleshooting Account Management API Reference Introduction Authentication Home Get started Trigger workspace agent runs Authenticate with Workspace Agent access tokens Overview Features Configuration Developers Security Administration Use Cases Resources Docs Overview Home Get started Quickstart Use ChatGPT Get started with Work Meet dot"
       }
     ],
-    "text_sample": "ChatGPT & Codex changelog | ChatGPT Learn For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. ChatGPT API Dashboard Try ChatGPT Language Loading languages… Theme Theme Home API Overview Get started with the OpenAI API Models Explore models and compare capabilities Agents Build persistent agents on hosted infrastructure Tools Connect models to tools and data Audio & voice Build speech and realtime voice experiences Production Deploy and scale your API integrations Training Build practical skills with guided API training API reference Explore endpoints, parameters, and responses ChatGPT Plugins Extend ChatGPT and Codex Sign in with ChatGPT Apps powered by your user's ChatGPT plan Commerce Build commerce flows in ChatGPT Agent Access Allow verified ChatGPT browser visits to your website Ads Publish and measure ads in ChatGPT Workspace Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models Learn Docs, videos, and demo apps for building with OpenAI Community Programs, me"
+    "text_sample": "ChatGPT & Codex changelog | ChatGPT Learn For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. ChatGPT API Dashboard Try ChatGPT Language Loading languages… Theme Theme Home API Overview Get started with the OpenAI API Models Explore models and compare capabilities Agents Build persistent agents on hosted infrastructure Tools Connect models to tools and data Audio & voice Build speech and realtime voice experiences Production Deploy and scale your API integrations Training Build practical skills with guided API training API reference Explore endpoints, parameters, and responses ChatGPT Plugins Extend ChatGPT and Codex Sign in with ChatGPT Apps powered by your user's ChatGPT plan Commerce Build commerce flows in ChatGPT Agent Access Allow verified ChatGPT browser visits to your website Ads Publish and measure ads in ChatGPT Workspace Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models API playground Try the APIs and explore the code behind each example Learn Docs, "
   },
   {
     "id": "codex_app",
     "title": "Codex App",
     "url": "https://developers.openai.com/codex/app",
     "type": "official",
-    "fetched_at": "20261204T005855Z",
+    "fetched_at": "20261205T073230Z",
     "status": 200,
     "error": null,
     "page_title": "ChatGPT desktop app | ChatGPT Learn",
@@ -132,11 +132,11 @@
       },
       {
         "keyword": "automation",
-        "excerpt": "gents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
+        "excerpt": "Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
       },
       {
         "keyword": "automations",
-        "excerpt": "gents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
+        "excerpt": "Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
       },
       {
         "keyword": "browser",
@@ -168,7 +168,7 @@
       },
       {
         "keyword": "memory",
-        "excerpt": "erview Create a site Data and connections Publish and share Manage a site Usage and cost dots Meet dots Getting started Messaging Tasks and memory Computers and apps Controls ChatGPT Space Overview Getting started Pages Work with agents Collaboration Reference Commands Slash commands Settings Troubleshooting Overview Customization Overview Memories Computer History Config file Config Basics Advanced Config Config Ref"
+        "excerpt": "CSAM classifier Overview Agents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Fun"
       },
       {
         "keyword": "model",
@@ -180,15 +180,15 @@
       },
       {
         "keyword": "developer",
-        "excerpt": "on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and support for builders Overview Features Configuration Developers Security Administration Use Cases Resources Search the"
+        "excerpt": "on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models API playground Try the APIs and explore the code behind each example Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and support for builders Overview Features Configurat"
       },
       {
         "keyword": "Claude",
-        "excerpt": "reference Conversion specs Restaurant reservation spec Get Quote spec Product checkout spec Guides UI guidelines Optimize Metadata Submit a Claude Code plugin Widget origin migration Security & Privacy Troubleshooting Resources Changelog Plugin guidelines MCP server review requirements Plugin UI reference Checkout API reference Home Quickstart Request a client ID Identity On your website In your ChatGPT plugin Accoun"
+        "excerpt": "reference Conversion specs Restaurant reservation spec Get Quote spec Product checkout spec Guides UI guidelines Optimize Metadata Submit a Claude Code plugin Widget origin migration Security & Privacy Troubleshooting Resources Changelog Plugin guidelines MCP server review requirements Plugin UI reference Checkout API reference Home Quickstart Request a client ID Identity On your website In your iOS or Android app In"
       },
       {
         "keyword": "workflow",
-        "excerpt": "Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models Learn Docs, videos, and demo apps f"
+        "excerpt": "Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models API playground Try the APIs and exp"
       },
       {
         "keyword": "computer use",
@@ -200,21 +200,21 @@
       },
       {
         "keyword": "config",
-        "excerpt": "I models Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and support for builders Overview Features Configuration Developers Security Administration Use Cases Resources Search the docs Search docs Suggested responses create reasoning_effort realtime prompt caching Primary navigation API ChatGPT Docs Use cases Training Resources Resources Search docs Suggested responses create r"
+        "excerpt": "example Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and support for builders Overview Features Configuration Developers Security Administration Use Cases Resources Search the docs Search docs Suggested responses create reasoning_effort realtime prompt caching Primary navigation API ChatGPT Docs Use cases Training Resources Resources Search docs Suggested responses create r"
       },
       {
         "keyword": "authentication",
-        "excerpt": "& Budgets Targeting Product Feeds Hotel Feeds (limited beta) Conversion Tracking Reporting Troubleshooting Account Management API Reference Authentication Ad Account Audit Logs Campaigns Ad Groups Ads Insights Files Conversion Setup Home Get started Trigger workspace agent runs Authenticate with Workspace Agent access tokens Overview Features Configuration Developers Security Administration Use Cases Resources Docs O"
+        "excerpt": "ets Hotel Feeds (limited beta) Conversion Tracking Reporting Insights queries Troubleshooting Account Management API Reference Introduction Authentication Home Get started Trigger workspace agent runs Authenticate with Workspace Agent access tokens Overview Features Configuration Developers Security Administration Use Cases Resources Docs Overview Home Get started Quickstart Use ChatGPT Get started with Work Meet dot"
       }
     ],
-    "text_sample": "ChatGPT desktop app | ChatGPT Learn For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. ChatGPT API Dashboard Try ChatGPT Language Loading languages… Theme Theme Home API Overview Get started with the OpenAI API Models Explore models and compare capabilities Agents Build persistent agents on hosted infrastructure Tools Connect models to tools and data Audio & voice Build speech and realtime voice experiences Production Deploy and scale your API integrations Training Build practical skills with guided API training API reference Explore endpoints, parameters, and responses ChatGPT Plugins Extend ChatGPT and Codex Sign in with ChatGPT Apps powered by your user's ChatGPT plan Commerce Build commerce flows in ChatGPT Agent Access Allow verified ChatGPT browser visits to your website Ads Publish and measure ads in ChatGPT Workspace Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups,"
+    "text_sample": "ChatGPT desktop app | ChatGPT Learn For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. ChatGPT API Dashboard Try ChatGPT Language Loading languages… Theme Theme Home API Overview Get started with the OpenAI API Models Explore models and compare capabilities Agents Build persistent agents on hosted infrastructure Tools Connect models to tools and data Audio & voice Build speech and realtime voice experiences Production Deploy and scale your API integrations Training Build practical skills with guided API training API reference Explore endpoints, parameters, and responses ChatGPT Plugins Extend ChatGPT and Codex Sign in with ChatGPT Apps powered by your user's ChatGPT plan Commerce Build commerce flows in ChatGPT Agent Access Allow verified ChatGPT browser visits to your website Ads Publish and measure ads in ChatGPT Workspace Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models API playground Try the APIs and explore the code behind each example Learn Docs, videos"
   },
   {
     "id": "codex_cli",
     "title": "Codex CLI",
     "url": "https://developers.openai.com/codex/cli",
     "type": "official",
-    "fetched_at": "20261204T005855Z",
+    "fetched_at": "20261205T073230Z",
     "status": 200,
     "error": null,
     "page_title": "Codex CLI | ChatGPT Learn",
@@ -237,11 +237,11 @@
       },
       {
         "keyword": "automation",
-        "excerpt": "gents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
+        "excerpt": "Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
       },
       {
         "keyword": "automations",
-        "excerpt": "gents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
+        "excerpt": "Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
       },
       {
         "keyword": "browser",
@@ -273,7 +273,7 @@
       },
       {
         "keyword": "memory",
-        "excerpt": "erview Create a site Data and connections Publish and share Manage a site Usage and cost dots Meet dots Getting started Messaging Tasks and memory Computers and apps Controls ChatGPT Space Overview Getting started Pages Work with agents Collaboration Reference Commands Slash commands Settings Troubleshooting Overview Customization Overview Memories Computer History Config file Config Basics Advanced Config Config Ref"
+        "excerpt": "CSAM classifier Overview Agents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Fun"
       },
       {
         "keyword": "model",
@@ -285,15 +285,15 @@
       },
       {
         "keyword": "developer",
-        "excerpt": "on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and support for builders Overview Features Configuration Developers Security Administration Use Cases Resources Search the"
+        "excerpt": "on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models API playground Try the APIs and explore the code behind each example Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and support for builders Overview Features Configurat"
       },
       {
         "keyword": "Claude",
-        "excerpt": "reference Conversion specs Restaurant reservation spec Get Quote spec Product checkout spec Guides UI guidelines Optimize Metadata Submit a Claude Code plugin Widget origin migration Security & Privacy Troubleshooting Resources Changelog Plugin guidelines MCP server review requirements Plugin UI reference Checkout API reference Home Quickstart Request a client ID Identity On your website In your ChatGPT plugin Accoun"
+        "excerpt": "reference Conversion specs Restaurant reservation spec Get Quote spec Product checkout spec Guides UI guidelines Optimize Metadata Submit a Claude Code plugin Widget origin migration Security & Privacy Troubleshooting Resources Changelog Plugin guidelines MCP server review requirements Plugin UI reference Checkout API reference Home Quickstart Request a client ID Identity On your website In your iOS or Android app In"
       },
       {
         "keyword": "workflow",
-        "excerpt": "Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models Learn Docs, videos, and demo apps f"
+        "excerpt": "Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models API playground Try the APIs and exp"
       },
       {
         "keyword": "computer use",
@@ -305,21 +305,21 @@
       },
       {
         "keyword": "config",
-        "excerpt": "I models Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and support for builders Overview Features Configuration Developers Security Administration Use Cases Resources Search the docs Search docs Suggested responses create reasoning_effort realtime prompt caching Primary navigation API ChatGPT Docs Use cases Training Resources Resources Search docs Suggested responses create r"
+        "excerpt": "example Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and support for builders Overview Features Configuration Developers Security Administration Use Cases Resources Search the docs Search docs Suggested responses create reasoning_effort realtime prompt caching Primary navigation API ChatGPT Docs Use cases Training Resources Resources Search docs Suggested responses create r"
       },
       {
         "keyword": "authentication",
-        "excerpt": "& Budgets Targeting Product Feeds Hotel Feeds (limited beta) Conversion Tracking Reporting Troubleshooting Account Management API Reference Authentication Ad Account Audit Logs Campaigns Ad Groups Ads Insights Files Conversion Setup Home Get started Trigger workspace agent runs Authenticate with Workspace Agent access tokens Overview Features Configuration Developers Security Administration Use Cases Resources Docs O"
+        "excerpt": "ets Hotel Feeds (limited beta) Conversion Tracking Reporting Insights queries Troubleshooting Account Management API Reference Introduction Authentication Home Get started Trigger workspace agent runs Authenticate with Workspace Agent access tokens Overview Features Configuration Developers Security Administration Use Cases Resources Docs Overview Home Get started Quickstart Use ChatGPT Get started with Work Meet dot"
       }
     ],
-    "text_sample": "Codex CLI | ChatGPT Learn For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. ChatGPT API Dashboard Try ChatGPT Language Loading languages… Theme Theme Home API Overview Get started with the OpenAI API Models Explore models and compare capabilities Agents Build persistent agents on hosted infrastructure Tools Connect models to tools and data Audio & voice Build speech and realtime voice experiences Production Deploy and scale your API integrations Training Build practical skills with guided API training API reference Explore endpoints, parameters, and responses ChatGPT Plugins Extend ChatGPT and Codex Sign in with ChatGPT Apps powered by your user's ChatGPT plan Commerce Build commerce flows in ChatGPT Agent Access Allow verified ChatGPT browser visits to your website Ads Publish and measure ads in ChatGPT Workspace Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and suppo"
+    "text_sample": "Codex CLI | ChatGPT Learn For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. ChatGPT API Dashboard Try ChatGPT Language Loading languages… Theme Theme Home API Overview Get started with the OpenAI API Models Explore models and compare capabilities Agents Build persistent agents on hosted infrastructure Tools Connect models to tools and data Audio & voice Build speech and realtime voice experiences Production Deploy and scale your API integrations Training Build practical skills with guided API training API reference Explore endpoints, parameters, and responses ChatGPT Plugins Extend ChatGPT and Codex Sign in with ChatGPT Apps powered by your user's ChatGPT plan Commerce Build commerce flows in ChatGPT Agent Access Allow verified ChatGPT browser visits to your website Ads Publish and measure ads in ChatGPT Workspace Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models API playground Try the APIs and explore the code behind each example Learn Docs, videos, and demo"
   },
   {
     "id": "codex_ide",
     "title": "Codex IDE",
     "url": "https://developers.openai.com/codex/ide",
     "type": "official",
-    "fetched_at": "20261204T005855Z",
+    "fetched_at": "20261205T073230Z",
     "status": 200,
     "error": null,
     "page_title": "Codex IDE extension | ChatGPT Learn",
@@ -342,11 +342,11 @@
       },
       {
         "keyword": "automation",
-        "excerpt": "gents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
+        "excerpt": "Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
       },
       {
         "keyword": "automations",
-        "excerpt": "gents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
+        "excerpt": "Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
       },
       {
         "keyword": "browser",
@@ -378,7 +378,7 @@
       },
       {
         "keyword": "memory",
-        "excerpt": "erview Create a site Data and connections Publish and share Manage a site Usage and cost dots Meet dots Getting started Messaging Tasks and memory Computers and apps Controls ChatGPT Space Overview Getting started Pages Work with agents Collaboration Reference Commands Slash commands Settings Troubleshooting Overview Customization Overview Memories Computer History Config file Config Basics Advanced Config Config Ref"
+        "excerpt": "CSAM classifier Overview Agents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Fun"
       },
       {
         "keyword": "model",
@@ -390,15 +390,15 @@
       },
       {
         "keyword": "developer",
-        "excerpt": "on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and support for builders Overview Features Configuration Developers Security Administration Use Cases Resources Search the"
+        "excerpt": "on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models API playground Try the APIs and explore the code behind each example Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and support for builders Overview Features Configurat"
       },
       {
         "keyword": "Claude",
-        "excerpt": "reference Conversion specs Restaurant reservation spec Get Quote spec Product checkout spec Guides UI guidelines Optimize Metadata Submit a Claude Code plugin Widget origin migration Security & Privacy Troubleshooting Resources Changelog Plugin guidelines MCP server review requirements Plugin UI reference Checkout API reference Home Quickstart Request a client ID Identity On your website In your ChatGPT plugin Accoun"
+        "excerpt": "reference Conversion specs Restaurant reservation spec Get Quote spec Product checkout spec Guides UI guidelines Optimize Metadata Submit a Claude Code plugin Widget origin migration Security & Privacy Troubleshooting Resources Changelog Plugin guidelines MCP server review requirements Plugin UI reference Checkout API reference Home Quickstart Request a client ID Identity On your website In your iOS or Android app In"
       },
       {
         "keyword": "workflow",
-        "excerpt": "Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models Learn Docs, videos, and demo apps f"
+        "excerpt": "Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models API playground Try the APIs and exp"
       },
       {
         "keyword": "computer use",
@@ -410,21 +410,21 @@
       },
       {
         "keyword": "config",
-        "excerpt": "I models Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and support for builders Overview Features Configuration Developers Security Administration Use Cases Resources Search the docs Search docs Suggested responses create reasoning_effort realtime prompt caching Primary navigation API ChatGPT Docs Use cases Training Resources Resources Search docs Suggested responses create r"
+        "excerpt": "example Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and support for builders Overview Features Configuration Developers Security Administration Use Cases Resources Search the docs Search docs Suggested responses create reasoning_effort realtime prompt caching Primary navigation API ChatGPT Docs Use cases Training Resources Resources Search docs Suggested responses create r"
       },
       {
         "keyword": "authentication",
-        "excerpt": "& Budgets Targeting Product Feeds Hotel Feeds (limited beta) Conversion Tracking Reporting Troubleshooting Account Management API Reference Authentication Ad Account Audit Logs Campaigns Ad Groups Ads Insights Files Conversion Setup Home Get started Trigger workspace agent runs Authenticate with Workspace Agent access tokens Overview Features Configuration Developers Security Administration Use Cases Resources Docs O"
+        "excerpt": "ets Hotel Feeds (limited beta) Conversion Tracking Reporting Insights queries Troubleshooting Account Management API Reference Introduction Authentication Home Get started Trigger workspace agent runs Authenticate with Workspace Agent access tokens Overview Features Configuration Developers Security Administration Use Cases Resources Docs Overview Home Get started Quickstart Use ChatGPT Get started with Work Meet dot"
       }
     ],
-    "text_sample": "Codex IDE extension | ChatGPT Learn For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. ChatGPT API Dashboard Try ChatGPT Language Loading languages… Theme Theme Home API Overview Get started with the OpenAI API Models Explore models and compare capabilities Agents Build persistent agents on hosted infrastructure Tools Connect models to tools and data Audio & voice Build speech and realtime voice experiences Production Deploy and scale your API integrations Training Build practical skills with guided API training API reference Explore endpoints, parameters, and responses ChatGPT Plugins Extend ChatGPT and Codex Sign in with ChatGPT Apps powered by your user's ChatGPT plan Commerce Build commerce flows in ChatGPT Agent Access Allow verified ChatGPT browser visits to your website Ads Publish and measure ads in ChatGPT Workspace Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups,"
+    "text_sample": "Codex IDE extension | ChatGPT Learn For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. ChatGPT API Dashboard Try ChatGPT Language Loading languages… Theme Theme Home API Overview Get started with the OpenAI API Models Explore models and compare capabilities Agents Build persistent agents on hosted infrastructure Tools Connect models to tools and data Audio & voice Build speech and realtime voice experiences Production Deploy and scale your API integrations Training Build practical skills with guided API training API reference Explore endpoints, parameters, and responses ChatGPT Plugins Extend ChatGPT and Codex Sign in with ChatGPT Apps powered by your user's ChatGPT plan Commerce Build commerce flows in ChatGPT Agent Access Allow verified ChatGPT browser visits to your website Ads Publish and measure ads in ChatGPT Workspace Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models API playground Try the APIs and explore the code behind each example Learn Docs, videos"
   },
   {
     "id": "codex_auth",
     "title": "Codex Authentication",
     "url": "https://developers.openai.com/codex/auth",
     "type": "official",
-    "fetched_at": "20261204T005855Z",
+    "fetched_at": "20261205T073230Z",
     "status": 200,
     "error": null,
     "page_title": "Authentication | ChatGPT Learn",
@@ -447,11 +447,11 @@
       },
       {
         "keyword": "automation",
-        "excerpt": "gents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
+        "excerpt": "Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
       },
       {
         "keyword": "automations",
-        "excerpt": "gents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
+        "excerpt": "Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
       },
       {
         "keyword": "browser",
@@ -483,7 +483,7 @@
       },
       {
         "keyword": "memory",
-        "excerpt": "erview Create a site Data and connections Publish and share Manage a site Usage and cost dots Meet dots Getting started Messaging Tasks and memory Computers and apps Controls ChatGPT Space Overview Getting started Pages Work with agents Collaboration Reference Commands Slash commands Settings Troubleshooting Overview Customization Overview Memories Computer History Config file Config Basics Advanced Config Config Ref"
+        "excerpt": "CSAM classifier Overview Agents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Fun"
       },
       {
         "keyword": "model",
@@ -495,15 +495,15 @@
       },
       {
         "keyword": "developer",
-        "excerpt": "on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and support for builders Overview Features Configuration Developers Security Administration Use Cases Resources Search the"
+        "excerpt": "on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models API playground Try the APIs and explore the code behind each example Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and support for builders Overview Features Configurat"
       },
       {
         "keyword": "Claude",
-        "excerpt": "reference Conversion specs Restaurant reservation spec Get Quote spec Product checkout spec Guides UI guidelines Optimize Metadata Submit a Claude Code plugin Widget origin migration Security & Privacy Troubleshooting Resources Changelog Plugin guidelines MCP server review requirements Plugin UI reference Checkout API reference Home Quickstart Request a client ID Identity On your website In your ChatGPT plugin Accoun"
+        "excerpt": "reference Conversion specs Restaurant reservation spec Get Quote spec Product checkout spec Guides UI guidelines Optimize Metadata Submit a Claude Code plugin Widget origin migration Security & Privacy Troubleshooting Resources Changelog Plugin guidelines MCP server review requirements Plugin UI reference Checkout API reference Home Quickstart Request a client ID Identity On your website In your iOS or Android app In"
       },
       {
         "keyword": "workflow",
-        "excerpt": "Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models Learn Docs, videos, and demo apps f"
+        "excerpt": "Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models API playground Try the APIs and exp"
       },
       {
         "keyword": "computer use",
@@ -515,21 +515,21 @@
       },
       {
         "keyword": "config",
-        "excerpt": "I models Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and support for builders Overview Features Configuration Developers Security Administration Use Cases Resources Search the docs Search docs Suggested responses create reasoning_effort realtime prompt caching Primary navigation API ChatGPT Docs Use cases Training Resources Resources Search docs Suggested responses create r"
+        "excerpt": "example Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and support for builders Overview Features Configuration Developers Security Administration Use Cases Resources Search the docs Search docs Suggested responses create reasoning_effort realtime prompt caching Primary navigation API ChatGPT Docs Use cases Training Resources Resources Search docs Suggested responses create r"
       },
       {
         "keyword": "authentication",
         "excerpt": "Authentication | ChatGPT Learn For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. ChatGPT API Dashboard Try ChatGPT Language Loading languages… Theme Theme Home API Overview Get started wit"
       }
     ],
-    "text_sample": "Authentication | ChatGPT Learn For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. ChatGPT API Dashboard Try ChatGPT Language Loading languages… Theme Theme Home API Overview Get started with the OpenAI API Models Explore models and compare capabilities Agents Build persistent agents on hosted infrastructure Tools Connect models to tools and data Audio & voice Build speech and realtime voice experiences Production Deploy and scale your API integrations Training Build practical skills with guided API training API reference Explore endpoints, parameters, and responses ChatGPT Plugins Extend ChatGPT and Codex Sign in with ChatGPT Apps powered by your user's ChatGPT plan Commerce Build commerce flows in ChatGPT Agent Access Allow verified ChatGPT browser visits to your website Ads Publish and measure ads in ChatGPT Workspace Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and "
+    "text_sample": "Authentication | ChatGPT Learn For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. ChatGPT API Dashboard Try ChatGPT Language Loading languages… Theme Theme Home API Overview Get started with the OpenAI API Models Explore models and compare capabilities Agents Build persistent agents on hosted infrastructure Tools Connect models to tools and data Audio & voice Build speech and realtime voice experiences Production Deploy and scale your API integrations Training Build practical skills with guided API training API reference Explore endpoints, parameters, and responses ChatGPT Plugins Extend ChatGPT and Codex Sign in with ChatGPT Apps powered by your user's ChatGPT plan Commerce Build commerce flows in ChatGPT Agent Access Allow verified ChatGPT browser visits to your website Ads Publish and measure ads in ChatGPT Workspace Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models API playground Try the APIs and explore the code behind each example Learn Docs, videos, and"
   },
   {
     "id": "codex_config",
     "title": "Codex Config Reference",
     "url": "https://developers.openai.com/codex/config-reference",
     "type": "official",
-    "fetched_at": "20261204T005855Z",
+    "fetched_at": "20261205T073230Z",
     "status": 200,
     "error": null,
     "page_title": "Configuration Reference | ChatGPT Learn",
@@ -552,11 +552,11 @@
       },
       {
         "keyword": "automation",
-        "excerpt": "gents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
+        "excerpt": "Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
       },
       {
         "keyword": "automations",
-        "excerpt": "gents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
+        "excerpt": "Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
       },
       {
         "keyword": "browser",
@@ -592,7 +592,7 @@
       },
       {
         "keyword": "memory",
-        "excerpt": "erview Create a site Data and connections Publish and share Manage a site Usage and cost dots Meet dots Getting started Messaging Tasks and memory Computers and apps Controls ChatGPT Space Overview Getting started Pages Work with agents Collaboration Reference Commands Slash commands Settings Troubleshooting Overview Customization Overview Memories Computer History Config file Config Basics Advanced Config Config Ref"
+        "excerpt": "CSAM classifier Overview Agents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Fun"
       },
       {
         "keyword": "model",
@@ -604,15 +604,15 @@
       },
       {
         "keyword": "developer",
-        "excerpt": "on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and support for builders Overview Features Configuration Developers Security Administration Use Cases Resources Search the"
+        "excerpt": "on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models API playground Try the APIs and explore the code behind each example Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and support for builders Overview Features Configurat"
       },
       {
         "keyword": "Claude",
-        "excerpt": "reference Conversion specs Restaurant reservation spec Get Quote spec Product checkout spec Guides UI guidelines Optimize Metadata Submit a Claude Code plugin Widget origin migration Security & Privacy Troubleshooting Resources Changelog Plugin guidelines MCP server review requirements Plugin UI reference Checkout API reference Home Quickstart Request a client ID Identity On your website In your ChatGPT plugin Accoun"
+        "excerpt": "reference Conversion specs Restaurant reservation spec Get Quote spec Product checkout spec Guides UI guidelines Optimize Metadata Submit a Claude Code plugin Widget origin migration Security & Privacy Troubleshooting Resources Changelog Plugin guidelines MCP server review requirements Plugin UI reference Checkout API reference Home Quickstart Request a client ID Identity On your website In your iOS or Android app In"
       },
       {
         "keyword": "workflow",
-        "excerpt": "Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models Learn Docs, videos, and demo apps f"
+        "excerpt": "Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models API playground Try the APIs and exp"
       },
       {
         "keyword": "computer use",
@@ -628,17 +628,17 @@
       },
       {
         "keyword": "authentication",
-        "excerpt": "& Budgets Targeting Product Feeds Hotel Feeds (limited beta) Conversion Tracking Reporting Troubleshooting Account Management API Reference Authentication Ad Account Audit Logs Campaigns Ad Groups Ads Insights Files Conversion Setup Home Get started Trigger workspace agent runs Authenticate with Workspace Agent access tokens Overview Features Configuration Developers Security Administration Use Cases Resources Docs C"
+        "excerpt": "ets Hotel Feeds (limited beta) Conversion Tracking Reporting Insights queries Troubleshooting Account Management API Reference Introduction Authentication Home Get started Trigger workspace agent runs Authenticate with Workspace Agent access tokens Overview Features Configuration Developers Security Administration Use Cases Resources Docs Configuration Home Get started Quickstart Use ChatGPT Get started with Work Mee"
       }
     ],
-    "text_sample": "Configuration Reference | ChatGPT Learn For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. ChatGPT API Dashboard Try ChatGPT Language Loading languages… Theme Theme Home API Overview Get started with the OpenAI API Models Explore models and compare capabilities Agents Build persistent agents on hosted infrastructure Tools Connect models to tools and data Audio & voice Build speech and realtime voice experiences Production Deploy and scale your API integrations Training Build practical skills with guided API training API reference Explore endpoints, parameters, and responses ChatGPT Plugins Extend ChatGPT and Codex Sign in with ChatGPT Apps powered by your user's ChatGPT plan Commerce Build commerce flows in ChatGPT Agent Access Allow verified ChatGPT browser visits to your website Ads Publish and measure ads in ChatGPT Workspace Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meet"
+    "text_sample": "Configuration Reference | ChatGPT Learn For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. ChatGPT API Dashboard Try ChatGPT Language Loading languages… Theme Theme Home API Overview Get started with the OpenAI API Models Explore models and compare capabilities Agents Build persistent agents on hosted infrastructure Tools Connect models to tools and data Audio & voice Build speech and realtime voice experiences Production Deploy and scale your API integrations Training Build practical skills with guided API training API reference Explore endpoints, parameters, and responses ChatGPT Plugins Extend ChatGPT and Codex Sign in with ChatGPT Apps powered by your user's ChatGPT plan Commerce Build commerce flows in ChatGPT Agent Access Allow verified ChatGPT browser visits to your website Ads Publish and measure ads in ChatGPT Workspace Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models API playground Try the APIs and explore the code behind each example Learn Docs, vi"
   },
   {
     "id": "openai_codex_releases",
     "title": "openai/codex Releases",
     "url": "https://github.com/openai/codex/releases",
     "type": "github",
-    "fetched_at": "20261204T005855Z",
+    "fetched_at": "20261205T073230Z",
     "status": 200,
     "error": null,
     "page_title": "Releases · openai/codex · GitHub",
@@ -648,20 +648,40 @@
         "excerpt": "Releases · openai/codex · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and e"
       },
       {
+        "keyword": "ChatGPT",
+        "excerpt": "the runtime registration future @charliemarsh-oai #63331 Box the shared SQLite pool-opening future @charliemarsh-oai #63332 Type-erase the ChatGPT token refresh future @charliemarsh-oai #63333 Box the session startup cleanup future @charliemarsh-oai #63336 Share config-loading future poll code across callers @charliemarsh-oai #63343 Use UTF-8 for skill creator file I/O @charliemarsh-oai #63344 Box the MCP session re"
+      },
+      {
         "keyword": "agent",
         "excerpt": "itHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning a"
+      },
+      {
+        "keyword": "agents",
+        "excerpt": "058 Keep Cloud reply stream recovery retryable after transient failures @bc-openai #63069 Add an async user messaging opt-in for spawned subagents @won-openai #63075 Prevent MCP reply POSTs from resolving pending requests @dylan-hurd-oai #63077 Share truncation logic for environment startup errors @anp-oai #63085 Preserve fenced code source in TUI transcript copy mode @etraut-openai #63088 Fix linked worktree hook lo"
       },
       {
         "keyword": "automation",
         "excerpt": "tory hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certi"
       },
       {
+        "keyword": "CLI",
+        "excerpt": "provals for new chats and inherits the saved policy and reviewer when resuming or forking. It warns when a human reviewer is required and declines requests that need interactive approval. ( #63515 ) Interrupting a turn during startup preserves the accepted prompt in history and stops a resumable shell command that was still starting. ( #63523 , #64753 ) Multiline pastes keep their line breaks and indentation in termi"
+      },
+      {
         "keyword": "IDE",
-        "excerpt": "0-alpha.26 0.175.0-alpha.25 0.175.0-alpha.24 0.175.0-alpha.23 0.175.0-alpha.22 0.175.0-alpha.21 0.175.0-alpha.20 0.175.0-alpha.19 Collapse sidebar Releases --> Releases · openai/codex 0.175.0-alpha.28 0.175.0-alpha.28 Pre-release Pre-release Compare Choose a tag to compare Sorry, something went wrong. Filter Loading Sorry, something went wrong. Uh oh! There was an error while loading. Please reload this page . No res"
+        "excerpt": "alpha.15 0.176.0-alpha.14 0.174.0 0.176.0-alpha.9 0.176.0-alpha.8 0.176.0-alpha.7 0.176.0-alpha.6 0.176.0-alpha.5 0.176.0-alpha.4 Collapse sidebar Releases --> Releases · openai/codex 0.176.0-alpha.16 0.176.0-alpha.16 Pre-release Pre-release Compare Choose a tag to compare Sorry, something went wrong. Filter Loading Sorry, something went wrong. Uh oh! There was an error while loading. Please reload this page . No res"
       },
       {
         "keyword": "GitHub",
         "excerpt": "Releases · openai/codex · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforceme"
+      },
+      {
+        "keyword": "MCP",
+        "excerpt": "orrect reading order in transcripts and resume previews. Copying preserves the original text. ( #63844 , #63845 ) Documentation The bundled MCP status line guide shows how to lay out fields and badges and provide a plain-text fallback for older clients. ( #64814 ) The CLI README now illustrates a code change with its inline diff and a side-by-side preview of the benchmark results. ( #63708 ) Chores Remote plugin inst"
+      },
+      {
+        "keyword": "model",
+        "excerpt": "#64258 , #64211 , #64254 ) Choose Auto, Concise, Detailed, or None for reasoning summaries in new chats under Sessions in /config . OpenAI models default to Auto in the terminal. ( #62904 , #62905 ) Terminal sign-in now offers guided setup for Google Cloud Vertex AI and custom gateways by default. Compatible HTTPS gateways can populate the model picker from their /models endpoint. ( #64795 , #64791 , #63807 ) /statu"
       },
       {
         "keyword": "release",
@@ -670,6 +690,18 @@
       {
         "keyword": "developer",
         "excerpt": "nvironments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in"
+      },
+      {
+        "keyword": "image generation",
+        "excerpt": "artup @arnavpatidar-OAI #62870 Use runtime authentication for TUI WebRTC calls @cooper-oai #62871 Preserve per-image metadata in app-server image generation items @sidlak-oai #62876 Prewarm MCP servers during cloud catalog refresh @jaychen-openai #62879 Allow new threads to opt out of Daybreak propagation @nedh-oai #62882 Compose managed domain rules across network config layers @viyatb-oai #62883 Tag user reports wi"
+      },
+      {
+        "keyword": "config",
+        "excerpt": "ly in replies. ( #64258 , #64211 , #64254 ) Choose Auto, Concise, Detailed, or None for reasoning summaries in new chats under Sessions in /config . OpenAI models default to Auto in the terminal. ( #62904 , #62905 ) Terminal sign-in now offers guided setup for Google Cloud Vertex AI and custom gateways by default. Compatible HTTPS gateways can populate the model picker from their /models endpoint. ( #64795 , #64791 ,"
+      },
+      {
+        "keyword": "authentication",
+        "excerpt": "estoration until sign-in @chess-oai #62867 Enable configuration server OAuth during app-server startup @arnavpatidar-OAI #62870 Use runtime authentication for TUI WebRTC calls @cooper-oai #62871 Preserve per-image metadata in app-server image generation items @sidlak-oai #62876 Prewarm MCP servers during cloud catalog refresh @jaychen-openai #62879 Allow new threads to opt out of Daybreak propagation @nedh-oai #62882"
       }
     ],
     "text_sample": "Releases · openai/codex · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Univ"
@@ -679,18 +711,18 @@
     "title": "ChatGPT Release Notes",
     "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
     "type": "official",
-    "fetched_at": "20261204T005855Z",
+    "fetched_at": "20261205T073230Z",
     "status": 200,
     "error": null,
     "page_title": "ChatGPT release notes | OpenAI Help Center",
     "hits": [
       {
         "keyword": "Codex",
-        "excerpt": "s it easier to get to your favorite features and discover more of what you can do. Your dot has its own tab, and you can pin favorites like Codex, Projects, and Images to the tab bar. We’re starting with ChatGPT Pro users who are 18 or older in regions where dots are available. This rollout excludes the European Economic Area (including the EU), the UK, Switzerland, and Korea. A small group of eligible Plus users wil"
+        "excerpt": "nstead. For personal ChatGPT Pro users aged 18 and older in supported regions, predictions remain available in local and SSH threads in the Codex desktop app. We’re gradually expanding access to Codex cloud threads and to ChatGPT Work on desktop, web, and mobile. Generating suggestions doesn’t cost extra, use credits, or count toward usage limits. Normal limits and billing apply when you send a message. December 3, 2"
       },
       {
         "keyword": "ChatGPT",
-        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 6 minutes ago December 3, 2026 Tax Checkup in ChatGPT Tax Checkup helps you gather and o"
+        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 4 hours ago December 4, 2026 Composer predictions for ChatGPT Pro Composer predictions a"
       },
       {
         "keyword": "agent",
@@ -750,7 +782,7 @@
       },
       {
         "keyword": "release",
-        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 6 minutes ago December 3, 2026 Tax Checkup in ChatGPT Tax Checkup helps you gather and organize"
+        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 4 hours ago December 4, 2026 Composer predictions for ChatGPT Pro Composer predictions are now o"
       },
       {
         "keyword": "developer",
@@ -777,14 +809,14 @@
         "excerpt": "account while hiding them from regular chat history, pinned chats, and search. Open them with your 4-digit account PIN or supported device authentication. Your retention and model-improvement settings stay unchanged. Locked chats are rolling out gradually to Free, Go, Plus, and Pro users on the web, in the iOS and Android apps, and in the new ChatGPT desktop app for macOS and Windows. To lock a chat, open a chat’s m"
       }
     ],
-    "text_sample": "ChatGPT release notes | OpenAI Help Center OpenAI Support All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 6 minutes ago December 3, 2026 Tax Checkup in ChatGPT Tax Checkup helps you gather and organize information to prepare for tax season. It estimates what you may owe or get back and explores tax breaks that may apply to you. Start with the information you already have and refine your estimate as you get new details. You can get started without tax documents or a linked bank account. Tax Checkup is available in Chat for eligible Free, Go, Plus, and Pro users in the U.S. To start, ask ChatGPT to run a tax checkup. Tax Checkup does not file your return or make payments for you. Make sure to check important details against your records, and consult a qualified tax professional if you need advice about your situation. For more information, see: Finances in ChatGPT . Edit plugins directly in ChatGPT You can now edit a plugin directly in ChatGPT without starting a conversation, if you have plugin edit permissions. For example, you can open a skill and update a single instruction or correct a detail in a reference file. The visual editor also lets you rename the plugin, change its description, and add or remove skills. Open Plugins , choose a plugin you have permission to edit, and select Edit from"
+    "text_sample": "ChatGPT release notes | OpenAI Help Center OpenAI Support All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 4 hours ago December 4, 2026 Composer predictions for ChatGPT Pro Composer predictions are now out of beta. After a reply in a chat, you may see a suggested next message based on your current conversation. To add a suggestion to the message box, press Tab on desktop or web, or Space on mobile - you can edit it before sending or write your own message instead. For personal ChatGPT Pro users aged 18 and older in supported regions, predictions remain available in local and SSH threads in the Codex desktop app. We’re gradually expanding access to Codex cloud threads and to ChatGPT Work on desktop, web, and mobile. Generating suggestions doesn’t cost extra, use credits, or count toward usage limits. Normal limits and billing apply when you send a message. December 3, 2026 Tax Checkup in ChatGPT Tax Checkup helps you gather and organize information to prepare for tax season. It estimates what you may owe or get back and explores tax breaks that may apply to you. Start with the information you already have and refine your estimate as you get new details. You can get started without tax documents or a linked bank account. Tax Checkup is rolling out in Chat to eligible Free, Go, Plus, and Pro users"
   },
   {
     "id": "openai_news",
     "title": "OpenAI News",
     "url": "https://openai.com/news/",
     "type": "industry",
-    "fetched_at": "20261204T005855Z",
+    "fetched_at": "20261205T073230Z",
     "status": 200,
     "error": null,
     "page_title": "OpenAI News | OpenAI",
@@ -825,7 +857,7 @@
     "title": "OpenAI Research",
     "url": "https://openai.com/research/",
     "type": "industry",
-    "fetched_at": "20261204T005855Z",
+    "fetched_at": "20261205T073230Z",
     "status": 200,
     "error": null,
     "page_title": "Research | OpenAI",
@@ -866,7 +898,7 @@
     "title": "GitHub AI & ML Blog",
     "url": "https://github.blog/ai-and-ml/",
     "type": "industry",
-    "fetched_at": "20261204T005855Z",
+    "fetched_at": "20261205T073230Z",
     "status": 200,
     "error": null,
     "page_title": "The latest on AI & ML - The GitHub Blog",
@@ -923,7 +955,7 @@
     "title": "GitHub Changelog",
     "url": "https://github.blog/changelog/",
     "type": "industry",
-    "fetched_at": "20261204T005855Z",
+    "fetched_at": "20261205T073230Z",
     "status": 200,
     "error": null,
     "page_title": "GitHub Changelog",
@@ -954,7 +986,7 @@
       },
       {
         "keyword": "CLI",
-        "excerpt": "your favorite repositories to your dashboard Collaboration Tools NOV.20 Improvement GitHub Desktop now supports multiple accounts per host Client Apps NOV.20 Improvement Improvements on the pull request overview in public preview Collaboration Tools NOV.19 Release Enterprise Live Migrations from Azure DevOps generally available Enterprise Management Tools NOV.19 Improvement Red Hat Enterprise Linux runner images now"
+        "excerpt": "t Management Application Security … +1 DEC.4 Improvement New GitHub Apps and OAuth apps require expiring user tokens × Application Security Client Apps … +1 DEC.4 Improvement Copilot usage metrics API adds user pull request activity × Copilot Enterprise Management Tools Account Management … +2 DEC.4 Release GitHub Copilot in VS Code, November 2026 releases Copilot DEC.4 Release Repository code coverage view is now in"
       },
       {
         "keyword": "IDE",
@@ -986,7 +1018,7 @@
       },
       {
         "keyword": "release",
-        "excerpt": "log Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.4 Improvement Pull request Overview updates for comments and reviews Collaboration Tools DEC.3 Release Copilot code review: Dependency vulnerability and license compliance scans × Copilot Supply Chain"
+        "excerpt": "log Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.4 Improvement Billing contact email verification is now available × Account Management Application Security … +1 DEC.4 Improvement New GitHub Apps and OAuth apps require expiring user tokens × Applica"
       },
       {
         "keyword": "developer",
@@ -1014,17 +1046,17 @@
       },
       {
         "keyword": "authentication",
-        "excerpt": "tion Security NOV.3 Improvement Dependabot now supports Python 3.15 Supply Chain Security NOV.3 Improvement GitHub Desktop adds short-lived authentication tokens × Account Management Application Security Client Apps … +2 NOV.2 Improvement Security risk assessments include repository protection status Application Security NOV.2 Retired pull_request_target blocked by default December 2 × Actions Application Security …"
+        "excerpt": "provement CodeQL 2.27.5/6 improves precision and updates bundled JDK Application Security DEC.4 Improvement GitHub Copilot server-to-server authentication is now generally available Copilot DEC.4 Improvement Pull request Overview updates for comments and reviews Collaboration Tools DEC.3 Release Copilot code review: Dependency vulnerability and license compliance scans × Copilot Supply Chain Security … +1 DEC.3 Relea"
       }
     ],
-    "text_sample": "GitHub Changelog Skip to content / Blog Changelog Docs Customer stories Try GitHub Copilot app See what's new Open menu Close menu Changelog Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.4 Improvement Pull request Overview updates for comments and reviews Collaboration Tools DEC.3 Release Copilot code review: Dependency vulnerability and license compliance scans × Copilot Supply Chain Security … +1 DEC.3 Release Focused issue timeline in public preview Projects and Issues DEC.3 Improvement Connect Azure DevOps, Trello, Cypress, and more to Copilot Copilot DEC.3 Release SHA-256 Git repositories are now in public preview Collaboration Tools DEC.2 Improvement Per-model token breakdown in the AI usage REST API × Copilot Account Management … +1 DEC.2 Announcement Billing usage report API limited to the past 24 months × Account Management Enterprise Management Tools … +1 DEC.2 Improvement Usage reports now include a user ID column × Account Management Enterprise Management Tools … +1 DEC.2 Retired pull_request_target enforcement begins December 2 Actions DEC.1 Retired Targeted organization model rules are closing down × Enterprise Management Tools Copilot … +1 DEC.1 Release Upcoming GitHub platform limits protect the"
+    "text_sample": "GitHub Changelog Skip to content / Blog Changelog Docs Customer stories Try GitHub Copilot app See what's new Open menu Close menu Changelog Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.4 Improvement Billing contact email verification is now available × Account Management Application Security … +1 DEC.4 Improvement New GitHub Apps and OAuth apps require expiring user tokens × Application Security Client Apps … +1 DEC.4 Improvement Copilot usage metrics API adds user pull request activity × Copilot Enterprise Management Tools Account Management … +2 DEC.4 Release GitHub Copilot in VS Code, November 2026 releases Copilot DEC.4 Release Repository code coverage view is now in public preview Application Security DEC.4 Improvement CodeQL 2.27.5/6 improves precision and updates bundled JDK Application Security DEC.4 Improvement GitHub Copilot server-to-server authentication is now generally available Copilot DEC.4 Improvement Pull request Overview updates for comments and reviews Collaboration Tools DEC.3 Release Copilot code review: Dependency vulnerability and license compliance scans × Copilot Supply Chain Security … +1 DEC.3 Release Focused issue timeline in public preview Projects and Issues DEC.3 Improvement Co"
   },
   {
     "id": "anthropic_news",
     "title": "Anthropic News",
     "url": "https://www.anthropic.com/news",
     "type": "industry",
-    "fetched_at": "20261204T005855Z",
+    "fetched_at": "20261205T073230Z",
     "status": 200,
     "error": null,
     "page_title": "Newsroom \\ Anthropic",
@@ -1063,7 +1095,7 @@
       },
       {
         "keyword": "model",
-        "excerpt": "Try Claude News Latest news December 4, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Announcements Oct 18, 2026 Investing in the public benefit We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new e"
+        "excerpt": "Try Claude News Latest news December 5, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Announcements Oct 18, 2026 Investing in the public benefit We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new e"
       },
       {
         "keyword": "developer",
@@ -1071,21 +1103,21 @@
       },
       {
         "keyword": "Claude",
-        "excerpt": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 4, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Announcements Oct"
+        "excerpt": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 5, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Announcements Oct"
       },
       {
         "keyword": "workflow",
         "excerpt": "ing Agent Skills to the Agentic AI Foundation We’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025. Product Oct 22, 2026 Oct 22, 2026 Product Donating Agent Skills to the Age"
       }
     ],
-    "text_sample": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 4, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Announcements Oct 18, 2026 Investing in the public benefit We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows. Announcements Oct 26, 2026 Anthropic files S-1 with the SEC for proposed initial public offering Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock. Science Oct 27, 2026 Early progress on accelerating drug development with Claude We&#x27;re at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines. Announcements Oct 7, 2026 Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use. Announcements Sep 22, 2026 Introducing Claude Op"
+    "text_sample": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 5, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Announcements Oct 18, 2026 Investing in the public benefit We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows. Announcements Oct 26, 2026 Anthropic files S-1 with the SEC for proposed initial public offering Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock. Science Oct 27, 2026 Early progress on accelerating drug development with Claude We&#x27;re at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines. Announcements Oct 7, 2026 Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use. Announcements Sep 22, 2026 Introducing Claude Op"
   },
   {
     "id": "google_ai_developers",
     "title": "Google AI Developers Blog",
     "url": "https://developers.googleblog.com/en/search/?query=Gemini",
     "type": "industry",
-    "fetched_at": "20261204T005855Z",
+    "fetched_at": "20261205T073230Z",
     "status": 200,
     "error": null,
     "page_title": "Search - Google Developers Blog",
