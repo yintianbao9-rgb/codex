@@ -4,7 +4,7 @@
     "title": "Codex Changelog",
     "url": "https://developers.openai.com/codex/changelog",
     "type": "official",
-    "fetched_at": "20261207T075415Z",
+    "fetched_at": "20261208T105002Z",
     "status": 200,
     "error": null,
     "page_title": "ChatGPT & Codex changelog | ChatGPT Learn",
@@ -109,7 +109,7 @@
     "title": "Codex App",
     "url": "https://developers.openai.com/codex/app",
     "type": "official",
-    "fetched_at": "20261207T075415Z",
+    "fetched_at": "20261208T105002Z",
     "status": 200,
     "error": null,
     "page_title": "ChatGPT desktop app | ChatGPT Learn",
@@ -214,7 +214,7 @@
     "title": "Codex CLI",
     "url": "https://developers.openai.com/codex/cli",
     "type": "official",
-    "fetched_at": "20261207T075415Z",
+    "fetched_at": "20261208T105002Z",
     "status": 200,
     "error": null,
     "page_title": "Codex CLI | ChatGPT Learn",
@@ -319,7 +319,7 @@
     "title": "Codex IDE",
     "url": "https://developers.openai.com/codex/ide",
     "type": "official",
-    "fetched_at": "20261207T075415Z",
+    "fetched_at": "20261208T105002Z",
     "status": 200,
     "error": null,
     "page_title": "Codex IDE extension | ChatGPT Learn",
@@ -424,7 +424,7 @@
     "title": "Codex Authentication",
     "url": "https://developers.openai.com/codex/auth",
     "type": "official",
-    "fetched_at": "20261207T075415Z",
+    "fetched_at": "20261208T105002Z",
     "status": 200,
     "error": null,
     "page_title": "Authentication | ChatGPT Learn",
@@ -529,7 +529,7 @@
     "title": "Codex Config Reference",
     "url": "https://developers.openai.com/codex/config-reference",
     "type": "official",
-    "fetched_at": "20261207T075415Z",
+    "fetched_at": "20261208T105002Z",
     "status": 200,
     "error": null,
     "page_title": "Configuration Reference | ChatGPT Learn",
@@ -638,7 +638,7 @@
     "title": "openai/codex Releases",
     "url": "https://github.com/openai/codex/releases",
     "type": "github",
-    "fetched_at": "20261207T075415Z",
+    "fetched_at": "20261208T105002Z",
     "status": 200,
     "error": null,
     "page_title": "Releases · openai/codex · GitHub",
@@ -657,7 +657,7 @@
       },
       {
         "keyword": "IDE",
-        "excerpt": "0-alpha.29 0.176.0-alpha.28 0.176.0-alpha.27 0.176.0-alpha.26 0.176.0-alpha.25 0.176.0-alpha.24 0.176.0-alpha.23 0.176.0-alpha.22 Collapse sidebar Releases --> Releases · openai/codex 0.176.0-alpha.31 0.176.0-alpha.31 Pre-release Pre-release Compare Choose a tag to compare Sorry, something went wrong. Filter Loading Sorry, something went wrong. Uh oh! There was an error while loading. Please reload this page . No res"
+        "excerpt": "0-alpha.38 0.176.0-alpha.37 0.176.0-alpha.36 0.176.0-alpha.35 0.176.0-alpha.34 0.176.0-alpha.33 0.176.0-alpha.32 0.176.0-alpha.31 Collapse sidebar Releases --> Releases · openai/codex 0.176.0-alpha.40 0.176.0-alpha.40 Pre-release Pre-release Compare Choose a tag to compare Sorry, something went wrong. Filter Loading Sorry, something went wrong. Uh oh! There was an error while loading. Please reload this page . No res"
       },
       {
         "keyword": "GitHub",
@@ -679,7 +679,7 @@
     "title": "ChatGPT Release Notes",
     "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
     "type": "official",
-    "fetched_at": "20261207T075415Z",
+    "fetched_at": "20261208T105002Z",
     "status": 200,
     "error": null,
     "page_title": "ChatGPT release notes | OpenAI Help Center",
@@ -690,7 +690,7 @@
       },
       {
         "keyword": "ChatGPT",
-        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 2 days ago December 4, 2026 Composer predictions for ChatGPT Pro Composer predictions ar"
+        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 11 hours ago December 4, 2026 Composer predictions for ChatGPT Pro Composer predictions"
       },
       {
         "keyword": "agent",
@@ -750,7 +750,7 @@
       },
       {
         "keyword": "release",
-        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 2 days ago December 4, 2026 Composer predictions for ChatGPT Pro Composer predictions are now ou"
+        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 11 hours ago December 4, 2026 Composer predictions for ChatGPT Pro Composer predictions are now"
       },
       {
         "keyword": "developer",
@@ -777,14 +777,14 @@
         "excerpt": "account while hiding them from regular chat history, pinned chats, and search. Open them with your 4-digit account PIN or supported device authentication. Your retention and model-improvement settings stay unchanged. Locked chats are rolling out gradually to Free, Go, Plus, and Pro users on the web, in the iOS and Android apps, and in the new ChatGPT desktop app for macOS and Windows. To lock a chat, open a chat’s m"
       }
     ],
-    "text_sample": "ChatGPT release notes | OpenAI Help Center OpenAI Support All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 2 days ago December 4, 2026 Composer predictions for ChatGPT Pro Composer predictions are now out of beta. After a reply in a chat, you may see a suggested next message based on your current conversation. To add a suggestion to the message box, press Tab on desktop or web, or Space on mobile - you can edit it before sending or write your own message instead. For personal ChatGPT Pro users aged 18 and older in supported regions, predictions remain available in local and SSH threads in the Codex desktop app. We’re gradually expanding access to Codex cloud threads and to ChatGPT Work on desktop, web, and mobile. Generating suggestions doesn’t cost extra, use credits, or count toward usage limits. Normal limits and billing apply when you send a message. December 3, 2026 Tax Checkup in ChatGPT Tax Checkup helps you gather and organize information to prepare for tax season. It estimates what you may owe or get back and explores tax breaks that may apply to you. Start with the information you already have and refine your estimate as you get new details. You can get started without tax documents or a linked bank account. Tax Checkup is rolling out in Chat to eligible Free, Go, Plus, and Pro users "
+    "text_sample": "ChatGPT release notes | OpenAI Help Center OpenAI Support All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 11 hours ago December 4, 2026 Composer predictions for ChatGPT Pro Composer predictions are now out of beta. After a reply in a chat, you may see a suggested next message based on your current conversation. To add a suggestion to the message box, press Tab on desktop or web, or Space on mobile - you can edit it before sending or write your own message instead. For personal ChatGPT Pro users aged 18 and older in supported regions, predictions remain available in local and SSH threads in the Codex desktop app. We’re gradually expanding access to Codex cloud threads and to ChatGPT Work on desktop, web, and mobile. Generating suggestions doesn’t cost extra, use credits, or count toward usage limits. Normal limits and billing apply when you send a message. December 3, 2026 Tax Checkup in ChatGPT Tax Checkup helps you gather and organize information to prepare for tax season. It estimates what you may owe or get back and explores tax breaks that may apply to you. Start with the information you already have and refine your estimate as you get new details. You can get started without tax documents or a linked bank account. Tax Checkup is rolling out in Chat to eligible Free, Go, Plus, and Pro user"
   },
   {
     "id": "openai_news",
     "title": "OpenAI News",
     "url": "https://openai.com/news/",
     "type": "industry",
-    "fetched_at": "20261207T075415Z",
+    "fetched_at": "20261208T105002Z",
     "status": 200,
     "error": null,
     "page_title": "OpenAI News | OpenAI",
@@ -825,7 +825,7 @@
     "title": "OpenAI Research",
     "url": "https://openai.com/research/",
     "type": "industry",
-    "fetched_at": "20261207T075415Z",
+    "fetched_at": "20261208T105002Z",
     "status": 200,
     "error": null,
     "page_title": "Research | OpenAI",
@@ -866,26 +866,22 @@
     "title": "GitHub AI & ML Blog",
     "url": "https://github.blog/ai-and-ml/",
     "type": "industry",
-    "fetched_at": "20261207T075415Z",
+    "fetched_at": "20261208T105002Z",
     "status": 200,
     "error": null,
     "page_title": "The latest on AI & ML - The GitHub Blog",
     "hits": [
       {
         "keyword": "agent",
-        "excerpt": "documentation and practical guides on GitHub’s own AI coding tool, GitHub Copilot, check out GitHub's official documentation. Featured More agents, fewer blind spots: Inside GitHub Copilot code review How Copilot code review combines independent AI reviewers to find more bugs with less noise. Alejandro Carderera de Diego , Timothée Defoin · November 30, 2026 How to choose the next safe step in application modernizati"
+        "excerpt": "guides on GitHub’s own AI coding tool, GitHub Copilot, check out GitHub's official documentation. Featured Copilot Fusion: #1 among coding agents, at one-third the cost Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. GitHub Staff · December 7, 2026 More agents, fe"
       },
       {
         "keyword": "agents",
-        "excerpt": "documentation and practical guides on GitHub’s own AI coding tool, GitHub Copilot, check out GitHub's official documentation. Featured More agents, fewer blind spots: Inside GitHub Copilot code review How Copilot code review combines independent AI reviewers to find more bugs with less noise. Alejandro Carderera de Diego , Timothée Defoin · November 30, 2026 How to choose the next safe step in application modernizati"
+        "excerpt": "guides on GitHub’s own AI coding tool, GitHub Copilot, check out GitHub's official documentation. Featured Copilot Fusion: #1 among coding agents, at one-third the cost Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. GitHub Staff · December 7, 2026 More agents, fe"
       },
       {
         "keyword": "automation",
         "excerpt": "s into making GitHub the home for all developers. Enterprise software Explore how to write, build, and deploy enterprise software at scale. Automation Automating your way to faster and more secure ships. CI/CD Guides on continuous integration and delivery. Collaboration Tips, tools, and tricks to improve developer collaboration. DevOps DevOps resources for enterprise engineering teams. DevSecOps How to integrate secu"
-      },
-      {
-        "keyword": "browser",
-        "excerpt": "to support GitHub’s APAC marketing team. Tomoko Tanaka · September 11, 2026 GitHub Copilot app for Beginners: Using the diff, terminal, and browser Checking agent-generated code usually means hopping between tabs. Learn how to view diffs, run terminal commands, and preview web apps side by side in the GitHub Copilot app. Kayla Cinnamon · September 10, 2026 Previous 1 2 3 4 5 6 … 14 Next Previous 1 2 … 14 Next The wor"
       },
       {
         "keyword": "IDE",
@@ -905,7 +901,7 @@
       },
       {
         "keyword": "model",
-        "excerpt": "tHub Copilot app into VS Code without losing the conversation, code changes, or working context. Kayla Cinnamon · October 19, 2026 GitHub’s model for secret detection: Finding more secrets with less noise GitHub’s context-aware secret classifier improves detection quality, raises weighted acceptance by 11.5%, and reduces median scan execution time by 86%. Batu Ozturkler , Shengyu Fu · October 13, 2026 GitHub Copilot"
+        "excerpt": "heck out GitHub's official documentation. Featured Copilot Fusion: #1 among coding agents, at one-third the cost Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. GitHub Staff · December 7, 2026 More agents, fewer blind spots: Inside GitHub Copilot code review How Co"
       },
       {
         "keyword": "developer",
@@ -913,7 +909,7 @@
       },
       {
         "keyword": "workflow",
-        "excerpt": "re three skills to strengthen. Learn to direct AI agents, critically review their output, and keep technical judgment at the center of your workflow. Gwen Davis · October 2, 2026 GitHub Copilot app for Beginners: How to build custom workflows with canvases Describe the interface you need in plain English, then let the agent build a live surface you can both use and update—so you spend less time adapting to tools and"
+        "excerpt": "GitHub's official documentation. Featured Copilot Fusion: #1 among coding agents, at one-third the cost Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. GitHub Staff · December 7, 2026 More agents, fewer blind spots: Inside GitHub Copilot code review How Copilot co"
       }
     ],
     "text_sample": "The latest on AI & ML - The GitHub Blog Skip to content / Blog Changelog Docs Customer stories Try GitHub Copilot app See what's new Open menu Close menu Categories AI & ML AI & ML Developer skills Developer skills Engineering Engineering Enterprise software Enterprise software News & insights News & insights Open Source Open Source Security Security Changelog Docs Customer stories See what's new Try GitHub Copilot app Back AI & ML Learn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry. Generative AI Learn how to build with generative AI. GitHub Copilot Change how you work with GitHub Copilot. LLMs Everything developers need to know about LLMs. Machine learning Machine learning tips, tricks, and best practices. Developer skills Resources for developers to grow in their skills and careers. Application development Insights and best practices for building apps. Career growth Tips & tricks to grow as a professional developer. GitHub Improve how you use GitHub at work. GitHub Education Learn how to move into your first professional role. Programming languages & frameworks Stay current on what’s new (or new again). Engineering Get an inside look at how we’re building the home for all developers. Architecture & optimization Discover how we deliver a performant and highly available experience across the GitHub platform. Engineering p"
@@ -923,7 +919,7 @@
     "title": "GitHub Changelog",
     "url": "https://github.blog/changelog/",
     "type": "industry",
-    "fetched_at": "20261207T075415Z",
+    "fetched_at": "20261208T105002Z",
     "status": 200,
     "error": null,
     "page_title": "GitHub Changelog",
@@ -1024,7 +1020,7 @@
     "title": "Anthropic News",
     "url": "https://www.anthropic.com/news",
     "type": "industry",
-    "fetched_at": "20261207T075415Z",
+    "fetched_at": "20261208T105002Z",
     "status": 200,
     "error": null,
     "page_title": "Newsroom \\ Anthropic",
@@ -1063,7 +1059,7 @@
       },
       {
         "keyword": "model",
-        "excerpt": "Try Claude News Latest news December 7, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec 4, 2026 Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the adva"
+        "excerpt": "Try Claude News Latest news December 8, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec 4, 2026 Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the adva"
       },
       {
         "keyword": "release",
@@ -1075,21 +1071,21 @@
       },
       {
         "keyword": "Claude",
-        "excerpt": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 7, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec 4"
+        "excerpt": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 8, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec 4"
       },
       {
         "keyword": "workflow",
         "excerpt": "ing Agent Skills to the Agentic AI Foundation We’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025. Product Oct 22, 2026 Oct 22, 2026 Product Donating Agent Skills to the Age"
       }
     ],
-    "text_sample": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 7, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec 4, 2026 Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI. Announcements Dec 5, 2026 Joint statement from Anthropic and OpenAI on recent advances in cryptography We&#x27;re publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government&#x27;s call to move quickly to post-quantum standards. Announcements Oct 7, 2026 Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use. Announcements Sep 22, 2026 Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads. Science Oct 27, 2026 Early progress on accelerating drug development with Claude We&#x27;re at the start of "
+    "text_sample": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 8, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec 4, 2026 Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI. Announcements Dec 5, 2026 Joint statement from Anthropic and OpenAI on recent advances in cryptography We&#x27;re publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government&#x27;s call to move quickly to post-quantum standards. Announcements Oct 7, 2026 Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use. Announcements Sep 22, 2026 Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads. Science Oct 27, 2026 Early progress on accelerating drug development with Claude We&#x27;re at the start of "
   },
   {
     "id": "google_ai_developers",
     "title": "Google AI Developers Blog",
     "url": "https://developers.googleblog.com/en/search/?query=Gemini",
     "type": "industry",
-    "fetched_at": "20261207T075415Z",
+    "fetched_at": "20261208T105002Z",
     "status": 200,
     "error": null,
     "page_title": "Search - Google Developers Blog",
