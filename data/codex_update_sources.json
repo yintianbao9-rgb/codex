@@ -4,7 +4,7 @@
     "title": "Codex Changelog",
     "url": "https://developers.openai.com/codex/changelog",
     "type": "official",
-    "fetched_at": "20261211T145526Z",
+    "fetched_at": "20261212T144152Z",
     "status": 200,
     "error": null,
     "page_title": "ChatGPT & Codex changelog | ChatGPT Learn",
@@ -39,7 +39,7 @@
       },
       {
         "keyword": "CLI",
-        "excerpt": "ation state Background mode Streaming WebSocket mode Mid-turn steering Multi-agent Webhooks File inputs Compaction Counting tokens SDKs and CLI OpenAI SDK OpenAI CLI Cloud providers Amazon Bedrock Google Cloud Resources Changelog Deprecations Supported countries OpenAI Crawlers Terms and policies Legacy APIs Migrate from Agent Builder Migrate from Evals Fine-tuning Optimization cycle Supervised fine-tuning Vision fin"
+        "excerpt": "steering Persistent reasoning Multi-agent Webhooks File inputs Audio understanding Video understanding Compaction Counting tokens SDKs and CLI OpenAI SDK OpenAI CLI Cloud providers Amazon Bedrock Google Cloud Resources Changelog Deprecations Supported countries OpenAI Crawlers Terms and policies Legacy APIs Migrate from Agent Builder Migrate from Evals Fine-tuning Optimization cycle Supervised fine-tuning Vision fin"
       },
       {
         "keyword": "IDE",
@@ -109,7 +109,7 @@
     "title": "Codex App",
     "url": "https://developers.openai.com/codex/app",
     "type": "official",
-    "fetched_at": "20261211T145526Z",
+    "fetched_at": "20261212T144152Z",
     "status": 200,
     "error": null,
     "page_title": "ChatGPT desktop app | ChatGPT Learn",
@@ -144,7 +144,7 @@
       },
       {
         "keyword": "CLI",
-        "excerpt": "ation state Background mode Streaming WebSocket mode Mid-turn steering Multi-agent Webhooks File inputs Compaction Counting tokens SDKs and CLI OpenAI SDK OpenAI CLI Cloud providers Amazon Bedrock Google Cloud Resources Changelog Deprecations Supported countries OpenAI Crawlers Terms and policies Legacy APIs Migrate from Agent Builder Migrate from Evals Fine-tuning Optimization cycle Supervised fine-tuning Vision fin"
+        "excerpt": "steering Persistent reasoning Multi-agent Webhooks File inputs Audio understanding Video understanding Compaction Counting tokens SDKs and CLI OpenAI SDK OpenAI CLI Cloud providers Amazon Bedrock Google Cloud Resources Changelog Deprecations Supported countries OpenAI Crawlers Terms and policies Legacy APIs Migrate from Agent Builder Migrate from Evals Fine-tuning Optimization cycle Supervised fine-tuning Vision fin"
       },
       {
         "keyword": "IDE",
@@ -214,7 +214,7 @@
     "title": "Codex CLI",
     "url": "https://developers.openai.com/codex/cli",
     "type": "official",
-    "fetched_at": "20261211T145526Z",
+    "fetched_at": "20261212T144152Z",
     "status": 200,
     "error": null,
     "page_title": "Codex CLI | ChatGPT Learn",
@@ -319,7 +319,7 @@
     "title": "Codex IDE",
     "url": "https://developers.openai.com/codex/ide",
     "type": "official",
-    "fetched_at": "20261211T145526Z",
+    "fetched_at": "20261212T144152Z",
     "status": 200,
     "error": null,
     "page_title": "Codex IDE extension | ChatGPT Learn",
@@ -354,7 +354,7 @@
       },
       {
         "keyword": "CLI",
-        "excerpt": "ation state Background mode Streaming WebSocket mode Mid-turn steering Multi-agent Webhooks File inputs Compaction Counting tokens SDKs and CLI OpenAI SDK OpenAI CLI Cloud providers Amazon Bedrock Google Cloud Resources Changelog Deprecations Supported countries OpenAI Crawlers Terms and policies Legacy APIs Migrate from Agent Builder Migrate from Evals Fine-tuning Optimization cycle Supervised fine-tuning Vision fin"
+        "excerpt": "steering Persistent reasoning Multi-agent Webhooks File inputs Audio understanding Video understanding Compaction Counting tokens SDKs and CLI OpenAI SDK OpenAI CLI Cloud providers Amazon Bedrock Google Cloud Resources Changelog Deprecations Supported countries OpenAI Crawlers Terms and policies Legacy APIs Migrate from Agent Builder Migrate from Evals Fine-tuning Optimization cycle Supervised fine-tuning Vision fin"
       },
       {
         "keyword": "IDE",
@@ -424,7 +424,7 @@
     "title": "Codex Authentication",
     "url": "https://developers.openai.com/codex/auth",
     "type": "official",
-    "fetched_at": "20261211T145526Z",
+    "fetched_at": "20261212T144152Z",
     "status": 200,
     "error": null,
     "page_title": "Authentication | ChatGPT Learn",
@@ -459,7 +459,7 @@
       },
       {
         "keyword": "CLI",
-        "excerpt": "ation state Background mode Streaming WebSocket mode Mid-turn steering Multi-agent Webhooks File inputs Compaction Counting tokens SDKs and CLI OpenAI SDK OpenAI CLI Cloud providers Amazon Bedrock Google Cloud Resources Changelog Deprecations Supported countries OpenAI Crawlers Terms and policies Legacy APIs Migrate from Agent Builder Migrate from Evals Fine-tuning Optimization cycle Supervised fine-tuning Vision fin"
+        "excerpt": "steering Persistent reasoning Multi-agent Webhooks File inputs Audio understanding Video understanding Compaction Counting tokens SDKs and CLI OpenAI SDK OpenAI CLI Cloud providers Amazon Bedrock Google Cloud Resources Changelog Deprecations Supported countries OpenAI Crawlers Terms and policies Legacy APIs Migrate from Agent Builder Migrate from Evals Fine-tuning Optimization cycle Supervised fine-tuning Vision fin"
       },
       {
         "keyword": "IDE",
@@ -529,7 +529,7 @@
     "title": "Codex Config Reference",
     "url": "https://developers.openai.com/codex/config-reference",
     "type": "official",
-    "fetched_at": "20261211T145526Z",
+    "fetched_at": "20261212T144152Z",
     "status": 200,
     "error": null,
     "page_title": "Configuration Reference | ChatGPT Learn",
@@ -568,7 +568,7 @@
       },
       {
         "keyword": "CLI",
-        "excerpt": "ation state Background mode Streaming WebSocket mode Mid-turn steering Multi-agent Webhooks File inputs Compaction Counting tokens SDKs and CLI OpenAI SDK OpenAI CLI Cloud providers Amazon Bedrock Google Cloud Resources Changelog Deprecations Supported countries OpenAI Crawlers Terms and policies Legacy APIs Migrate from Agent Builder Migrate from Evals Fine-tuning Optimization cycle Supervised fine-tuning Vision fin"
+        "excerpt": "steering Persistent reasoning Multi-agent Webhooks File inputs Audio understanding Video understanding Compaction Counting tokens SDKs and CLI OpenAI SDK OpenAI CLI Cloud providers Amazon Bedrock Google Cloud Resources Changelog Deprecations Supported countries OpenAI Crawlers Terms and policies Legacy APIs Migrate from Agent Builder Migrate from Evals Fine-tuning Optimization cycle Supervised fine-tuning Vision fin"
       },
       {
         "keyword": "IDE",
@@ -638,7 +638,7 @@
     "title": "openai/codex Releases",
     "url": "https://github.com/openai/codex/releases",
     "type": "github",
-    "fetched_at": "20261211T145526Z",
+    "fetched_at": "20261212T144152Z",
     "status": 200,
     "error": null,
     "page_title": "Releases · openai/codex · GitHub",
@@ -665,7 +665,7 @@
       },
       {
         "keyword": "IDE",
-        "excerpt": "1 0.176.1 0.178.0-alpha.3 0.177.0 0.178.0-alpha.2 0.178.0-alpha.1 0.177.0-alpha.7 0.177.0-alpha.6 0.177.0-alpha.5 0.177.0-alpha.4 Collapse sidebar Releases --> Releases · openai/codex 0.177.1 0.177.1 Latest Latest Compare Choose a tag to compare Sorry, something went wrong. Filter Loading Sorry, something went wrong. Uh oh! There was an error while loading. Please reload this page . No results found View all tags git"
+        "excerpt": "e 0.177.3 0.177.1 0.176.1 0.178.0-alpha.3 0.177.0 0.178.0-alpha.2 0.178.0-alpha.1 0.177.0-alpha.7 0.177.0-alpha.6 0.177.0-alpha.5 Collapse sidebar Releases --> Releases · openai/codex 0.177.3 0.177.3 Latest Latest Compare Choose a tag to compare Sorry, something went wrong. Filter Loading Sorry, something went wrong. Uh oh! There was an error while loading. Please reload this page . No results found View all tags git"
       },
       {
         "keyword": "GitHub",
@@ -685,7 +685,7 @@
       },
       {
         "keyword": "model",
-        "excerpt": "r managed gateway using existing credentials. ( #66513 ) Bug Fixes Ensure steering messages sent during automatic compaction reach the next model request. ( #66531 ) Preserve plugin mentions when recalling, editing, and resubmitting prompts. ( #66559 ) Allow five minutes for loading project instructions, preventing premature timeouts on slow environments. ( #66604 ) Prevent hook-controlled shell and patch arguments f"
+        "excerpt": "o results found View all tags github-actions released this 11 Dec 23:26 rust-v0.177.3 58a34cd New Features GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. ( #67276 ) Bug Fixes Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. ( #67276 ) Changelog Full Changelog: rust-v0.177.1...rust-v0.177.3 Assets"
       },
       {
         "keyword": "release",
@@ -703,18 +703,18 @@
     "title": "ChatGPT Release Notes",
     "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
     "type": "official",
-    "fetched_at": "20261211T145526Z",
+    "fetched_at": "20261212T144152Z",
     "status": 200,
     "error": null,
     "page_title": "ChatGPT release notes | OpenAI Help Center",
     "hits": [
       {
         "keyword": "Codex",
-        "excerpt": "nstead. For personal ChatGPT Pro users aged 18 and older in supported regions, predictions remain available in local and SSH threads in the Codex desktop app. We’re gradually expanding access to Codex cloud threads and to ChatGPT Work on desktop, web, and mobile. Generating suggestions doesn’t cost extra, use credits, or count toward usage limits. Normal limits and billing apply when you send a message. December 3, 2"
+        "excerpt": "Astra to turn a sketch into a website that works on phones and desktops, or compare two reports and explain where the evidence differs. In Codex, Astra can follow your project’s conventions and test the changes it makes. Access rolls out in stages to eligible Plus, Pro, Business, Enterprise, and Edu accounts. Open Work and choose GPT-6.3 Astra from the model picker. In Codex, choose the model in the app or use /mode"
       },
       {
         "keyword": "ChatGPT",
-        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 14 hours ago December 10, 2026 Shop your ChatGPT Images Designs and Merchandise Now you"
+        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 18 hours ago December 11, 2026 GPT-6.3 Astra in ChatGPT We’re rolling out GPT-6.3 Astra"
       },
       {
         "keyword": "agent",
@@ -742,11 +742,11 @@
       },
       {
         "keyword": "CLI",
-        "excerpt": "ading a photo. On mobile, tap the shopping bag in the bottom-left corner of the image ChatGPT creates. On the web, hover over the image and click Shop . Don’t see the option? Ask “How can I order this?” in the same chat. Choose a product, preview your design and add it to your cart. Check out with our partner Fourthwall, who’ll print and ship your gift. You’ll see an estimated delivery date at checkout. Ordering is r"
+        "excerpt": "ise, and Edu accounts. Open Work and choose GPT-6.3 Astra from the model picker. In Codex, choose the model in the app or use /model in the CLI. On Plus and Pro, GPT-6.3 Astra can replace a saved GPT-6.2 Astra selection in Work. An existing conversation may still show GPT-6.2 Astra, especially on mobile - check the model picker to see if you can switch. Read more about models in ChatGPT and ChatGPT Work and Codex . A"
       },
       {
         "keyword": "IDE",
-        "excerpt": "ise Now you can order custom gifts with designs you create using ChatGPT Images. Here’s how: Create a new image on Instant by describing an idea or uploading a photo. On mobile, tap the shopping bag in the bottom-left corner of the image ChatGPT creates. On the web, hover over the image and click Shop . Don’t see the option? Ask “How can I order this?” in the same chat. Choose a product, preview your design and add i"
+        "excerpt": "alysis. You can ask Astra to turn a sketch into a website that works on phones and desktops, or compare two reports and explain where the evidence differs. In Codex, Astra can follow your project’s conventions and test the changes it makes. Access rolls out in stages to eligible Plus, Pro, Business, Enterprise, and Edu accounts. Open Work and choose GPT-6.3 Astra from the model picker. In Codex, choose the model in t"
       },
       {
         "keyword": "GitHub",
@@ -770,11 +770,11 @@
       },
       {
         "keyword": "model",
-        "excerpt": "hen 1Password is offered, you can choose and approve a saved login from your connected 1Password vault. Your password isn’t shown to the AI model. When you’re prompted to sign in, select 1Password . You can connect a personal 1Password account hosted on 1password.com during sign-in or in Settings > Passwords . You can disconnect 1Password at any time. For step-by-step instructions, see Using cloud browser in ChatGPT"
+        "excerpt": "akes. Access rolls out in stages to eligible Plus, Pro, Business, Enterprise, and Edu accounts. Open Work and choose GPT-6.3 Astra from the model picker. In Codex, choose the model in the app or use /model in the CLI. On Plus and Pro, GPT-6.3 Astra can replace a saved GPT-6.2 Astra selection in Work. An existing conversation may still show GPT-6.2 Astra, especially on mobile - check the model picker to see if you can"
       },
       {
         "keyword": "release",
-        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 14 hours ago December 10, 2026 Shop your ChatGPT Images Designs and Merchandise Now you can orde"
+        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 18 hours ago December 11, 2026 GPT-6.3 Astra in ChatGPT We’re rolling out GPT-6.3 Astra with imp"
       },
       {
         "keyword": "developer",
@@ -801,14 +801,14 @@
         "excerpt": "account while hiding them from regular chat history, pinned chats, and search. Open them with your 4-digit account PIN or supported device authentication. Your retention and model-improvement settings stay unchanged. Locked chats are rolling out gradually to Free, Go, Plus, and Pro users on the web, in the iOS and Android apps, and in the new ChatGPT desktop app for macOS and Windows. To lock a chat, open a chat’s m"
       }
     ],
-    "text_sample": "ChatGPT release notes | OpenAI Help Center OpenAI Support All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 14 hours ago December 10, 2026 Shop your ChatGPT Images Designs and Merchandise Now you can order custom gifts with designs you create using ChatGPT Images. Here’s how: Create a new image on Instant by describing an idea or uploading a photo. On mobile, tap the shopping bag in the bottom-left corner of the image ChatGPT creates. On the web, hover over the image and click Shop . Don’t see the option? Ask “How can I order this?” in the same chat. Choose a product, preview your design and add it to your cart. Check out with our partner Fourthwall, who’ll print and ship your gift. You’ll see an estimated delivery date at checkout. Ordering is rolling out in the U.S. only. It’s available for new images created in that chat. To use an existing image, upload it or choose it from your Library and ask ChatGPT to recreate it. Not all product types are supported, and we’re working to expand the catalog over time. December 9, 2026 Connect your lab results and find healthcare appointments in ChatGPT You can now connect your lab results from Labcorp and Quest Diagnostics to Health in ChatGPT to see how they’ve changed over time or prepare questions for your next doctor’s visit. Open Health in ChatGPT to"
+    "text_sample": "ChatGPT release notes | OpenAI Help Center OpenAI Support All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 18 hours ago December 11, 2026 GPT-6.3 Astra in ChatGPT We’re rolling out GPT-6.3 Astra with improvements to coding, visual design, and analysis. You can ask Astra to turn a sketch into a website that works on phones and desktops, or compare two reports and explain where the evidence differs. In Codex, Astra can follow your project’s conventions and test the changes it makes. Access rolls out in stages to eligible Plus, Pro, Business, Enterprise, and Edu accounts. Open Work and choose GPT-6.3 Astra from the model picker. In Codex, choose the model in the app or use /model in the CLI. On Plus and Pro, GPT-6.3 Astra can replace a saved GPT-6.2 Astra selection in Work. An existing conversation may still show GPT-6.2 Astra, especially on mobile - check the model picker to see if you can switch. Read more about models in ChatGPT and ChatGPT Work and Codex . Analyze uploaded videos with GPT-6.3 Astra With GPT-6.3 Astra, you can ask about what you see and hear in an uploaded video. Try attaching a screen recording and asking what changed on screen just before an alert sounded. Include a timestamp and check important details against the original recording. Analysis can be incomplete or inaccurate,"
   },
   {
     "id": "openai_news",
     "title": "OpenAI News",
     "url": "https://openai.com/news/",
     "type": "industry",
-    "fetched_at": "20261211T145526Z",
+    "fetched_at": "20261212T144152Z",
     "status": 200,
     "error": null,
     "page_title": "OpenAI News | OpenAI",
@@ -823,7 +823,7 @@
       },
       {
         "keyword": "IDE",
-        "excerpt": "neering Science Security Intelligence Age Global Affairs AI Adoption Applied AI All Filter Sort Switch cards to show Media Switch cards to hide Media Reconstructing molecular structures with AI Research Dec 10, 2026 Preventing violence-related harm in ChatGPT Safety and Alignment Dec 9, 2026 How Mazda and OpenAI are rethinking automotive design with Astra AI Adoption Dec 9, 2026 How much water and electricity does AI"
+        "excerpt": "neering Science Security Intelligence Age Global Affairs AI Adoption Applied AI All Filter Sort Switch cards to show Media Switch cards to hide Media Introducing GPT‑6.3 Astra Product Dec 11, 2026 GPT‑6.3 Astra System Card Publication Dec 11, 2026 (opens in a new window) Reconstructing molecular structures with AI Research Dec 10, 2026 Preventing violence-related harm in ChatGPT Safety and Alignment Dec 9, 2026 How M"
       },
       {
         "keyword": "plugins",
@@ -831,7 +831,7 @@
       },
       {
         "keyword": "model",
-        "excerpt": "bal Affairs Dec 9, 2026 Scaling a coordinated response to critical vulnerabilities Security Dec 8, 2026 Millennium expands access to OpenAI models and expertise Company Dec 8, 2026 Joint statement from OpenAI and Anthropic on recent advances in cryptography Security Dec 5, 2026 How we measure alignment Safety and Alignment Dec 3, 2026 The demand for frontier intelligence Research Dec 2, 2026 Load more Research Resear"
+        "excerpt": "bal Affairs Dec 9, 2026 Scaling a coordinated response to critical vulnerabilities Security Dec 8, 2026 Millennium expands access to OpenAI models and expertise Company Dec 8, 2026 Joint statement from OpenAI and Anthropic on recent advances in cryptography Security Dec 5, 2026 Load more Research Research Index Research Overview Economic Research Latest Advancements GPT-6.3 Astra GPT-6.2 GPT-6.1 Sol GPT-6 Astra Safet"
       },
       {
         "keyword": "release",
@@ -842,14 +842,14 @@
         "excerpt": "OpenAI News | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI All Company Research Product Safety and Alignment Eng"
       }
     ],
-    "text_sample": "OpenAI News | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI All Company Research Product Safety and Alignment Engineering Science Security Intelligence Age Global Affairs AI Adoption Applied AI All Filter Sort Switch cards to show Media Switch cards to hide Media Reconstructing molecular structures with AI Research Dec 10, 2026 Preventing violence-related harm in ChatGPT Safety and Alignment Dec 9, 2026 How Mazda and OpenAI are rethinking automotive design with Astra AI Adoption Dec 9, 2026 How much water and electricity does AI use? Global Affairs Dec 9, 2026 Scaling a coordinated response to critical vulnerabilities Security Dec 8, 2026 Millennium expands access to OpenAI models and expertise Company Dec 8, 2026 Joint statement from OpenAI and Anthropic on recent advances in cryptography Security Dec 5, 2026 How we measure alignment Safety and Alignment Dec 3, 2026 The demand for frontier intelligence Research Dec 2, 2026 Load more Research Research Index Research Overview Economic Research Latest Advancements GPT-6.2 GPT-6.1 Sol GPT-6 Astra GPT-5.6 Safety Deployment Safety (opens in a new window) Security & Privacy Trust & Transparency Product"
+    "text_sample": "OpenAI News | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI All Company Research Product Safety and Alignment Engineering Science Security Intelligence Age Global Affairs AI Adoption Applied AI All Filter Sort Switch cards to show Media Switch cards to hide Media Introducing GPT‑6.3 Astra Product Dec 11, 2026 GPT‑6.3 Astra System Card Publication Dec 11, 2026 (opens in a new window) Reconstructing molecular structures with AI Research Dec 10, 2026 Preventing violence-related harm in ChatGPT Safety and Alignment Dec 9, 2026 How Mazda and OpenAI are rethinking automotive design with Astra AI Adoption Dec 9, 2026 How much water and electricity does AI use? Global Affairs Dec 9, 2026 Scaling a coordinated response to critical vulnerabilities Security Dec 8, 2026 Millennium expands access to OpenAI models and expertise Company Dec 8, 2026 Joint statement from OpenAI and Anthropic on recent advances in cryptography Security Dec 5, 2026 Load more Research Research Index Research Overview Economic Research Latest Advancements GPT-6.3 Astra GPT-6.2 GPT-6.1 Sol GPT-6 Astra Safety Deployment Safety (opens in a new window) Security & Privacy Trust & Transpar"
   },
   {
     "id": "openai_research",
     "title": "OpenAI Research",
     "url": "https://openai.com/research/",
     "type": "industry",
-    "fetched_at": "20261211T145526Z",
+    "fetched_at": "20261212T144152Z",
     "status": 200,
     "error": null,
     "page_title": "Research | OpenAI",
@@ -868,11 +868,11 @@
       },
       {
         "keyword": "model",
-        "excerpt": "AGI benefits all of humanity. View research index Learn about safety Focus areas We advance the science of AI through research on frontier models, reasoning, multimodal systems, and safe deployment. GPT OpenAI’s GPT series models are fast, versatile, and cost-efficient AI systems designed to understand context, generate content, and reason across text, images, and more. GPT‑6.2 Astra and Sol: A new standard for prof"
+        "excerpt": "AGI benefits all of humanity. View research index Learn about safety Focus areas We advance the science of AI through research on frontier models, reasoning, multimodal systems, and safe deployment. GPT OpenAI’s GPT series models are fast, versatile, and cost-efficient AI systems designed to understand context, generate content, and reason across text, images, and more. Expanding what you can build with AI Release D"
       },
       {
         "keyword": "release",
-        "excerpt": "understand context, generate content, and reason across text, images, and more. GPT‑6.2 Astra and Sol: A new standard for professional work Release Nov 17, 2026 18 min read Complex coding and professional work at a lower cost Release Sep 29, 2026 12 min read GPT‑6 Astra: A new generation of intelligence Release Sep 3, 2026 28 min read Visual Our research on visual and multimodal AI has led to advances in image genera"
+        "excerpt": "AI systems designed to understand context, generate content, and reason across text, images, and more. Expanding what you can build with AI Release Dec 11, 2026 GPT‑6.2 Astra and Sol: A new standard for professional work Release Nov 17, 2026 18 min read Complex coding and professional work at a lower cost Release Sep 29, 2026 12 min read Visual Our research on visual and multimodal AI has led to advances in image gen"
       },
       {
         "keyword": "developer",
@@ -880,17 +880,17 @@
       },
       {
         "keyword": "image generation",
-        "excerpt": "ra: A new generation of intelligence Release Sep 3, 2026 28 min read Visual Our research on visual and multimodal AI has led to advances in image generation, vision-language understanding, and models that can reason across images and text. Sharper details, faster generation, and more precise editing ChatGPT Images 2.5 Sep 8, 2026 6 min read A state-of-the-art model that makes precise, immediately usable visuals ChatG"
+        "excerpt": "d professional work at a lower cost Release Sep 29, 2026 12 min read Visual Our research on visual and multimodal AI has led to advances in image generation, vision-language understanding, and models that can reason across images and text. Sharper details, faster generation, and more precise editing ChatGPT Images 2.5 Sep 8, 2026 6 min read A state-of-the-art model that makes precise, immediately usable visuals ChatG"
       }
     ],
-    "text_sample": "Research | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI Research Pioneering research on the path to AGI We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems. Our mission is to ensure that AGI benefits all of humanity. View research index Learn about safety Focus areas We advance the science of AI through research on frontier models, reasoning, multimodal systems, and safe deployment. GPT OpenAI’s GPT series models are fast, versatile, and cost-efficient AI systems designed to understand context, generate content, and reason across text, images, and more. GPT‑6.2 Astra and Sol: A new standard for professional work Release Nov 17, 2026 18 min read Complex coding and professional work at a lower cost Release Sep 29, 2026 12 min read GPT‑6 Astra: A new generation of intelligence Release Sep 3, 2026 28 min read Visual Our research on visual and multimodal AI has led to advances in image generation, vision-language understanding, and models that can reason across images and text. Sharper details, faster generation, and more precise editing ChatGPT Images 2.5 Sep 8, 2026 6 min rea"
+    "text_sample": "Research | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI Research Pioneering research on the path to AGI We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems. Our mission is to ensure that AGI benefits all of humanity. View research index Learn about safety Focus areas We advance the science of AI through research on frontier models, reasoning, multimodal systems, and safe deployment. GPT OpenAI’s GPT series models are fast, versatile, and cost-efficient AI systems designed to understand context, generate content, and reason across text, images, and more. Expanding what you can build with AI Release Dec 11, 2026 GPT‑6.2 Astra and Sol: A new standard for professional work Release Nov 17, 2026 18 min read Complex coding and professional work at a lower cost Release Sep 29, 2026 12 min read Visual Our research on visual and multimodal AI has led to advances in image generation, vision-language understanding, and models that can reason across images and text. Sharper details, faster generation, and more precise editing ChatGPT Images 2.5 Sep 8, 2026 6 min read A state-of-the-art"
   },
   {
     "id": "github_ai_ml",
     "title": "GitHub AI & ML Blog",
     "url": "https://github.blog/ai-and-ml/",
     "type": "industry",
-    "fetched_at": "20261211T145526Z",
+    "fetched_at": "20261212T144152Z",
     "status": 200,
     "error": null,
     "page_title": "The latest on AI & ML - The GitHub Blog",
@@ -943,7 +943,7 @@
     "title": "GitHub Changelog",
     "url": "https://github.blog/changelog/",
     "type": "industry",
-    "fetched_at": "20261211T145526Z",
+    "fetched_at": "20261212T144152Z",
     "status": 200,
     "error": null,
     "page_title": "GitHub Changelog",
@@ -1006,7 +1006,7 @@
       },
       {
         "keyword": "release",
-        "excerpt": "log Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.10 Improvement Issue statuses and repository boards preview improvements Projects and Issues DEC.10 Release Programmatic tool calling in GitHub Copilot × Copilot CLI … +1 DEC.10 Release Issue artifact"
+        "excerpt": "log Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.12 Release GPT-6.3 Astra in GitHub Copilot Copilot DEC.12 Improvement Improvements to GitHub Copilot usage reporting × Copilot Enterprise Management Tools Account Management … +2 DEC.10 Improvement Is"
       },
       {
         "keyword": "developer",
@@ -1041,14 +1041,14 @@
         "excerpt": "provement CodeQL 2.27.5/6 improves precision and updates bundled JDK Application Security DEC.4 Improvement GitHub Copilot server-to-server authentication is now generally available Copilot DEC.4 Improvement Pull request Overview updates for comments and reviews Collaboration Tools DEC.3 Release Copilot code review: Dependency vulnerability and license compliance scans × Copilot Supply Chain Security … +1 DEC.3 Relea"
       }
     ],
-    "text_sample": "GitHub Changelog Skip to content / Blog Changelog Docs Customer stories Try GitHub Copilot app See what's new Open menu Close menu Changelog Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.10 Improvement Issue statuses and repository boards preview improvements Projects and Issues DEC.10 Release Programmatic tool calling in GitHub Copilot × Copilot CLI … +1 DEC.10 Release Issue artifacts are now generally available Projects and Issues DEC.10 Improvement View and remove organization access to your npm packages Supply Chain Security DEC.10 Release GitHub Desktop 4.0: Copilot-assisted and per-account commits × Client Apps Copilot … +1 DEC.10 Release Image generation in GitHub Copilot is generally available Copilot DEC.10 Release Work with Word, Excel and PowerPoint files in the GitHub Copilot app Copilot DEC.9 Improvement Severity filters for GitHub Copilot code review Copilot DEC.8 Improvement Dependabot self-hosted runners will require Docker 23+ Supply Chain Security DEC.8 Improvement Dependabot alerts now pause on inactive repositories Supply Chain Security DEC.8 Improvement Manage custom pattern dry runs via REST API Application Security DEC.8 Release Secret scanning for GitHub Actions workflow logs is generall"
+    "text_sample": "GitHub Changelog Skip to content / Blog Changelog Docs Customer stories Try GitHub Copilot app See what's new Open menu Close menu Changelog Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.12 Release GPT-6.3 Astra in GitHub Copilot Copilot DEC.12 Improvement Improvements to GitHub Copilot usage reporting × Copilot Enterprise Management Tools Account Management … +2 DEC.10 Improvement Issue statuses and repository boards preview improvements Projects and Issues DEC.10 Release Programmatic tool calling in GitHub Copilot × Copilot CLI … +1 DEC.10 Release Issue artifacts are now generally available Projects and Issues DEC.10 Improvement View and remove organization access to your npm packages Supply Chain Security DEC.10 Release GitHub Desktop 4.0: Copilot-assisted and per-account commits × Client Apps Copilot … +1 DEC.10 Release Image generation in GitHub Copilot is generally available Copilot DEC.10 Release Work with Word, Excel and PowerPoint files in the GitHub Copilot app Copilot DEC.9 Improvement Severity filters for GitHub Copilot code review Copilot DEC.8 Improvement Dependabot self-hosted runners will require Docker 23+ Supply Chain Security DEC.8 Improvement Dependabot alerts now pause on inactive repositor"
   },
   {
     "id": "anthropic_news",
     "title": "Anthropic News",
     "url": "https://www.anthropic.com/news",
     "type": "industry",
-    "fetched_at": "20261211T145526Z",
+    "fetched_at": "20261212T144152Z",
     "status": 200,
     "error": null,
     "page_title": "Newsroom \\ Anthropic",
@@ -1087,7 +1087,7 @@
       },
       {
         "keyword": "model",
-        "excerpt": "Try Claude News Latest news December 11, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec 4, 2026 Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the adva"
+        "excerpt": "Try Claude News Latest news December 12, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec 4, 2026 Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the adva"
       },
       {
         "keyword": "release",
@@ -1099,21 +1099,21 @@
       },
       {
         "keyword": "Claude",
-        "excerpt": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 11, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec"
+        "excerpt": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 12, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec"
       },
       {
         "keyword": "workflow",
         "excerpt": "ing Agent Skills to the Agentic AI Foundation We’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025. Product Oct 22, 2026 Oct 22, 2026 Product Donating Agent Skills to the Age"
       }
     ],
-    "text_sample": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 11, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec 4, 2026 Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI. Announcements Dec 5, 2026 Joint statement from Anthropic and OpenAI on recent advances in cryptography We&#x27;re publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government&#x27;s call to move quickly to post-quantum standards. Announcements Oct 7, 2026 Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use. Announcements Sep 22, 2026 Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads. Science Oct 27, 2026 Early progress on accelerating drug development with Claude We&#x27;re at the start of"
+    "text_sample": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 12, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec 4, 2026 Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI. Announcements Dec 5, 2026 Joint statement from Anthropic and OpenAI on recent advances in cryptography We&#x27;re publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government&#x27;s call to move quickly to post-quantum standards. Announcements Oct 7, 2026 Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use. Announcements Sep 22, 2026 Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads. Science Oct 27, 2026 Early progress on accelerating drug development with Claude We&#x27;re at the start of"
   },
   {
     "id": "google_ai_developers",
     "title": "Google AI Developers Blog",
     "url": "https://developers.googleblog.com/en/search/?query=Gemini",
     "type": "industry",
-    "fetched_at": "20261211T145526Z",
+    "fetched_at": "20261212T144152Z",
     "status": 200,
     "error": null,
     "page_title": "Search - Google Developers Blog",
