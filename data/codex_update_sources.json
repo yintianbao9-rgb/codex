@@ -4,7 +4,7 @@
     "title": "Codex Changelog",
     "url": "https://developers.openai.com/codex/changelog",
     "type": "official",
-    "fetched_at": "20261215T192659Z",
+    "fetched_at": "20261216T114111Z",
     "status": 200,
     "error": null,
     "page_title": "ChatGPT & Codex changelog | ChatGPT Learn",
@@ -109,7 +109,7 @@
     "title": "Codex App",
     "url": "https://developers.openai.com/codex/app",
     "type": "official",
-    "fetched_at": "20261215T192659Z",
+    "fetched_at": "20261216T114111Z",
     "status": 200,
     "error": null,
     "page_title": "ChatGPT desktop app | ChatGPT Learn",
@@ -214,7 +214,7 @@
     "title": "Codex CLI",
     "url": "https://developers.openai.com/codex/cli",
     "type": "official",
-    "fetched_at": "20261215T192659Z",
+    "fetched_at": "20261216T114111Z",
     "status": 200,
     "error": null,
     "page_title": "Codex CLI | ChatGPT Learn",
@@ -319,7 +319,7 @@
     "title": "Codex IDE",
     "url": "https://developers.openai.com/codex/ide",
     "type": "official",
-    "fetched_at": "20261215T192659Z",
+    "fetched_at": "20261216T114111Z",
     "status": 200,
     "error": null,
     "page_title": "Codex IDE extension | ChatGPT Learn",
@@ -424,7 +424,7 @@
     "title": "Codex Authentication",
     "url": "https://developers.openai.com/codex/auth",
     "type": "official",
-    "fetched_at": "20261215T192659Z",
+    "fetched_at": "20261216T114111Z",
     "status": 200,
     "error": null,
     "page_title": "Authentication | ChatGPT Learn",
@@ -529,7 +529,7 @@
     "title": "Codex Config Reference",
     "url": "https://developers.openai.com/codex/config-reference",
     "type": "official",
-    "fetched_at": "20261215T192659Z",
+    "fetched_at": "20261216T114111Z",
     "status": 200,
     "error": null,
     "page_title": "Configuration Reference | ChatGPT Learn",
@@ -638,7 +638,7 @@
     "title": "openai/codex Releases",
     "url": "https://github.com/openai/codex/releases",
     "type": "github",
-    "fetched_at": "20261215T192659Z",
+    "fetched_at": "20261216T114111Z",
     "status": 200,
     "error": null,
     "page_title": "Releases · openai/codex · GitHub",
@@ -648,20 +648,48 @@
         "excerpt": "Releases · openai/codex · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and e"
       },
       {
+        "keyword": "ChatGPT",
+        "excerpt": "ows users can now open Cloud chats through the experimental /agents integration. In Cloud chats, type $ to choose uploaded skills, built-in ChatGPT skills, or skills from installed plugins. ( #66826 , #66867 , #66941 , #67294 ) Choose a custom MCP footer from /statusline in local chats without enabling an experimental setting or restarting Codex. ( #66774 ) /status shows monthly spending for supported providers and g"
+      },
+      {
         "keyword": "agent",
         "excerpt": "itHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning a"
+      },
+      {
+        "keyword": "agents",
+        "excerpt": "current turn, even while it sleeps. ( #67312 , #67313 , #67314 , #67315 ) Windows users can now open Cloud chats through the experimental /agents integration. In Cloud chats, type $ to choose uploaded skills, built-in ChatGPT skills, or skills from installed plugins. ( #66826 , #66867 , #66941 , #67294 ) Choose a custom MCP footer from /statusline in local chats without enabling an experimental setting or restarting"
       },
       {
         "keyword": "automation",
         "excerpt": "tory hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certi"
       },
       {
+        "keyword": "CLI",
+        "excerpt": "ring shutdown or after startup fails. ( #66779 ) Documentation The custom status line guide explains how to check which UI elements a Codex client supports and handle older clients. ( #66773 ) The app-server reference shows how to load images and tool output on demand when reading chat history. ( #66785 , #67260 ) Chores Linux x86-64 musl builds now run on older CPUs that lack AVX or BMI2. ( #66998 ) The exec server"
+      },
+      {
         "keyword": "IDE",
-        "excerpt": "pha.3 0.179.0-alpha.2 0.178.0-alpha.7 0.178.0-alpha.6 0.178.0-alpha.5.2 0.178.0-alpha.5.1 0.177.4 0.178.0-alpha.5 0.178.0-alpha.4 Collapse sidebar Releases --> Releases · openai/codex 0.179.0-alpha.4 0.179.0-alpha.4 Pre-release Pre-release Compare Choose a tag to compare Sorry, something went wrong. Filter Loading Sorry, something went wrong. Uh oh! There was an error while loading. Please reload this page . No resul"
+        "excerpt": "pha.5 0.178.0 0.179.0-alpha.4 0.179.0-alpha.3 0.179.0-alpha.2 0.178.0-alpha.7 0.178.0-alpha.6 0.178.0-alpha.5.2 0.178.0-alpha.5.1 Collapse sidebar Releases --> Releases · openai/codex 0.180.0-alpha.2 0.180.0-alpha.2 Pre-release Pre-release Compare Choose a tag to compare Sorry, something went wrong. Filter Loading Sorry, something went wrong. Uh oh! There was an error while loading. Please reload this page . No resul"
       },
       {
         "keyword": "GitHub",
         "excerpt": "Releases · openai/codex · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforceme"
+      },
+      {
+        "keyword": "MCP",
+        "excerpt": "to choose uploaded skills, built-in ChatGPT skills, or skills from installed plugins. ( #66826 , #66867 , #66941 , #67294 ) Choose a custom MCP footer from /statusline in local chats without enabling an experimental setting or restarting Codex. ( #66774 ) /status shows monthly spending for supported providers and gateways. Codex warns you at 70% and 85% of your spending limit. ( #66752 , #66772 , #66783 ) codex exec"
+      },
+      {
+        "keyword": "plugins",
+        "excerpt": "h the experimental /agents integration. In Cloud chats, type $ to choose uploaded skills, built-in ChatGPT skills, or skills from installed plugins. ( #66826 , #66867 , #66941 , #67294 ) Choose a custom MCP footer from /statusline in local chats without enabling an experimental setting or restarting Codex. ( #66774 ) /status shows monthly spending for supported providers and gateways. Codex warns you at 70% and 85% o"
+      },
+      {
+        "keyword": "skills",
+        "excerpt": "4 , #67315 ) Windows users can now open Cloud chats through the experimental /agents integration. In Cloud chats, type $ to choose uploaded skills, built-in ChatGPT skills, or skills from installed plugins. ( #66826 , #66867 , #66941 , #67294 ) Choose a custom MCP footer from /statusline in local chats without enabling an experimental setting or restarting Codex. ( #66774 ) /status shows monthly spending for supporte"
+      },
+      {
+        "keyword": "model",
+        "excerpt": "this 15 Dec 22:13 rust-v0.178.0 1009efd New Features New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose Try in this thread to switch without changing your saved default. ( #67276 , #67370 , #67380 ) In supported chats, run /goal on its own, then send your task. Use /persistent to toggle Persistent mode and Tab to steer the current turn, even while it sleeps"
       },
       {
         "keyword": "release",
@@ -670,6 +698,10 @@
       {
         "keyword": "developer",
         "excerpt": "nvironments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in"
+      },
+      {
+        "keyword": "config",
+        "excerpt": "5 Dec 22:13 rust-v0.178.0 1009efd New Features New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose Try in this thread to switch without changing your saved default. ( #67276 , #67370 , #67380 ) In supported chats, run /goal on its own, then send your task. Use /persistent to toggle Persistent mode and Tab to steer the current turn, even while it sleeps. ( #6"
       }
     ],
     "text_sample": "Releases · openai/codex · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Univ"
@@ -679,7 +711,7 @@
     "title": "ChatGPT Release Notes",
     "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
     "type": "official",
-    "fetched_at": "20261215T192659Z",
+    "fetched_at": "20261216T114111Z",
     "status": 200,
     "error": null,
     "page_title": "ChatGPT release notes | OpenAI Help Center",
@@ -690,7 +722,7 @@
       },
       {
         "keyword": "ChatGPT",
-        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 2 hours ago December 15, 2026 Email your dot on ChatGPT Plus We’re rolling out email for"
+        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 16 hours ago December 15, 2026 Email your dot on ChatGPT Plus We’"
       },
       {
         "keyword": "agent",
@@ -746,11 +778,11 @@
       },
       {
         "keyword": "model",
-        "excerpt": "Work tabs. For more complex tasks, ChatGPT can automatically switch from Instant to higher reasoning. With medium reasoning or higher, any model can also create or edit files in the cloud and use ChatGPT’s built-in browser to take action on the web. You still have access to the same models on your plan. Select the model name in the message box to open the slider. You can also choose higher reasoning from the start t"
+        "excerpt": "in Read Aloud We’re rolling out improved voices in Read Aloud in ChatGPT. If you prefer the older voices, you can switch back to the older model for the next 21 days: Open ChatGPT on the web (this setting is unavailable on mobile apps.) Go to Settings → Voice → Read Aloud → Model . Select Legacy . This setting is only available on the web, but your choice applies across all your devices. You can switch back to Lates"
       },
       {
         "keyword": "release",
-        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 2 hours ago December 15, 2026 Email your dot on ChatGPT Plus We’re rolling out email for dots on"
+        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 16 hours ago December 15, 2026 Email your dot on ChatGPT Plus We’re rolli"
       },
       {
         "keyword": "developer",
@@ -777,14 +809,14 @@
         "excerpt": "account while hiding them from regular chat history, pinned chats, and search. Open them with your 4-digit account PIN or supported device authentication. Your retention and model-improvement settings stay unchanged. Locked chats are rolling out gradually to Free, Go, Plus, and Pro users on the web, in the iOS and Android apps, and in the new ChatGPT desktop app for macOS and Windows. To lock a chat, open a chat’s m"
       }
     ],
-    "text_sample": "ChatGPT release notes | OpenAI Help Center OpenAI Support All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 2 hours ago December 15, 2026 Email your dot on ChatGPT Plus We’re rolling out email for dots on ChatGPT Plus. Once you have access, you can claim an email address for your dot and send it tasks from your inbox, forward a thread or attachment, or CC your dot on a conversation and tell it how to help. Your dot can email you back and send updates. You don’t need to connect your inbox to ChatGPT. For example, forward a contractor’s invoice and ask your dot how it compares against the quote, or CC your dot on a scheduling thread and ask it to find a time that works for everyone. On Plus, Pro, and Business, you can also ask your dot to email other people on your behalf. For example, ask your dot to email a few local venues to see which ones can host your team dinner. It can send the emails from its own address, read the replies, and compare prices and availability for you. Anyone you email through your dot can reply, but only you can give it instructions. If you’ve already approved what to send and who to send it to, your dot can send the email without asking again. Your dot keeps you in CC by default unless you ask it to leave you off. On Enterprise, your dot still receives email only from you"
+    "text_sample": "ChatGPT release notes | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 16 hours ago December 15, 2026 Email your dot on ChatGPT Plus We’re rolling out email for dots on ChatGPT Plus. Once you have access, you can claim an email address for your dot and send it tasks from your inbox, forward a thread or attachment, or CC your dot on a conversation and tell it how to help. Your dot can email you back and send updates. You don’t need to connect your inbox to ChatGPT. For example, forward a contractor’s invoice and ask your dot how it compares against the quote, or CC your dot on a scheduling thread and ask it to find a time that works for everyone. On Plus, Pro, and Business, you can also ask your dot to email other people on your behalf. For example, ask your dot to email a few local venues to see which ones can host your team dinner. It can send the emails from its own address, read the replies, and compare prices and availability for you. Anyone you email through your dot can reply, but only you can give it instructions. If you’ve already approved what to send and who to send it to, your dot can send the email without asking again. Your dot keeps you in CC by default unless you ask it to leave you off. On Enterprise, your dot still rece"
   },
   {
     "id": "openai_news",
     "title": "OpenAI News",
     "url": "https://openai.com/news/",
     "type": "industry",
-    "fetched_at": "20261215T192659Z",
+    "fetched_at": "20261216T114111Z",
     "status": 200,
     "error": null,
     "page_title": "OpenAI News | OpenAI",
@@ -825,7 +857,7 @@
     "title": "OpenAI Research",
     "url": "https://openai.com/research/",
     "type": "industry",
-    "fetched_at": "20261215T192659Z",
+    "fetched_at": "20261216T114111Z",
     "status": 200,
     "error": null,
     "page_title": "Research | OpenAI",
@@ -866,7 +898,7 @@
     "title": "GitHub AI & ML Blog",
     "url": "https://github.blog/ai-and-ml/",
     "type": "industry",
-    "fetched_at": "20261215T192659Z",
+    "fetched_at": "20261216T114111Z",
     "status": 200,
     "error": null,
     "page_title": "The latest on AI & ML - The GitHub Blog",
@@ -919,7 +951,7 @@
     "title": "GitHub Changelog",
     "url": "https://github.blog/changelog/",
     "type": "industry",
-    "fetched_at": "20261215T192659Z",
+    "fetched_at": "20261216T114111Z",
     "status": 200,
     "error": null,
     "page_title": "GitHub Changelog",
@@ -954,7 +986,7 @@
       },
       {
         "keyword": "IDE",
-        "excerpt": "Copilot Automations now learn from outcomes and self-improve × Copilot Universe ‘26 … +1 OCT.28 Release Copilot code review: Merge with confidence with Max and approvals × Copilot Universe ‘26 … +1 OCT.28 Improvement Create and manage Copilot Automations in Visual Studio Code × Copilot Universe ‘26 … +1 OCT.28 Improvement GitHub Actions adds multi-cloud compute to improve reliability × Actions Universe ‘26 … +1 OCT.2"
+        "excerpt": "026 Copilot DEC.15 Improvement Kimi K3.1 Pro is now available in GitHub Copilot Copilot DEC.15 Release GitHub Enterprise Cloud with data residency in India and Brazil is generally available Enterprise Management Tools DEC.15 Release GitHub Enterprise Server 3.23 is now generally available Enterprise Management Tools DEC.15 Release GitHub Copilot now supports computer use in cloud sessions Copilot DEC.15 Release Pull"
       },
       {
         "keyword": "GitHub",
@@ -978,11 +1010,11 @@
       },
       {
         "keyword": "model",
-        "excerpt": "tokens Supply Chain Security DEC.14 Improvement Package firewall now supports Python packages Supply Chain Security DEC.12 Release Decision models in GitHub Copilot × Copilot CLI Models … +2 DEC.12 Release GPT-6.3 Astra in GitHub Copilot Copilot DEC.12 Improvement Improvements to GitHub Copilot usage reporting × Copilot Enterprise Management Tools Account Management … +2 DEC.10 Improvement Issue statuses and reposito"
+        "excerpt": "Security DEC.16 Release On-demand secret scanning expands to VS Code Chat × Copilot Application Security … +1 DEC.15 Retired GitHub Copilot models deprecated on December 14, 2026 Copilot DEC.15 Improvement Kimi K3.1 Pro is now available in GitHub Copilot Copilot DEC.15 Release GitHub Enterprise Cloud with data residency in India and Brazil is generally available Enterprise Management Tools DEC.15 Release GitHub Enter"
       },
       {
         "keyword": "release",
-        "excerpt": "log Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.15 Release GitHub Copilot now supports computer use in cloud sessions Copilot DEC.15 Release Pull request artifacts are now in public preview Collaboration Tools DEC.15 Improvement Agent Merge in the"
+        "excerpt": "log Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.16 Improvement Secret scanning adds detectors for Datadog and Siemens Application Security DEC.16 Release On-demand secret scanning expands to VS Code Chat × Copilot Application Security … +1 DEC.15 R"
       },
       {
         "keyword": "developer",
@@ -1002,7 +1034,7 @@
       },
       {
         "keyword": "computer use",
-        "excerpt": "angelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.15 Release GitHub Copilot now supports computer use in cloud sessions Copilot DEC.15 Release Pull request artifacts are now in public preview Collaboration Tools DEC.15 Improvement Agent Merge in the cloud adds review fixes and easier rollout Copilot DEC.15 Improvement Copilot Automations: easier sharing and new tools"
+        "excerpt": ".15 Release GitHub Enterprise Server 3.23 is now generally available Enterprise Management Tools DEC.15 Release GitHub Copilot now supports computer use in cloud sessions Copilot DEC.15 Release Pull request artifacts are now in public preview Collaboration Tools DEC.15 Improvement Agent Merge in the cloud adds review fixes and easier rollout Copilot DEC.15 Improvement Copilot Automations: easier sharing and new tools"
       },
       {
         "keyword": "image generation",
@@ -1017,14 +1049,14 @@
         "excerpt": "provement CodeQL 2.27.5/6 improves precision and updates bundled JDK Application Security DEC.4 Improvement GitHub Copilot server-to-server authentication is now generally available Copilot DEC.4 Improvement Pull request Overview updates for comments and reviews Collaboration Tools DEC.3 Release Copilot code review: Dependency vulnerability and license compliance scans × Copilot Supply Chain Security … +1 DEC.3 Relea"
       }
     ],
-    "text_sample": "GitHub Changelog Skip to content / Blog Changelog Docs Customer stories Try GitHub Copilot app See what's new Open menu Close menu Changelog Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.15 Release GitHub Copilot now supports computer use in cloud sessions Copilot DEC.15 Release Pull request artifacts are now in public preview Collaboration Tools DEC.15 Improvement Agent Merge in the cloud adds review fixes and easier rollout Copilot DEC.15 Improvement Copilot Automations: easier sharing and new tools Copilot DEC.15 Improvement Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount × Copilot Application Security Supply Chain Security … +2 DEC.15 Release GitHub Noodles is in technical preview × Collaboration Tools Copilot … +1 DEC.15 Release New ways to build and test with Copilot in the cloud Copilot DEC.15 Release Trigger Dependabot version updates with the REST API Supply Chain Security DEC.14 Retired npm to end direct publishing with bypass-2FA tokens Supply Chain Security DEC.14 Improvement Package firewall now supports Python packages Supply Chain Security DEC.12 Release Decision models in GitHub Copilot × Copilot CLI Models … +2 DEC.12 Release GPT-6.3 Astra in GitHub "
+    "text_sample": "GitHub Changelog Skip to content / Blog Changelog Docs Customer stories Try GitHub Copilot app See what's new Open menu Close menu Changelog Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.16 Improvement Secret scanning adds detectors for Datadog and Siemens Application Security DEC.16 Release On-demand secret scanning expands to VS Code Chat × Copilot Application Security … +1 DEC.15 Retired GitHub Copilot models deprecated on December 14, 2026 Copilot DEC.15 Improvement Kimi K3.1 Pro is now available in GitHub Copilot Copilot DEC.15 Release GitHub Enterprise Cloud with data residency in India and Brazil is generally available Enterprise Management Tools DEC.15 Release GitHub Enterprise Server 3.23 is now generally available Enterprise Management Tools DEC.15 Release GitHub Copilot now supports computer use in cloud sessions Copilot DEC.15 Release Pull request artifacts are now in public preview Collaboration Tools DEC.15 Improvement Agent Merge in the cloud adds review fixes and easier rollout Copilot DEC.15 Improvement Copilot Automations: easier sharing and new tools Copilot DEC.15 Improvement Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount × Copilot Application Se"
   },
   {
     "id": "anthropic_news",
     "title": "Anthropic News",
     "url": "https://www.anthropic.com/news",
     "type": "industry",
-    "fetched_at": "20261215T192659Z",
+    "fetched_at": "20261216T114111Z",
     "status": 200,
     "error": null,
     "page_title": "Newsroom \\ Anthropic",
@@ -1035,15 +1067,15 @@
       },
       {
         "keyword": "agent",
-        "excerpt": "6 Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use. Announcements Sep 22, 2026 Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads. Science Oct 27, 2026 Early progress on accelerating drug development with Claude"
+        "excerpt": "6 Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use. Announcements Sep 22, 2026 Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads. Features Features Sep 21, 2026 The Situation Report A rare Ebola strain is sprea"
       },
       {
         "keyword": "agents",
-        "excerpt": "6 Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use. Announcements Sep 22, 2026 Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads. Science Oct 27, 2026 Early progress on accelerating drug development with Claude"
+        "excerpt": "6 Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use. Announcements Sep 22, 2026 Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads. Features Features Sep 21, 2026 The Situation Report A rare Ebola strain is sprea"
       },
       {
         "keyword": "browser",
-        "excerpt": "g Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use. Announcements Sep 22, 2026 Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads. Science Oct 27, 2026 Early progress on accelerating drug development with Claude We&#x27;re"
+        "excerpt": "g Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use. Announcements Sep 22, 2026 Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads. Features Features Sep 21, 2026 The Situation Report A rare Ebola strain is spreading in the"
       },
       {
         "keyword": "CLI",
@@ -1063,11 +1095,11 @@
       },
       {
         "keyword": "model",
-        "excerpt": "Try Claude News Latest news December 15, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec 4, 2026 Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the adva"
+        "excerpt": "Try Claude News Latest news December 16, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec 4, 2026 Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the adva"
       },
       {
         "keyword": "release",
-        "excerpt": "ing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government&#x27;s call to move quickly to post-quantum standards. Announcements Oct 7, 2026 Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents,"
+        "excerpt": "ing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government&#x27;s call to move quickly to post-quantum standards. Announcements Dec 10, 2026 Updating the alignment and AI R&D risk assessments from our August Risk Report We’re publishing two updates to our August 2026 Risk Report, on c"
       },
       {
         "keyword": "developer",
@@ -1075,21 +1107,21 @@
       },
       {
         "keyword": "Claude",
-        "excerpt": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 15, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec"
+        "excerpt": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 16, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec"
       },
       {
         "keyword": "workflow",
         "excerpt": "ing Agent Skills to the Agentic AI Foundation We’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025. Product Oct 22, 2026 Oct 22, 2026 Product Donating Agent Skills to the Age"
       }
     ],
-    "text_sample": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 15, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec 4, 2026 Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI. Announcements Dec 5, 2026 Joint statement from Anthropic and OpenAI on recent advances in cryptography We&#x27;re publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government&#x27;s call to move quickly to post-quantum standards. Announcements Oct 7, 2026 Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use. Announcements Sep 22, 2026 Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads. Science Oct 27, 2026 Early progress on accelerating drug development with Claude We&#x27;re at the start of"
+    "text_sample": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 16, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec 4, 2026 Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI. Announcements Dec 5, 2026 Joint statement from Anthropic and OpenAI on recent advances in cryptography We&#x27;re publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government&#x27;s call to move quickly to post-quantum standards. Announcements Dec 10, 2026 Updating the alignment and AI R&D risk assessments from our August Risk Report We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development. Announcements Oct 7, 2026 Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use. Announcements Sep 22, 2026 I"
   },
   {
     "id": "google_ai_developers",
     "title": "Google AI Developers Blog",
     "url": "https://developers.googleblog.com/en/search/?query=Gemini",
     "type": "industry",
-    "fetched_at": "20261215T192659Z",
+    "fetched_at": "20261216T114111Z",
     "status": 200,
     "error": null,
     "page_title": "Search - Google Developers Blog",
