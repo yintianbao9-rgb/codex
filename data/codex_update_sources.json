@@ -4,7 +4,7 @@
     "title": "Codex Changelog",
     "url": "https://developers.openai.com/codex/changelog",
     "type": "official",
-    "fetched_at": "20261216T114111Z",
+    "fetched_at": "20261217T054048Z",
     "status": 200,
     "error": null,
     "page_title": "ChatGPT & Codex changelog | ChatGPT Learn",
@@ -39,7 +39,7 @@
       },
       {
         "keyword": "CLI",
-        "excerpt": "steering Persistent reasoning Multi-agent Webhooks File inputs Audio understanding Video understanding Compaction Counting tokens SDKs and CLI OpenAI SDK OpenAI CLI Cloud providers Amazon Bedrock Google Cloud Resources Changelog Tokenizer Deprecations Supported countries OpenAI Crawlers Terms and policies Legacy APIs Migrate from Agent Builder Migrate from Evals Fine-tuning Optimization cycle Supervised fine-tuning"
+        "excerpt": "steering Persistent reasoning Multi-agent Webhooks File inputs Audio understanding Video understanding Compaction Counting tokens SDKs and CLI OpenAI SDK OpenAI CLI Cloud providers Amazon Bedrock Google Cloud Resources Changelog Tokenizer Deprecations Supported countries OpenAI Crawlers Terms and policies Legacy APIs Migrate from Agent Builder Migrate from Evals Assistants API Migration guide Model catalog Choose a"
       },
       {
         "keyword": "IDE",
@@ -109,7 +109,7 @@
     "title": "Codex App",
     "url": "https://developers.openai.com/codex/app",
     "type": "official",
-    "fetched_at": "20261216T114111Z",
+    "fetched_at": "20261217T054048Z",
     "status": 200,
     "error": null,
     "page_title": "ChatGPT desktop app | ChatGPT Learn",
@@ -144,7 +144,7 @@
       },
       {
         "keyword": "CLI",
-        "excerpt": "steering Persistent reasoning Multi-agent Webhooks File inputs Audio understanding Video understanding Compaction Counting tokens SDKs and CLI OpenAI SDK OpenAI CLI Cloud providers Amazon Bedrock Google Cloud Resources Changelog Tokenizer Deprecations Supported countries OpenAI Crawlers Terms and policies Legacy APIs Migrate from Agent Builder Migrate from Evals Fine-tuning Optimization cycle Supervised fine-tuning"
+        "excerpt": "steering Persistent reasoning Multi-agent Webhooks File inputs Audio understanding Video understanding Compaction Counting tokens SDKs and CLI OpenAI SDK OpenAI CLI Cloud providers Amazon Bedrock Google Cloud Resources Changelog Tokenizer Deprecations Supported countries OpenAI Crawlers Terms and policies Legacy APIs Migrate from Agent Builder Migrate from Evals Assistants API Migration guide Model catalog Choose a"
       },
       {
         "keyword": "IDE",
@@ -214,7 +214,7 @@
     "title": "Codex CLI",
     "url": "https://developers.openai.com/codex/cli",
     "type": "official",
-    "fetched_at": "20261216T114111Z",
+    "fetched_at": "20261217T054048Z",
     "status": 200,
     "error": null,
     "page_title": "Codex CLI | ChatGPT Learn",
@@ -319,7 +319,7 @@
     "title": "Codex IDE",
     "url": "https://developers.openai.com/codex/ide",
     "type": "official",
-    "fetched_at": "20261216T114111Z",
+    "fetched_at": "20261217T054048Z",
     "status": 200,
     "error": null,
     "page_title": "Codex IDE extension | ChatGPT Learn",
@@ -354,7 +354,7 @@
       },
       {
         "keyword": "CLI",
-        "excerpt": "steering Persistent reasoning Multi-agent Webhooks File inputs Audio understanding Video understanding Compaction Counting tokens SDKs and CLI OpenAI SDK OpenAI CLI Cloud providers Amazon Bedrock Google Cloud Resources Changelog Tokenizer Deprecations Supported countries OpenAI Crawlers Terms and policies Legacy APIs Migrate from Agent Builder Migrate from Evals Fine-tuning Optimization cycle Supervised fine-tuning"
+        "excerpt": "steering Persistent reasoning Multi-agent Webhooks File inputs Audio understanding Video understanding Compaction Counting tokens SDKs and CLI OpenAI SDK OpenAI CLI Cloud providers Amazon Bedrock Google Cloud Resources Changelog Tokenizer Deprecations Supported countries OpenAI Crawlers Terms and policies Legacy APIs Migrate from Agent Builder Migrate from Evals Assistants API Migration guide Model catalog Choose a"
       },
       {
         "keyword": "IDE",
@@ -424,7 +424,7 @@
     "title": "Codex Authentication",
     "url": "https://developers.openai.com/codex/auth",
     "type": "official",
-    "fetched_at": "20261216T114111Z",
+    "fetched_at": "20261217T054048Z",
     "status": 200,
     "error": null,
     "page_title": "Authentication | ChatGPT Learn",
@@ -459,7 +459,7 @@
       },
       {
         "keyword": "CLI",
-        "excerpt": "steering Persistent reasoning Multi-agent Webhooks File inputs Audio understanding Video understanding Compaction Counting tokens SDKs and CLI OpenAI SDK OpenAI CLI Cloud providers Amazon Bedrock Google Cloud Resources Changelog Tokenizer Deprecations Supported countries OpenAI Crawlers Terms and policies Legacy APIs Migrate from Agent Builder Migrate from Evals Fine-tuning Optimization cycle Supervised fine-tuning"
+        "excerpt": "steering Persistent reasoning Multi-agent Webhooks File inputs Audio understanding Video understanding Compaction Counting tokens SDKs and CLI OpenAI SDK OpenAI CLI Cloud providers Amazon Bedrock Google Cloud Resources Changelog Tokenizer Deprecations Supported countries OpenAI Crawlers Terms and policies Legacy APIs Migrate from Agent Builder Migrate from Evals Assistants API Migration guide Model catalog Choose a"
       },
       {
         "keyword": "IDE",
@@ -529,7 +529,7 @@
     "title": "Codex Config Reference",
     "url": "https://developers.openai.com/codex/config-reference",
     "type": "official",
-    "fetched_at": "20261216T114111Z",
+    "fetched_at": "20261217T054048Z",
     "status": 200,
     "error": null,
     "page_title": "Configuration Reference | ChatGPT Learn",
@@ -568,7 +568,7 @@
       },
       {
         "keyword": "CLI",
-        "excerpt": "steering Persistent reasoning Multi-agent Webhooks File inputs Audio understanding Video understanding Compaction Counting tokens SDKs and CLI OpenAI SDK OpenAI CLI Cloud providers Amazon Bedrock Google Cloud Resources Changelog Tokenizer Deprecations Supported countries OpenAI Crawlers Terms and policies Legacy APIs Migrate from Agent Builder Migrate from Evals Fine-tuning Optimization cycle Supervised fine-tuning"
+        "excerpt": "steering Persistent reasoning Multi-agent Webhooks File inputs Audio understanding Video understanding Compaction Counting tokens SDKs and CLI OpenAI SDK OpenAI CLI Cloud providers Amazon Bedrock Google Cloud Resources Changelog Tokenizer Deprecations Supported countries OpenAI Crawlers Terms and policies Legacy APIs Migrate from Agent Builder Migrate from Evals Assistants API Migration guide Model catalog Choose a"
       },
       {
         "keyword": "IDE",
@@ -638,7 +638,7 @@
     "title": "openai/codex Releases",
     "url": "https://github.com/openai/codex/releases",
     "type": "github",
-    "fetched_at": "20261216T114111Z",
+    "fetched_at": "20261217T054048Z",
     "status": 200,
     "error": null,
     "page_title": "Releases · openai/codex · GitHub",
@@ -669,7 +669,7 @@
       },
       {
         "keyword": "IDE",
-        "excerpt": "pha.5 0.178.0 0.179.0-alpha.4 0.179.0-alpha.3 0.179.0-alpha.2 0.178.0-alpha.7 0.178.0-alpha.6 0.178.0-alpha.5.2 0.178.0-alpha.5.1 Collapse sidebar Releases --> Releases · openai/codex 0.180.0-alpha.2 0.180.0-alpha.2 Pre-release Pre-release Compare Choose a tag to compare Sorry, something went wrong. Filter Loading Sorry, something went wrong. Uh oh! There was an error while loading. Please reload this page . No resul"
+        "excerpt": "alpha.2 0.179.0-alpha.5 0.178.0 0.179.0-alpha.4 0.179.0-alpha.3 0.179.0-alpha.2 0.178.0-alpha.7 0.178.0-alpha.6 0.178.0-alpha.5.2 Collapse sidebar Releases --> Releases · openai/codex 0.179.0-alpha.5.1 0.179.0-alpha.5.1 Pre-release Pre-release Compare Choose a tag to compare Sorry, something went wrong. Filter Loading Sorry, something went wrong. Uh oh! There was an error while loading. Please reload this page . No r"
       },
       {
         "keyword": "GitHub",
@@ -711,7 +711,7 @@
     "title": "ChatGPT Release Notes",
     "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
     "type": "official",
-    "fetched_at": "20261216T114111Z",
+    "fetched_at": "20261217T054048Z",
     "status": 200,
     "error": null,
     "page_title": "ChatGPT release notes | OpenAI Help Center",
@@ -722,7 +722,7 @@
       },
       {
         "keyword": "ChatGPT",
-        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 16 hours ago December 15, 2026 Email your dot on ChatGPT Plus We’"
+        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: yesterday December 15, 2026 Email your dot on ChatGPT Plus We’re"
       },
       {
         "keyword": "agent",
@@ -782,7 +782,7 @@
       },
       {
         "keyword": "release",
-        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 16 hours ago December 15, 2026 Email your dot on ChatGPT Plus We’re rolli"
+        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: yesterday December 15, 2026 Email your dot on ChatGPT Plus We’re rolling"
       },
       {
         "keyword": "developer",
@@ -809,21 +809,21 @@
         "excerpt": "account while hiding them from regular chat history, pinned chats, and search. Open them with your 4-digit account PIN or supported device authentication. Your retention and model-improvement settings stay unchanged. Locked chats are rolling out gradually to Free, Go, Plus, and Pro users on the web, in the iOS and Android apps, and in the new ChatGPT desktop app for macOS and Windows. To lock a chat, open a chat’s m"
       }
     ],
-    "text_sample": "ChatGPT release notes | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 16 hours ago December 15, 2026 Email your dot on ChatGPT Plus We’re rolling out email for dots on ChatGPT Plus. Once you have access, you can claim an email address for your dot and send it tasks from your inbox, forward a thread or attachment, or CC your dot on a conversation and tell it how to help. Your dot can email you back and send updates. You don’t need to connect your inbox to ChatGPT. For example, forward a contractor’s invoice and ask your dot how it compares against the quote, or CC your dot on a scheduling thread and ask it to find a time that works for everyone. On Plus, Pro, and Business, you can also ask your dot to email other people on your behalf. For example, ask your dot to email a few local venues to see which ones can host your team dinner. It can send the emails from its own address, read the replies, and compare prices and availability for you. Anyone you email through your dot can reply, but only you can give it instructions. If you’ve already approved what to send and who to send it to, your dot can send the email without asking again. Your dot keeps you in CC by default unless you ask it to leave you off. On Enterprise, your dot still rece"
+    "text_sample": "ChatGPT release notes | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: yesterday December 15, 2026 Email your dot on ChatGPT Plus We’re rolling out email for dots on ChatGPT Plus. Once you have access, you can claim an email address for your dot and send it tasks from your inbox, forward a thread or attachment, or CC your dot on a conversation and tell it how to help. Your dot can email you back and send updates. You don’t need to connect your inbox to ChatGPT. For example, forward a contractor’s invoice and ask your dot how it compares against the quote, or CC your dot on a scheduling thread and ask it to find a time that works for everyone. On Plus, Pro, and Business, you can also ask your dot to email other people on your behalf. For example, ask your dot to email a few local venues to see which ones can host your team dinner. It can send the emails from its own address, read the replies, and compare prices and availability for you. Anyone you email through your dot can reply, but only you can give it instructions. If you’ve already approved what to send and who to send it to, your dot can send the email without asking again. Your dot keeps you in CC by default unless you ask it to leave you off. On Enterprise, your dot still receive"
   },
   {
     "id": "openai_news",
     "title": "OpenAI News",
     "url": "https://openai.com/news/",
     "type": "industry",
-    "fetched_at": "20261216T114111Z",
+    "fetched_at": "20261217T054048Z",
     "status": 200,
     "error": null,
     "page_title": "OpenAI News | OpenAI",
     "hits": [
       {
         "keyword": "Codex",
-        "excerpt": "w window) ChatGPT Business (opens in a new window) ChatGPT Enterprise (opens in a new window) ChatGPT for Education (opens in a new window) Codex Dots (opens in a new window) Release Notes API Platform Overview API Log In (opens in a new window) Docs (opens in a new window) Business Overview Solutions Resources Plugins Customer Stories Partner Network Contact Sales Developers Plugins (opens in a new window) Models (o"
+        "excerpt": "w window) ChatGPT Business (opens in a new window) ChatGPT Enterprise (opens in a new window) ChatGPT for Education (opens in a new window) Codex Dots (opens in a new window) Release Notes API Platform API Platform Overview API Log In (opens in a new window) Docs (opens in a new window) Business Business Overview Solutions Resources Plugins Customer Stories Partner Network Contact Sales Developers Developers Plugins"
       },
       {
         "keyword": "ChatGPT",
@@ -835,36 +835,36 @@
       },
       {
         "keyword": "plugins",
-        "excerpt": ") Release Notes API Platform Overview API Log In (opens in a new window) Docs (opens in a new window) Business Overview Solutions Resources Plugins Customer Stories Partner Network Contact Sales Developers Plugins (opens in a new window) Models (opens in a new window) Docs (opens in a new window) Resources (opens in a new window) Developer Forum (opens in a new window) Company About Us Our Charter Careers News Suppor"
+        "excerpt": "atform API Platform Overview API Log In (opens in a new window) Docs (opens in a new window) Business Business Overview Solutions Resources Plugins Customer Stories Partner Network Contact Sales Developers Developers Plugins (opens in a new window) Models (opens in a new window) Docs (opens in a new window) Resources (opens in a new window) Developer Forum (opens in a new window) Company Company About Us Our Charter"
       },
       {
         "keyword": "model",
-        "excerpt": "ow) Business Overview Solutions Resources Plugins Customer Stories Partner Network Contact Sales Developers Plugins (opens in a new window) Models (opens in a new window) Docs (opens in a new window) Resources (opens in a new window) Developer Forum (opens in a new window) Company About Us Our Charter Careers News Support Help Center (opens in a new window) OpenAI Status (opens in a new window) More Stories Academy S"
+        "excerpt": "s Overview Solutions Resources Plugins Customer Stories Partner Network Contact Sales Developers Developers Plugins (opens in a new window) Models (opens in a new window) Docs (opens in a new window) Resources (opens in a new window) Developer Forum (opens in a new window) Company Company About Us Our Charter Careers News Support Support Help Center (opens in a new window) OpenAI Status (opens in a new window) More M"
       },
       {
         "keyword": "release",
-        "excerpt": "n a new window) ChatGPT Enterprise (opens in a new window) ChatGPT for Education (opens in a new window) Codex Dots (opens in a new window) Release Notes API Platform Overview API Log In (opens in a new window) Docs (opens in a new window) Business Overview Solutions Resources Plugins Customer Stories Partner Network Contact Sales Developers Plugins (opens in a new window) Models (opens in a new window) Docs (opens i"
+        "excerpt": "n a new window) ChatGPT Enterprise (opens in a new window) ChatGPT for Education (opens in a new window) Codex Dots (opens in a new window) Release Notes API Platform API Platform Overview API Log In (opens in a new window) Docs (opens in a new window) Business Business Overview Solutions Resources Plugins Customer Stories Partner Network Contact Sales Developers Developers Plugins (opens in a new window) Models (ope"
       },
       {
         "keyword": "developer",
         "excerpt": "OpenAI News | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI All Company Research Product Safety and Alignment Eng"
       }
     ],
-    "text_sample": "OpenAI News | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI All Company Research Product Safety and Alignment Engineering Science Security Intelligence Age Global Affairs AI Adoption Applied AI All Filter Sort Switch cards to show Media Switch cards to hide Media The judgement bubble Intelligence Age Dec 15, 2026 Dynamic Weird Machine Programming Research Dec 15, 2026 AI use is accelerating. So is the gap between companies. Company Dec 15, 2026 Meet Skydive Product Dec 14, 2026 Preserving human understanding in the age of superintelligence Company Dec 14, 2026 Is insurance the answer? Intelligence Age Dec 14, 2026 Introducing GPT‑6.3 Astra Product Dec 11, 2026 GPT‑6.3 Astra System Card Publication Dec 11, 2026 (opens in a new window) Reconstructing molecular structures with AI Research Dec 10, 2026 Load more Research Research Index Research Overview Economic Research Latest Advancements GPT-6.3 Astra GPT-6.2 GPT-6.1 Sol GPT-6 Astra Safety Deployment Safety (opens in a new window) Security & Privacy Trust & Transparency Products ChatGPT (opens in a new window) ChatGPT Business (opens in a new window) ChatGPT Enterprise (opens in a new window) Chat"
+    "text_sample": "OpenAI News | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI All Company Research Product Safety and Alignment Engineering Science Security Intelligence Age Global Affairs AI Adoption Applied AI All Filter Sort Switch cards to show Media Switch cards to hide Media The judgement bubble Intelligence Age Dec 15, 2026 Dynamic Weird Machine Programming Research Dec 15, 2026 AI use is accelerating. So is the gap between companies. Company Dec 15, 2026 Meet Skydive Product Dec 14, 2026 Preserving human understanding in the age of superintelligence Company Dec 14, 2026 Is insurance the answer? Intelligence Age Dec 14, 2026 Introducing GPT‑6.3 Astra Product Dec 11, 2026 GPT‑6.3 Astra System Card Publication Dec 11, 2026 (opens in a new window) Reconstructing molecular structures with AI Research Dec 10, 2026 Load more Research Research Research Index Research Overview Economic Research Latest Advancements Latest Advancements GPT-6.3 Astra GPT-6.2 GPT-6.1 Sol GPT-6 Astra Safety Safety Deployment Safety (opens in a new window) Security & Privacy Trust & Transparency Products Products ChatGPT (opens in a new window) ChatGPT Business (opens in a new window) Ch"
   },
   {
     "id": "openai_research",
     "title": "OpenAI Research",
     "url": "https://openai.com/research/",
     "type": "industry",
-    "fetched_at": "20261216T114111Z",
+    "fetched_at": "20261217T054048Z",
     "status": 200,
     "error": null,
     "page_title": "Research | OpenAI",
     "hits": [
       {
         "keyword": "Codex",
-        "excerpt": "w window) ChatGPT Business (opens in a new window) ChatGPT Enterprise (opens in a new window) ChatGPT for Education (opens in a new window) Codex Dots (opens in a new window) Release Notes API Platform Overview API Log In (opens in a new window) Docs (opens in a new window) Business Overview Solutions Resources Plugins Customer Stories Partner Network Contact Sales Developers Plugins (opens in a new window) Models (o"
+        "excerpt": "w window) ChatGPT Business (opens in a new window) ChatGPT Enterprise (opens in a new window) ChatGPT for Education (opens in a new window) Codex Dots (opens in a new window) Release Notes API Platform API Platform Overview API Log In (opens in a new window) Docs (opens in a new window) Business Business Overview Solutions Resources Plugins Customer Stories Partner Network Contact Sales Developers Developers Plugins"
       },
       {
         "keyword": "ChatGPT",
@@ -872,7 +872,7 @@
       },
       {
         "keyword": "plugins",
-        "excerpt": ") Release Notes API Platform Overview API Log In (opens in a new window) Docs (opens in a new window) Business Overview Solutions Resources Plugins Customer Stories Partner Network Contact Sales Developers Plugins (opens in a new window) Models (opens in a new window) Docs (opens in a new window) Resources (opens in a new window) Developer Forum (opens in a new window) Company About Us Our Charter Careers News Suppor"
+        "excerpt": "atform API Platform Overview API Log In (opens in a new window) Docs (opens in a new window) Business Business Overview Solutions Resources Plugins Customer Stories Partner Network Contact Sales Developers Developers Plugins (opens in a new window) Models (opens in a new window) Docs (opens in a new window) Resources (opens in a new window) Developer Forum (opens in a new window) Company Company About Us Our Charter"
       },
       {
         "keyword": "model",
@@ -898,18 +898,18 @@
     "title": "GitHub AI & ML Blog",
     "url": "https://github.blog/ai-and-ml/",
     "type": "industry",
-    "fetched_at": "20261216T114111Z",
+    "fetched_at": "20261217T054048Z",
     "status": 200,
     "error": null,
     "page_title": "The latest on AI & ML - The GitHub Blog",
     "hits": [
       {
         "keyword": "agent",
-        "excerpt": "own AI coding tool, GitHub Copilot, check out GitHub's official documentation. Featured How GitHub Copilot Fusion can save energy on coding agent tasks In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. Paull Young , Felipe Oviedo · December 15, 2026 Creative coding from algoraves to quantum computing We sat down w"
+        "excerpt": "ove the skills you use every day. Ronnie Geraghty , Kay Venkatrajan · December 16, 2026 How GitHub Copilot Fusion can save energy on coding agent tasks In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. Paull Young , Felipe Oviedo · December 15, 2026 Creative coding from algoraves to quantum computing We sat down w"
       },
       {
         "keyword": "agents",
-        "excerpt": "per Char Stiles to discuss what it means to keep learning without limiting yourself. GPS · December 9, 2026 Copilot Fusion: #1 among coding agents, at one-third the cost Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. GitHub Staff · December 7, 2026 More agents, fe"
+        "excerpt": "per Char Stiles to discuss what it means to keep learning without limiting yourself. GPS · December 9, 2026 Copilot Fusion: #1 among coding agents, at one-third the cost Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. GitHub Staff · December 7, 2026 We do newslette"
       },
       {
         "keyword": "automation",
@@ -933,7 +933,7 @@
       },
       {
         "keyword": "model",
-        "excerpt": "without limiting yourself. GPS · December 9, 2026 Copilot Fusion: #1 among coding agents, at one-third the cost Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. GitHub Staff · December 7, 2026 More agents, fewer blind spots: Inside GitHub Copilot code review How Co"
+        "excerpt": "without limiting yourself. GPS · December 9, 2026 Copilot Fusion: #1 among coding agents, at one-third the cost Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. GitHub Staff · December 7, 2026 We do newsletters, too Discover tips, technical guides, and best practic"
       },
       {
         "keyword": "developer",
@@ -941,7 +941,7 @@
       },
       {
         "keyword": "workflow",
-        "excerpt": "limiting yourself. GPS · December 9, 2026 Copilot Fusion: #1 among coding agents, at one-third the cost Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. GitHub Staff · December 7, 2026 More agents, fewer blind spots: Inside GitHub Copilot code review How Copilot co"
+        "excerpt": "limiting yourself. GPS · December 9, 2026 Copilot Fusion: #1 among coding agents, at one-third the cost Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. GitHub Staff · December 7, 2026 We do newsletters, too Discover tips, technical guides, and best practices in ou"
       }
     ],
     "text_sample": "The latest on AI & ML - The GitHub Blog Skip to content / Blog Changelog Docs Customer stories Try GitHub Copilot app See what's new Open menu Close menu Categories AI & ML AI & ML Developer skills Developer skills Engineering Engineering Enterprise software Enterprise software News & insights News & insights Open Source Open Source Security Security Changelog Docs Customer stories See what's new Try GitHub Copilot app Back AI & ML Learn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry. Generative AI Learn how to build with generative AI. GitHub Copilot Change how you work with GitHub Copilot. LLMs Everything developers need to know about LLMs. Machine learning Machine learning tips, tricks, and best practices. Developer skills Resources for developers to grow in their skills and careers. Application development Insights and best practices for building apps. Career growth Tips & tricks to grow as a professional developer. GitHub Improve how you use GitHub at work. GitHub Education Learn how to move into your first professional role. Programming languages & frameworks Stay current on what’s new (or new again). Engineering Get an inside look at how we’re building the home for all developers. Architecture & optimization Discover how we deliver a performant and highly available experience across the GitHub platform. Engineering p"
@@ -951,7 +951,7 @@
     "title": "GitHub Changelog",
     "url": "https://github.blog/changelog/",
     "type": "industry",
-    "fetched_at": "20261216T114111Z",
+    "fetched_at": "20261217T054048Z",
     "status": 200,
     "error": null,
     "page_title": "GitHub Changelog",
@@ -962,7 +962,7 @@
       },
       {
         "keyword": "agent",
-        "excerpt": "mputer use in cloud sessions Copilot DEC.15 Release Pull request artifacts are now in public preview Collaboration Tools DEC.15 Improvement Agent Merge in the cloud adds review fixes and easier rollout Copilot DEC.15 Improvement Copilot Automations: easier sharing and new tools Copilot DEC.15 Improvement Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount × Copilot Application"
+        "excerpt": "Improvement Enterprise teams now support up to 15,000 members Enterprise Management Tools DEC.16 Improvement Assign code scanning alerts to agentic autofix via REST API Application Security DEC.16 Release MCP Apps in the GitHub Copilot app Copilot DEC.16 Improvement New IP ranges for GitHub Enterprise Importer Enterprise Management Tools DEC.16 Release Download GitHub Enterprise Server licenses with the REST API × En"
       },
       {
         "keyword": "agents",
@@ -982,7 +982,7 @@
       },
       {
         "keyword": "CLI",
-        "excerpt": "Improvement Package firewall now supports Python packages Supply Chain Security DEC.12 Release Decision models in GitHub Copilot × Copilot CLI Models … +2 DEC.12 Release GPT-6.3 Astra in GitHub Copilot Copilot DEC.12 Improvement Improvements to GitHub Copilot usage reporting × Copilot Enterprise Management Tools Account Management … +2 DEC.10 Improvement Issue statuses and repository boards preview improvements Proj"
+        "excerpt": "Retired Filters Clear all December 2026 DEC.17 Release GitHub Copilot is now generally available in Xcode Copilot DEC.16 Improvement GitHub CLI: Expiring tokens by default for new sign-ins × Application Security Client Apps Account Management … +2 DEC.16 Improvement Enterprise teams now support up to 15,000 members Enterprise Management Tools DEC.16 Improvement Assign code scanning alerts to agentic autofix via REST"
       },
       {
         "keyword": "IDE",
@@ -994,7 +994,7 @@
       },
       {
         "keyword": "MCP",
-        "excerpt": "nagement Tools … +1 OCT.23 Release GitHub Copilot in Visual Studio — September update Copilot OCT.22 Improvement Custom skills, agents, and MCP servers in usage metrics API × Account Management Copilot Enterprise Management Tools … +2 OCT.22 Improvement Global default for Copilot features generally available × Copilot Enterprise Management Tools … +1 OCT.22 Improvement Meta API endpoints updated for Actions blob stor"
+        "excerpt": "erprise Management Tools DEC.16 Improvement Assign code scanning alerts to agentic autofix via REST API Application Security DEC.16 Release MCP Apps in the GitHub Copilot app Copilot DEC.16 Improvement New IP ranges for GitHub Enterprise Importer Enterprise Management Tools DEC.16 Release Download GitHub Enterprise Server licenses with the REST API × Enterprise Enterprise Management Tools Account Management … +2 DEC."
       },
       {
         "keyword": "plugins",
@@ -1014,7 +1014,7 @@
       },
       {
         "keyword": "release",
-        "excerpt": "log Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.16 Improvement Secret scanning adds detectors for Datadog and Siemens Application Security DEC.16 Release On-demand secret scanning expands to VS Code Chat × Copilot Application Security … +1 DEC.15 R"
+        "excerpt": "log Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.17 Release GitHub Copilot is now generally available in Xcode Copilot DEC.16 Improvement GitHub CLI: Expiring tokens by default for new sign-ins × Application Security Client Apps Account Management …"
       },
       {
         "keyword": "developer",
@@ -1049,14 +1049,14 @@
         "excerpt": "provement CodeQL 2.27.5/6 improves precision and updates bundled JDK Application Security DEC.4 Improvement GitHub Copilot server-to-server authentication is now generally available Copilot DEC.4 Improvement Pull request Overview updates for comments and reviews Collaboration Tools DEC.3 Release Copilot code review: Dependency vulnerability and license compliance scans × Copilot Supply Chain Security … +1 DEC.3 Relea"
       }
     ],
-    "text_sample": "GitHub Changelog Skip to content / Blog Changelog Docs Customer stories Try GitHub Copilot app See what's new Open menu Close menu Changelog Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.16 Improvement Secret scanning adds detectors for Datadog and Siemens Application Security DEC.16 Release On-demand secret scanning expands to VS Code Chat × Copilot Application Security … +1 DEC.15 Retired GitHub Copilot models deprecated on December 14, 2026 Copilot DEC.15 Improvement Kimi K3.1 Pro is now available in GitHub Copilot Copilot DEC.15 Release GitHub Enterprise Cloud with data residency in India and Brazil is generally available Enterprise Management Tools DEC.15 Release GitHub Enterprise Server 3.23 is now generally available Enterprise Management Tools DEC.15 Release GitHub Copilot now supports computer use in cloud sessions Copilot DEC.15 Release Pull request artifacts are now in public preview Collaboration Tools DEC.15 Improvement Agent Merge in the cloud adds review fixes and easier rollout Copilot DEC.15 Improvement Copilot Automations: easier sharing and new tools Copilot DEC.15 Improvement Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount × Copilot Application Se"
+    "text_sample": "GitHub Changelog Skip to content / Blog Changelog Docs Customer stories Try GitHub Copilot app See what's new Open menu Close menu Changelog Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.17 Release GitHub Copilot is now generally available in Xcode Copilot DEC.16 Improvement GitHub CLI: Expiring tokens by default for new sign-ins × Application Security Client Apps Account Management … +2 DEC.16 Improvement Enterprise teams now support up to 15,000 members Enterprise Management Tools DEC.16 Improvement Assign code scanning alerts to agentic autofix via REST API Application Security DEC.16 Release MCP Apps in the GitHub Copilot app Copilot DEC.16 Improvement New IP ranges for GitHub Enterprise Importer Enterprise Management Tools DEC.16 Release Download GitHub Enterprise Server licenses with the REST API × Enterprise Enterprise Management Tools Account Management … +2 DEC.16 Release Weekly scheduled AI scans for repositories Application Security DEC.16 Improvement Secret scanning adds detectors for Datadog and Siemens Application Security DEC.16 Release On-demand secret scanning expands to VS Code Chat × Copilot Application Security … +1 DEC.15 Retired GitHub Copilot models deprecated on December 14, 2026 Copilot"
   },
   {
     "id": "anthropic_news",
     "title": "Anthropic News",
     "url": "https://www.anthropic.com/news",
     "type": "industry",
-    "fetched_at": "20261216T114111Z",
+    "fetched_at": "20261217T054048Z",
     "status": 200,
     "error": null,
     "page_title": "Newsroom \\ Anthropic",
@@ -1095,7 +1095,7 @@
       },
       {
         "keyword": "model",
-        "excerpt": "Try Claude News Latest news December 16, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec 4, 2026 Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the adva"
+        "excerpt": "Try Claude News Latest news December 17, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec 4, 2026 Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the adva"
       },
       {
         "keyword": "release",
@@ -1107,36 +1107,36 @@
       },
       {
         "keyword": "Claude",
-        "excerpt": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 16, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec"
+        "excerpt": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 17, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec"
       },
       {
         "keyword": "workflow",
         "excerpt": "ing Agent Skills to the Agentic AI Foundation We’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025. Product Oct 22, 2026 Oct 22, 2026 Product Donating Agent Skills to the Age"
       }
     ],
-    "text_sample": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 16, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec 4, 2026 Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI. Announcements Dec 5, 2026 Joint statement from Anthropic and OpenAI on recent advances in cryptography We&#x27;re publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government&#x27;s call to move quickly to post-quantum standards. Announcements Dec 10, 2026 Updating the alignment and AI R&D risk assessments from our August Risk Report We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development. Announcements Oct 7, 2026 Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use. Announcements Sep 22, 2026 I"
+    "text_sample": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 17, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec 4, 2026 Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI. Announcements Dec 5, 2026 Joint statement from Anthropic and OpenAI on recent advances in cryptography We&#x27;re publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government&#x27;s call to move quickly to post-quantum standards. Announcements Dec 10, 2026 Updating the alignment and AI R&D risk assessments from our August Risk Report We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development. Announcements Oct 7, 2026 Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use. Announcements Sep 22, 2026 I"
   },
   {
     "id": "google_ai_developers",
     "title": "Google AI Developers Blog",
     "url": "https://developers.googleblog.com/en/search/?query=Gemini",
     "type": "industry",
-    "fetched_at": "20261216T114111Z",
+    "fetched_at": "20261217T054048Z",
     "status": 200,
     "error": null,
     "page_title": "Search - Google Developers Blog",
     "hits": [
       {
         "keyword": "agent",
-        "excerpt": "Home TensorFlow TV Wallet Wear OS Workspace Technology Select all AI Cloud Mobile Web DEC. 14, 2026 / AI Tuning evaluation metrics to your agent&#x27;s domain Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tuned to your domain rules. This walkthrough shows how to inspect failing sessions with an open-source"
+        "excerpt": "ay Search Smart Home TensorFlow TV Wallet Wear OS Workspace Technology Select all AI Cloud Mobile Web DEC. 16, 2026 / AI Evaluating sandbox agents with Harbor on Gemini platform When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform&#x27;s evaluation service"
       },
       {
         "keyword": "agents",
-        "excerpt": "Lab (Project NANDA), Cisco (AGNTCY), and Google have published a joint architecture connecting enterprise AI Catalogs, SMBs, and individual agents using Agentic Resource Discovery (ARD) and verifiable governance. DEC. 10, 2026 / Cloud Declare AI agent workloads once and run them from your laptop to Kubernetes with AX An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because th"
+        "excerpt": "ay Search Smart Home TensorFlow TV Wallet Wear OS Workspace Technology Select all AI Cloud Mobile Web DEC. 16, 2026 / AI Evaluating sandbox agents with Harbor on Gemini platform When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform&#x27;s evaluation service"
       },
       {
         "keyword": "Chrome",
-        "excerpt": "ment/Agile Q&A Release Notes Solutions Solve Testing TotT Tutorials Product Select all Ads AI Edge Android Angular AR Assistant Auto Checks Chrome OS Chrome Web Cloud DeepMind Design Engineering Firebase Flutter Gemini Gemma Geo Go Google AI Studio Google Labs Google Pay IDX Kaggle Keras Matter Pay Play Search Smart Home TensorFlow TV Wallet Wear OS Workspace Technology Select all AI Cloud Mobile Web DEC. 14, 2026 /"
+        "excerpt": "ment/Agile Q&A Release Notes Solutions Solve Testing TotT Tutorials Product Select all Ads AI Edge Android Angular AR Assistant Auto Checks Chrome OS Chrome Web Cloud DeepMind Design Engineering Firebase Flutter Gemini Gemma Geo Go Google AI Studio Google Labs Google Pay IDX Kaggle Keras Matter Pay Play Search Smart Home TensorFlow TV Wallet Wear OS Workspace Technology Select all AI Cloud Mobile Web DEC. 16, 2026 /"
       },
       {
         "keyword": "CLI",
@@ -1151,16 +1151,24 @@
         "excerpt": "strict programmatic callers without relying on static keys. Practical code samples and verification scripts are available via the companion GitHub repository. DEC. 8, 2026 / Mobile On-device structured decisions in Google AI Edge Gallery Discover how to run single-pass, on-device structured decisions (Boolean, Choice, and Score) in milliseconds using ML Kit and MediaPipe Tasks. Explore real-time AI Dino Run and Photo"
       },
       {
+        "keyword": "MCP",
+        "excerpt": "hat works both ways (use Spring AI models and tools inside ADK agents, and run ADK agents inside Spring Boot apps), Gemini context caching, MCP and A2A enhancements, and Dev UI workflow graph visualization. DEC. 14, 2026 / AI Tuning evaluation metrics to your agent&#x27;s domain Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fix"
+      },
+      {
+        "keyword": "model",
+        "excerpt": "aphs, the release builds on recent enterprise additions including Spring AI and Spring Boot integration that works both ways (use Spring AI models and tools inside ADK agents, and run ADK agents inside Spring Boot apps), Gemini context caching, MCP and A2A enhancements, and Dev UI workflow graph visualization. DEC. 14, 2026 / AI Tuning evaluation metrics to your agent&#x27;s domain Built-in AutoRaters give you zero-s"
+      },
+      {
         "keyword": "release",
         "excerpt": "ion Events Explore Hard How-To Guides Industry Trends Influence Intermediate Learn Performance Problem-Solving Project Management/Agile Q&A Release Notes Solutions Solve Testing TotT Tutorials Product Select all Ads AI Edge Android Angular AR Assistant Auto Checks Chrome OS Chrome Web Cloud DeepMind Design Engineering Firebase Flutter Gemini Gemma Geo Go Google AI Studio Google Labs Google Pay IDX Kaggle Keras Matter"
       },
       {
         "keyword": "developer",
-        "excerpt": "Search - Google Developers Blog Community/Events Learn Blog YouTube Search Community/Events Learn Blog YouTube Search for \"Gemini\" 278 results Clear filters Filter by Content Type Select all Announcements Beginner Best Practices Business and Leadership Case Studies Code Health Community Document"
+        "excerpt": "Search - Google Developers Blog Community/Events Learn Blog YouTube Search Community/Events Learn Blog YouTube Search for \"Gemini\" 280 results Clear filters Filter by Content Type Select all Announcements Beginner Best Practices Business and Leadership Case Studies Code Health Community Document"
       },
       {
         "keyword": "Gemini",
-        "excerpt": "Search - Google Developers Blog Community/Events Learn Blog YouTube Search Community/Events Learn Blog YouTube Search for \"Gemini\" 278 results Clear filters Filter by Content Type Select all Announcements Beginner Best Practices Business and Leadership Case Studies Code Health Community Documentation Events Explore Hard How-To Guides Industry Trends Influence Intermediate Learn Performance Problem-So"
+        "excerpt": "Search - Google Developers Blog Community/Events Learn Blog YouTube Search Community/Events Learn Blog YouTube Search for \"Gemini\" 280 results Clear filters Filter by Content Type Select all Announcements Beginner Best Practices Business and Leadership Case Studies Code Health Community Documentation Events Explore Hard How-To Guides Industry Trends Influence Intermediate Learn Performance Problem-So"
       },
       {
         "keyword": "Claude",
@@ -1168,13 +1176,13 @@
       },
       {
         "keyword": "workflow",
-        "excerpt": "ons, not requests\", and the reader can hand the example to their coding agent. DEC. 9, 2026 / AI Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM Agent Development Kit (ADK) for Kotlin 2.0 brings graph-based workflow orchestration to the JVM with an idiomatic Kotlin DSL, typed function nodes, ClassifierNode routing, declarative retries, and human-in-the-loop checkpoints. Al"
+        "excerpt": "nd inspect both outcomes and trajectories in the console and over the REST API. DEC. 16, 2026 / AI Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode routing, declarative retries, and human-in-the-loop pause and resume. A"
       },
       {
         "keyword": "authentication",
         "excerpt": "access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Direct Google Identity, Direct Workload Identity Federation (WIF), and WIF with Service Account impersonation—allowing developers to restrict programmatic callers without relying on static keys. Practical code samples and verification scripts are available"
       }
     ],
-    "text_sample": "Search - Google Developers Blog Community/Events Learn Blog YouTube Search Community/Events Learn Blog YouTube Search for \"Gemini\" 278 results Clear filters Filter by Content Type Select all Announcements Beginner Best Practices Business and Leadership Case Studies Code Health Community Documentation Events Explore Hard How-To Guides Industry Trends Influence Intermediate Learn Performance Problem-Solving Project Management/Agile Q&A Release Notes Solutions Solve Testing TotT Tutorials Product Select all Ads AI Edge Android Angular AR Assistant Auto Checks Chrome OS Chrome Web Cloud DeepMind Design Engineering Firebase Flutter Gemini Gemma Geo Go Google AI Studio Google Labs Google Pay IDX Kaggle Keras Matter Pay Play Search Smart Home TensorFlow TV Wallet Wear OS Workspace Technology Select all AI Cloud Mobile Web DEC. 14, 2026 / AI Tuning evaluation metrics to your agent&#x27;s domain Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tuned to your domain rules. This walkthrough shows how to inspect failing sessions with an open-source coding-agent skill, implement deterministic trace checks and multi-step judges in Gemini platform Evaluation Service, calibrate against human labels, and register pinned metric resources. DEC. 14, 2026 / AI Discovery with trust: How we are "
+    "text_sample": "Search - Google Developers Blog Community/Events Learn Blog YouTube Search Community/Events Learn Blog YouTube Search for \"Gemini\" 280 results Clear filters Filter by Content Type Select all Announcements Beginner Best Practices Business and Leadership Case Studies Code Health Community Documentation Events Explore Hard How-To Guides Industry Trends Influence Intermediate Learn Performance Problem-Solving Project Management/Agile Q&A Release Notes Solutions Solve Testing TotT Tutorials Product Select all Ads AI Edge Android Angular AR Assistant Auto Checks Chrome OS Chrome Web Cloud DeepMind Design Engineering Firebase Flutter Gemini Gemma Geo Go Google AI Studio Google Labs Google Pay IDX Kaggle Keras Matter Pay Play Search Smart Home TensorFlow TV Wallet Wear OS Workspace Technology Select all AI Cloud Mobile Web DEC. 16, 2026 / AI Evaluating sandbox agents with Harbor on Gemini platform When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform&#x27;s evaluation service, runs open-source Harbor tasks inside gVisor sandboxes in your Google Cloud project and pairs deterministic test scripts with trajectory metrics, versioned datasets, and leaderboards. This walkthrough shows how to package tasks, run a skill ablation acro"
   }
 ]
