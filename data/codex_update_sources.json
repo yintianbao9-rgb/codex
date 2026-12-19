@@ -4,7 +4,7 @@
     "title": "Codex Changelog",
     "url": "https://developers.openai.com/codex/changelog",
     "type": "official",
-    "fetched_at": "20261218T050722Z",
+    "fetched_at": "20261219T045820Z",
     "status": 200,
     "error": null,
     "page_title": "ChatGPT & Codex changelog | ChatGPT Learn",
@@ -27,11 +27,11 @@
       },
       {
         "keyword": "automation",
-        "excerpt": "t Architecture Configuring Agents Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
+        "excerpt": "nosis agent Security review agent Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
       },
       {
         "keyword": "automations",
-        "excerpt": "t Architecture Configuring Agents Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
+        "excerpt": "nosis agent Security review agent Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
       },
       {
         "keyword": "browser",
@@ -63,7 +63,7 @@
       },
       {
         "keyword": "memory",
-        "excerpt": "sifier Overview Agents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Fun"
+        "excerpt": "nts Prebuilt agents Code review agent CI diagnosis agent Security review agent Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Fun"
       },
       {
         "keyword": "model",
@@ -91,7 +91,7 @@
       },
       {
         "keyword": "image generation",
-        "excerpt": "ompt generation Frontend prompting Reasoning Reasoning models Reasoning best practices Images Images and vision Image input cost calculator Image generation Overview Image prompting Realtime and audio Audio and speech Getting started Voice agents Specialized models Embeddings Moderation CSAM classifier Overview Agents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events an"
+        "excerpt": "ompt generation Frontend prompting Reasoning Reasoning models Reasoning best practices Images Images and vision Image input cost calculator Image generation Overview Image prompting Realtime and audio Audio and speech Getting started Voice agents Specialized models Embeddings Moderation CSAM classifier Overview Agents API Overview Quickstart Architecture Configuring Agents Prebuilt agents Code review agent CI diagnos"
       },
       {
         "keyword": "config",
@@ -109,7 +109,7 @@
     "title": "Codex App",
     "url": "https://developers.openai.com/codex/app",
     "type": "official",
-    "fetched_at": "20261218T050722Z",
+    "fetched_at": "20261219T045820Z",
     "status": 200,
     "error": null,
     "page_title": "ChatGPT desktop app | ChatGPT Learn",
@@ -132,11 +132,11 @@
       },
       {
         "keyword": "automation",
-        "excerpt": "t Architecture Configuring Agents Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
+        "excerpt": "nosis agent Security review agent Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
       },
       {
         "keyword": "automations",
-        "excerpt": "t Architecture Configuring Agents Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
+        "excerpt": "nosis agent Security review agent Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
       },
       {
         "keyword": "browser",
@@ -168,7 +168,7 @@
       },
       {
         "keyword": "memory",
-        "excerpt": "sifier Overview Agents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Fun"
+        "excerpt": "nts Prebuilt agents Code review agent CI diagnosis agent Security review agent Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Fun"
       },
       {
         "keyword": "model",
@@ -196,7 +196,7 @@
       },
       {
         "keyword": "image generation",
-        "excerpt": "ompt generation Frontend prompting Reasoning Reasoning models Reasoning best practices Images Images and vision Image input cost calculator Image generation Overview Image prompting Realtime and audio Audio and speech Getting started Voice agents Specialized models Embeddings Moderation CSAM classifier Overview Agents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events an"
+        "excerpt": "ompt generation Frontend prompting Reasoning Reasoning models Reasoning best practices Images Images and vision Image input cost calculator Image generation Overview Image prompting Realtime and audio Audio and speech Getting started Voice agents Specialized models Embeddings Moderation CSAM classifier Overview Agents API Overview Quickstart Architecture Configuring Agents Prebuilt agents Code review agent CI diagnos"
       },
       {
         "keyword": "config",
@@ -214,7 +214,7 @@
     "title": "Codex CLI",
     "url": "https://developers.openai.com/codex/cli",
     "type": "official",
-    "fetched_at": "20261218T050722Z",
+    "fetched_at": "20261219T045820Z",
     "status": 200,
     "error": null,
     "page_title": "Codex CLI | ChatGPT Learn",
@@ -237,11 +237,11 @@
       },
       {
         "keyword": "automation",
-        "excerpt": "t Architecture Configuring Agents Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
+        "excerpt": "nosis agent Security review agent Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
       },
       {
         "keyword": "automations",
-        "excerpt": "t Architecture Configuring Agents Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
+        "excerpt": "nosis agent Security review agent Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
       },
       {
         "keyword": "browser",
@@ -273,7 +273,7 @@
       },
       {
         "keyword": "memory",
-        "excerpt": "sifier Overview Agents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Fun"
+        "excerpt": "nts Prebuilt agents Code review agent CI diagnosis agent Security review agent Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Fun"
       },
       {
         "keyword": "model",
@@ -301,7 +301,7 @@
       },
       {
         "keyword": "image generation",
-        "excerpt": "ompt generation Frontend prompting Reasoning Reasoning models Reasoning best practices Images Images and vision Image input cost calculator Image generation Overview Image prompting Realtime and audio Audio and speech Getting started Voice agents Specialized models Embeddings Moderation CSAM classifier Overview Agents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events an"
+        "excerpt": "ompt generation Frontend prompting Reasoning Reasoning models Reasoning best practices Images Images and vision Image input cost calculator Image generation Overview Image prompting Realtime and audio Audio and speech Getting started Voice agents Specialized models Embeddings Moderation CSAM classifier Overview Agents API Overview Quickstart Architecture Configuring Agents Prebuilt agents Code review agent CI diagnos"
       },
       {
         "keyword": "config",
@@ -319,7 +319,7 @@
     "title": "Codex IDE",
     "url": "https://developers.openai.com/codex/ide",
     "type": "official",
-    "fetched_at": "20261218T050722Z",
+    "fetched_at": "20261219T045820Z",
     "status": 200,
     "error": null,
     "page_title": "Codex IDE extension | ChatGPT Learn",
@@ -342,11 +342,11 @@
       },
       {
         "keyword": "automation",
-        "excerpt": "t Architecture Configuring Agents Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
+        "excerpt": "nosis agent Security review agent Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
       },
       {
         "keyword": "automations",
-        "excerpt": "t Architecture Configuring Agents Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
+        "excerpt": "nosis agent Security review agent Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
       },
       {
         "keyword": "browser",
@@ -378,7 +378,7 @@
       },
       {
         "keyword": "memory",
-        "excerpt": "sifier Overview Agents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Fun"
+        "excerpt": "nts Prebuilt agents Code review agent CI diagnosis agent Security review agent Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Fun"
       },
       {
         "keyword": "model",
@@ -406,7 +406,7 @@
       },
       {
         "keyword": "image generation",
-        "excerpt": "ompt generation Frontend prompting Reasoning Reasoning models Reasoning best practices Images Images and vision Image input cost calculator Image generation Overview Image prompting Realtime and audio Audio and speech Getting started Voice agents Specialized models Embeddings Moderation CSAM classifier Overview Agents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events an"
+        "excerpt": "ompt generation Frontend prompting Reasoning Reasoning models Reasoning best practices Images Images and vision Image input cost calculator Image generation Overview Image prompting Realtime and audio Audio and speech Getting started Voice agents Specialized models Embeddings Moderation CSAM classifier Overview Agents API Overview Quickstart Architecture Configuring Agents Prebuilt agents Code review agent CI diagnos"
       },
       {
         "keyword": "config",
@@ -424,7 +424,7 @@
     "title": "Codex Authentication",
     "url": "https://developers.openai.com/codex/auth",
     "type": "official",
-    "fetched_at": "20261218T050722Z",
+    "fetched_at": "20261219T045820Z",
     "status": 200,
     "error": null,
     "page_title": "Authentication | ChatGPT Learn",
@@ -447,11 +447,11 @@
       },
       {
         "keyword": "automation",
-        "excerpt": "t Architecture Configuring Agents Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
+        "excerpt": "nosis agent Security review agent Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
       },
       {
         "keyword": "automations",
-        "excerpt": "t Architecture Configuring Agents Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
+        "excerpt": "nosis agent Security review agent Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
       },
       {
         "keyword": "browser",
@@ -483,7 +483,7 @@
       },
       {
         "keyword": "memory",
-        "excerpt": "sifier Overview Agents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Fun"
+        "excerpt": "nts Prebuilt agents Code review agent CI diagnosis agent Security review agent Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Fun"
       },
       {
         "keyword": "model",
@@ -511,7 +511,7 @@
       },
       {
         "keyword": "image generation",
-        "excerpt": "ompt generation Frontend prompting Reasoning Reasoning models Reasoning best practices Images Images and vision Image input cost calculator Image generation Overview Image prompting Realtime and audio Audio and speech Getting started Voice agents Specialized models Embeddings Moderation CSAM classifier Overview Agents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events an"
+        "excerpt": "ompt generation Frontend prompting Reasoning Reasoning models Reasoning best practices Images Images and vision Image input cost calculator Image generation Overview Image prompting Realtime and audio Audio and speech Getting started Voice agents Specialized models Embeddings Moderation CSAM classifier Overview Agents API Overview Quickstart Architecture Configuring Agents Prebuilt agents Code review agent CI diagnos"
       },
       {
         "keyword": "config",
@@ -529,7 +529,7 @@
     "title": "Codex Config Reference",
     "url": "https://developers.openai.com/codex/config-reference",
     "type": "official",
-    "fetched_at": "20261218T050722Z",
+    "fetched_at": "20261219T045820Z",
     "status": 200,
     "error": null,
     "page_title": "Configuration Reference | ChatGPT Learn",
@@ -552,11 +552,11 @@
       },
       {
         "keyword": "automation",
-        "excerpt": "t Architecture Configuring Agents Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
+        "excerpt": "nosis agent Security review agent Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
       },
       {
         "keyword": "automations",
-        "excerpt": "t Architecture Configuring Agents Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
+        "excerpt": "nosis agent Security review agent Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-a"
       },
       {
         "keyword": "browser",
@@ -592,7 +592,7 @@
       },
       {
         "keyword": "memory",
-        "excerpt": "sifier Overview Agents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Fun"
+        "excerpt": "nts Prebuilt agents Code review agent CI diagnosis agent Security review agent Sessions Run and continue sessions Events and items Outcomes Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Fun"
       },
       {
         "keyword": "model",
@@ -620,7 +620,7 @@
       },
       {
         "keyword": "image generation",
-        "excerpt": "ompt generation Frontend prompting Reasoning Reasoning models Reasoning best practices Images Images and vision Image input cost calculator Image generation Overview Image prompting Realtime and audio Audio and speech Getting started Voice agents Specialized models Embeddings Moderation CSAM classifier Overview Agents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events an"
+        "excerpt": "ompt generation Frontend prompting Reasoning Reasoning models Reasoning best practices Images Images and vision Image input cost calculator Image generation Overview Image prompting Realtime and audio Audio and speech Getting started Voice agents Specialized models Embeddings Moderation CSAM classifier Overview Agents API Overview Quickstart Architecture Configuring Agents Prebuilt agents Code review agent CI diagnos"
       },
       {
         "keyword": "config",
@@ -638,7 +638,7 @@
     "title": "openai/codex Releases",
     "url": "https://github.com/openai/codex/releases",
     "type": "github",
-    "fetched_at": "20261218T050722Z",
+    "fetched_at": "20261219T045820Z",
     "status": 200,
     "error": null,
     "page_title": "Releases · openai/codex · GitHub",
@@ -646,10 +646,6 @@
       {
         "keyword": "Codex",
         "excerpt": "Releases · openai/codex · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and e"
-      },
-      {
-        "keyword": "ChatGPT",
-        "excerpt": "ows users can now open Cloud chats through the experimental /agents integration. In Cloud chats, type $ to choose uploaded skills, built-in ChatGPT skills, or skills from installed plugins. ( #66826 , #66867 , #66941 , #67294 ) Choose a custom MCP footer from /statusline in local chats without enabling an experimental setting or restarting Codex. ( #66774 ) /status shows monthly spending for supported providers and g"
       },
       {
         "keyword": "agent",
@@ -669,7 +665,7 @@
       },
       {
         "keyword": "IDE",
-        "excerpt": "180.0-alpha.4 0.179.0 0.180.0-alpha.3 0.179.0-alpha.5.2 0.179.0-alpha.5.1 0.180.0-alpha.2 0.179.0-alpha.5 0.178.0 0.179.0-alpha.4 Collapse sidebar Releases --> Releases · openai/codex 0.180.0-alpha.5 0.180.0-alpha.5 Pre-release Pre-release Compare Choose a tag to compare Sorry, something went wrong. Filter Loading Sorry, something went wrong. Uh oh! There was an error while loading. Please reload this page . No resul"
+        "excerpt": "pha.7 0.180.0-alpha.5 0.180.0-alpha.4 0.179.0 0.180.0-alpha.3 0.179.0-alpha.5.2 0.179.0-alpha.5.1 0.180.0-alpha.2 0.179.0-alpha.5 Collapse sidebar Releases --> Releases · openai/codex 0.180.0-alpha.8 0.180.0-alpha.8 Pre-release Pre-release Compare Choose a tag to compare Sorry, something went wrong. Filter Loading Sorry, something went wrong. Uh oh! There was an error while loading. Please reload this page . No resul"
       },
       {
         "keyword": "GitHub",
@@ -678,10 +674,6 @@
       {
         "keyword": "MCP",
         "excerpt": "e TUI sidebar on macOS and Linux. ( #68082 , #68294 ) Expand individual commands within grouped transcript entries. ( #68270 ) Autocomplete MCP server names when using /mcp login . ( #67641 ) Bug Fixes Require separate approval when retrying a sandboxed command without sandbox restrictions. ( #67933 ) Preserve read-only sandbox restrictions when accessing directories through symlinks. ( #68036 ) Restore MCP tools on"
-      },
-      {
-        "keyword": "plugins",
-        "excerpt": "h the experimental /agents integration. In Cloud chats, type $ to choose uploaded skills, built-in ChatGPT skills, or skills from installed plugins. ( #66826 , #66867 , #66941 , #67294 ) Choose a custom MCP footer from /statusline in local chats without enabling an experimental setting or restarting Codex. ( #66774 ) /status shows monthly spending for supported providers and gateways. Codex warns you at 70% and 85% o"
       },
       {
         "keyword": "skills",
@@ -711,18 +703,18 @@
     "title": "ChatGPT Release Notes",
     "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
     "type": "official",
-    "fetched_at": "20261218T050722Z",
+    "fetched_at": "20261219T045820Z",
     "status": 200,
     "error": null,
     "page_title": "ChatGPT release notes | OpenAI Help Center",
     "hits": [
       {
         "keyword": "Codex",
-        "excerpt": "oning from the start to use the capabilities that were previously available in the Work tab and return to Instant at any point. ChatGPT and Codex now share one usage allowance. Text chats on Instant remain unlimited, even if you reach your limit. Check your remaining allowance and reset times in Settings → Usage . The unified experience is rolling out on ChatGPT Plus, Pro, and Business tiers starting today across mob"
+        "excerpt": ". Support for Intel-based Macs ends January 15, 2027 On January 15, 2027, OpenAI will end official support for the ChatGPT desktop app, the Codex CLI (including codex exec ), and the Codex IDE extension on Intel-based Macs. Existing installations will not be disabled. Check which processor your Mac uses to see how this change affects you. If your Mac already has Apple silicon but runs an Intel version of ChatGPT or C"
       },
       {
         "keyword": "ChatGPT",
-        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 2 hours ago December 17, 2026 Your dot on Apple Watch You can now"
+        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 6 hours ago December 18, 2026 Live 1.2, video, and screen sharing"
       },
       {
         "keyword": "agent",
@@ -750,11 +742,11 @@
       },
       {
         "keyword": "CLI",
-        "excerpt": "ise, and Edu accounts. Open Work and choose GPT-6.3 Astra from the model picker. In Codex, choose the model in the app or use /model in the CLI. On Plus and Pro, GPT-6.3 Astra can replace a saved GPT-6.2 Astra selection in Work. An existing conversation may still show GPT-6.2 Astra, especially on mobile - check the model picker to see if you can switch. Read more about models in ChatGPT and ChatGPT Work and Codex . A"
+        "excerpt": "ort for Intel-based Macs ends January 15, 2027 On January 15, 2027, OpenAI will end official support for the ChatGPT desktop app, the Codex CLI (including codex exec ), and the Codex IDE extension on Intel-based Macs. Existing installations will not be disabled. Check which processor your Mac uses to see how this change affects you. If your Mac already has Apple silicon but runs an Intel version of ChatGPT or Codex,"
       },
       {
         "keyword": "IDE",
-        "excerpt": "er to take action on the web. You still have access to the same models on your plan. Select the model name in the message box to open the slider. You can also choose higher reasoning from the start to use the capabilities that were previously available in the Work tab and return to Instant at any point. ChatGPT and Codex now share one usage allowance. Text chats on Instant remain unlimited, even if you reach your lim"
+        "excerpt": "ease notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 6 hours ago December 18, 2026 Live 1.2, video, and screen sharing in ChatGPT Voice We’re rolling out Live 1.2 in ChatGPT Voice. On Free and Go, you can use it for audio-only conversations in ChatGPT on the web, on desktop, and in the iOS and Android apps. On Plus and all Pro plans, Live 1.2 also powers audio in Work. On"
       },
       {
         "keyword": "GitHub",
@@ -782,7 +774,7 @@
       },
       {
         "keyword": "release",
-        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 2 hours ago December 17, 2026 Your dot on Apple Watch You can now see mes"
+        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 6 hours ago December 18, 2026 Live 1.2, video, and screen sharing in Chat"
       },
       {
         "keyword": "developer",
@@ -806,17 +798,17 @@
       },
       {
         "keyword": "authentication",
-        "excerpt": "It is not available for Enterprise, Edu, or Healthcare workspaces, or in any workspace that requires single sign-on. Standard multi-factor authentication works, but you can’t currently sign in with Advanced Account Security turned on. We are working to make the app available to more users in the future. December 15, 2026 Email your dot on ChatGPT Plus We’re rolling out email for dots on ChatGPT Plus. Once you have a"
+        "excerpt": "It is not available for Enterprise, Edu, or Healthcare workspaces, or in any workspace that requires single sign-on. Standard multi-factor authentication works, but you can’t currently sign in with Advanced Account Security turned on. We are working to make the app available to more users in the future. Use Reminders, Contacts, Home and Alarms on iPhone ChatGPT Plus and Pro users on iPhone can ask ChatGPT to look up"
       }
     ],
-    "text_sample": "ChatGPT release notes | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 2 hours ago December 17, 2026 Your dot on Apple Watch You can now see messages from your dot, type or dictate a reply, or start an in-app voice call with your dot in the new ChatGPT app on Apple Watch. You can also add shortcuts for chat, dictation, and voice calls to your watch face. Once you sign in with your iPhone, your watch can connect over Wi-Fi or cellular on its own. You can leave your phone at home and talk to your dot through ChatGPT while you walk. You’ll need an active dot , watchOS 26 or later, and the latest ChatGPT app on your paired iPhone. Regular ChatGPT conversations aren’t available on Apple Watch. The ChatGPT watch app is available to eligible ChatGPT Plus, Pro, and Business users ages 18 and older globally. It is not available for Enterprise, Edu, or Healthcare workspaces, or in any workspace that requires single sign-on. Standard multi-factor authentication works, but you can’t currently sign in with Advanced Account Security turned on. We are working to make the app available to more users in the future. December 15, 2026 Email your dot on ChatGPT Plus We’re rolling out email for dots on ChatGPT Plus. Once you have access, you can claim an em"
+    "text_sample": "ChatGPT release notes | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 6 hours ago December 18, 2026 Live 1.2, video, and screen sharing in ChatGPT Voice We’re rolling out Live 1.2 in ChatGPT Voice. On Free and Go, you can use it for audio-only conversations in ChatGPT on the web, on desktop, and in the iOS and Android apps. On Plus and all Pro plans, Live 1.2 also powers audio in Work. On Plus and Pro, you can share your camera or screen while you talk in Chat or Work. Sharing is available only in the ChatGPT apps for iOS and Android. For example, show ChatGPT a menu as you flip through it and ask it to find vegetarian options. Update to the latest ChatGPT app to get started. We’re also adding 15 new voices across eligible plans, including Free and Go. Turning on video won’t use up your allowance any faster for Plus, Pro, and Business users. Learn more about ChatGPT Voice . Support for Intel-based Macs ends January 15, 2027 On January 15, 2027, OpenAI will end official support for the ChatGPT desktop app, the Codex CLI (including codex exec ), and the Codex IDE extension on Intel-based Macs. Existing installations will not be disabled. Check which processor your Mac uses to see how this change affects you. If your Mac already has Apple"
   },
   {
     "id": "openai_news",
     "title": "OpenAI News",
     "url": "https://openai.com/news/",
     "type": "industry",
-    "fetched_at": "20261218T050722Z",
+    "fetched_at": "20261219T045820Z",
     "status": 200,
     "error": null,
     "page_title": "OpenAI News | OpenAI",
@@ -830,8 +822,12 @@
         "excerpt": "OpenAI News | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI All Company Research Product Safety and Alignment Engineering Science Security Intelligence Age Global Affairs AI Adop"
       },
       {
+        "keyword": "agent",
+        "excerpt": "Adoption Applied AI All Filter Sort Switch cards to show Media Switch cards to hide Media Staying in the loop: Measuring human oversight of agent-mediated AI research Research Dec 18, 2026 How we built Intelligent UI in ChatGPT Engineering Dec 18, 2026 Introducing GPT-Live-1.2 with full-duplex video Release Dec 18, 2026 Market beyond your means Product Dec 18, 2026 The judgement bubble Intelligence Age Dec 15, 2026 D"
+      },
+      {
         "keyword": "IDE",
-        "excerpt": "neering Science Security Intelligence Age Global Affairs AI Adoption Applied AI All Filter Sort Switch cards to show Media Switch cards to hide Media The judgement bubble Intelligence Age Dec 15, 2026 Dynamic Weird Machine Programming Research Dec 15, 2026 AI use is accelerating. So is the gap between companies. Company Dec 15, 2026 Meet Skydive Product Dec 14, 2026 Preserving human understanding in the age of superi"
+        "excerpt": "neering Science Security Intelligence Age Global Affairs AI Adoption Applied AI All Filter Sort Switch cards to show Media Switch cards to hide Media Staying in the loop: Measuring human oversight of agent-mediated AI research Research Dec 18, 2026 How we built Intelligent UI in ChatGPT Engineering Dec 18, 2026 Introducing GPT-Live-1.2 with full-duplex video Release Dec 18, 2026 Market beyond your means Product Dec 1"
       },
       {
         "keyword": "plugins",
@@ -843,21 +839,21 @@
       },
       {
         "keyword": "release",
-        "excerpt": "n a new window) ChatGPT Enterprise (opens in a new window) ChatGPT for Education (opens in a new window) Codex Dots (opens in a new window) Release Notes API Platform API Platform Overview API Log In (opens in a new window) Docs (opens in a new window) Business Business Overview Solutions Resources Plugins Customer Stories Partner Network Contact Sales Developers Developers Plugins (opens in a new window) Models (ope"
+        "excerpt": "earch Research Dec 18, 2026 How we built Intelligent UI in ChatGPT Engineering Dec 18, 2026 Introducing GPT-Live-1.2 with full-duplex video Release Dec 18, 2026 Market beyond your means Product Dec 18, 2026 The judgement bubble Intelligence Age Dec 15, 2026 Dynamic Weird Machine Programming Research Dec 15, 2026 AI use is accelerating. So is the gap between companies. Company Dec 15, 2026 Meet Skydive Product Dec 14,"
       },
       {
         "keyword": "developer",
         "excerpt": "OpenAI News | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI All Company Research Product Safety and Alignment Eng"
       }
     ],
-    "text_sample": "OpenAI News | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI All Company Research Product Safety and Alignment Engineering Science Security Intelligence Age Global Affairs AI Adoption Applied AI All Filter Sort Switch cards to show Media Switch cards to hide Media The judgement bubble Intelligence Age Dec 15, 2026 Dynamic Weird Machine Programming Research Dec 15, 2026 AI use is accelerating. So is the gap between companies. Company Dec 15, 2026 Meet Skydive Product Dec 14, 2026 Preserving human understanding in the age of superintelligence Company Dec 14, 2026 Is insurance the answer? Intelligence Age Dec 14, 2026 Introducing GPT‑6.3 Astra Product Dec 11, 2026 GPT‑6.3 Astra System Card Publication Dec 11, 2026 (opens in a new window) Reconstructing molecular structures with AI Research Dec 10, 2026 Load more Research Research Research Index Research Overview Economic Research Latest Advancements Latest Advancements GPT-6.3 Astra GPT-6.2 GPT-6.1 Sol GPT-6 Astra Safety Safety Deployment Safety (opens in a new window) Security & Privacy Trust & Transparency Products Products ChatGPT (opens in a new window) ChatGPT Business (opens in a new window) Ch"
+    "text_sample": "OpenAI News | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI All Company Research Product Safety and Alignment Engineering Science Security Intelligence Age Global Affairs AI Adoption Applied AI All Filter Sort Switch cards to show Media Switch cards to hide Media Staying in the loop: Measuring human oversight of agent-mediated AI research Research Dec 18, 2026 How we built Intelligent UI in ChatGPT Engineering Dec 18, 2026 Introducing GPT-Live-1.2 with full-duplex video Release Dec 18, 2026 Market beyond your means Product Dec 18, 2026 The judgement bubble Intelligence Age Dec 15, 2026 Dynamic Weird Machine Programming Research Dec 15, 2026 AI use is accelerating. So is the gap between companies. Company Dec 15, 2026 Meet Skydive Product Dec 14, 2026 Preserving human understanding in the age of superintelligence Company Dec 14, 2026 Load more Research Research Research Index Research Overview Economic Research Latest Advancements Latest Advancements GPT-6.3 Astra GPT-6.2 GPT-6.1 Sol GPT-6 Astra Safety Safety Deployment Safety (opens in a new window) Security & Privacy Trust & Transparency Products Products ChatGPT (opens in a new window) ChatGPT "
   },
   {
     "id": "openai_research",
     "title": "OpenAI Research",
     "url": "https://openai.com/research/",
     "type": "industry",
-    "fetched_at": "20261218T050722Z",
+    "fetched_at": "20261219T045820Z",
     "status": 200,
     "error": null,
     "page_title": "Research | OpenAI",
@@ -898,7 +894,7 @@
     "title": "GitHub AI & ML Blog",
     "url": "https://github.blog/ai-and-ml/",
     "type": "industry",
-    "fetched_at": "20261218T050722Z",
+    "fetched_at": "20261219T045820Z",
     "status": 200,
     "error": null,
     "page_title": "The latest on AI & ML - The GitHub Blog",
@@ -955,7 +951,7 @@
     "title": "GitHub Changelog",
     "url": "https://github.blog/changelog/",
     "type": "industry",
-    "fetched_at": "20261218T050722Z",
+    "fetched_at": "20261219T045820Z",
     "status": 200,
     "error": null,
     "page_title": "GitHub Changelog",
@@ -966,7 +962,7 @@
       },
       {
         "keyword": "agent",
-        "excerpt": "@ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.18 Improvement Corrected VS Code agent counts in Copilot usage metrics × Copilot Enterprise Management Tools Account Management … +2 DEC.18 Improvement GitHub Copilot app versions now available in the usage metrics API × Copilot Enterprise Management Tools Account Management … +2 DEC.17 Improvement List GitHub C"
+        "excerpt": "ity DEC.18 Improvement Separate policy for Copilot in GitHub Mobile × Copilot Platform Governance … +1 DEC.18 Improvement Corrected VS Code agent counts in Copilot usage metrics × Copilot Enterprise Management Tools Account Management … +2 DEC.18 Improvement GitHub Copilot app versions now available in the usage metrics API × Copilot Enterprise Management Tools Account Management … +2 DEC.17 Improvement List GitHub C"
       },
       {
         "keyword": "agents",
@@ -1014,11 +1010,11 @@
       },
       {
         "keyword": "model",
-        "excerpt": "Security DEC.16 Release On-demand secret scanning expands to VS Code Chat × Copilot Application Security … +1 DEC.15 Retired GitHub Copilot models deprecated on December 14, 2026 Copilot DEC.15 Improvement Kimi K3.1 Pro is now available in GitHub Copilot Copilot DEC.15 Release GitHub Enterprise Cloud with data residency in India and Brazil is generally available Enterprise Management Tools DEC.15 Release GitHub Enter"
+        "excerpt": "Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.18 Retired GitHub Copilot models deprecated on December 18, 2026 Copilot DEC.18 Release GitHub Apps now trust Actions workflows as credentials × Actions Ecosystem and Accessibility Application Security … +2 DEC.18 Release Gemini Helium in GitHub Copilot Copilot DEC.18 Improvement AI Scan adds alerts for w"
       },
       {
         "keyword": "release",
-        "excerpt": "log Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.18 Improvement Corrected VS Code agent counts in Copilot usage metrics × Copilot Enterprise Management Tools Account Management … +2 DEC.18 Improvement GitHub Copilot app versions now available in the"
+        "excerpt": "log Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.18 Retired GitHub Copilot models deprecated on December 18, 2026 Copilot DEC.18 Release GitHub Apps now trust Actions workflows as credentials × Actions Ecosystem and Accessibility Application Securit"
       },
       {
         "keyword": "developer",
@@ -1026,7 +1022,7 @@
       },
       {
         "keyword": "Gemini",
-        "excerpt": "Client Apps Ecosystem and Accessibility … +1 NOV.18 Improvement Connect Supabase, Box, Calendly, and more to Copilot Copilot NOV.18 Release Gemini 4 Neon in GitHub Copilot Copilot NOV.18 Improvement Security risk assessments run automatically on GitHub Team Application Security NOV.18 Release Customize GitHub Copilot for your team Copilot NOV.17 Release OpenAI’s GPT-6.2 Astra and GPT-6.2 Sol now available Copilot NOV"
+        "excerpt": "lease GitHub Apps now trust Actions workflows as credentials × Actions Ecosystem and Accessibility Application Security … +2 DEC.18 Release Gemini Helium in GitHub Copilot Copilot DEC.18 Improvement AI Scan adds alerts for weak and classical cryptography Application Security DEC.18 Improvement Separate policy for Copilot in GitHub Mobile × Copilot Platform Governance … +1 DEC.18 Improvement Corrected VS Code agent co"
       },
       {
         "keyword": "Claude",
@@ -1034,7 +1030,7 @@
       },
       {
         "keyword": "workflow",
-        "excerpt": "ecurity DEC.8 Improvement Manage custom pattern dry runs via REST API Application Security DEC.8 Release Secret scanning for GitHub Actions workflow logs is generally available Application Security DEC.8 Improvement New Lightfield detector, fewer Google false positives Application Security DEC.7 Release GitHub Copilot in Visual Studio — November update Copilot DEC.4 Improvement Billing contact email verification is n"
+        "excerpt": "all December 2026 DEC.18 Retired GitHub Copilot models deprecated on December 18, 2026 Copilot DEC.18 Release GitHub Apps now trust Actions workflows as credentials × Actions Ecosystem and Accessibility Application Security … +2 DEC.18 Release Gemini Helium in GitHub Copilot Copilot DEC.18 Improvement AI Scan adds alerts for weak and classical cryptography Application Security DEC.18 Improvement Separate policy for C"
       },
       {
         "keyword": "computer use",
@@ -1053,14 +1049,14 @@
         "excerpt": "provement CodeQL 2.27.5/6 improves precision and updates bundled JDK Application Security DEC.4 Improvement GitHub Copilot server-to-server authentication is now generally available Copilot DEC.4 Improvement Pull request Overview updates for comments and reviews Collaboration Tools DEC.3 Release Copilot code review: Dependency vulnerability and license compliance scans × Copilot Supply Chain Security … +1 DEC.3 Relea"
       }
     ],
-    "text_sample": "GitHub Changelog Skip to content / Blog Changelog Docs Customer stories Try GitHub Copilot app See what's new Open menu Close menu Changelog Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.18 Improvement Corrected VS Code agent counts in Copilot usage metrics × Copilot Enterprise Management Tools Account Management … +2 DEC.18 Improvement GitHub Copilot app versions now available in the usage metrics API × Copilot Enterprise Management Tools Account Management … +2 DEC.17 Improvement List GitHub Code Quality findings with the GitHub MCP server Application Security DEC.17 Improvement Rerun checks and manage reviews from pull request Overview Collaboration Tools DEC.17 Release Customize GitHub Copilot in the cloud with dotfiles Copilot DEC.17 Improvement Secret risk assessments now show enterprise public leaks Application Security DEC.17 Improvement GitHub Code Quality checks billing before you enable it × Application Security Account Management … +1 DEC.17 Release GitHub Copilot is now generally available in Xcode Copilot DEC.16 Improvement GitHub CLI: Expiring tokens by default for new sign-ins × Application Security Client Apps Account Management … +2 DEC.16 Improvement Enterprise teams now support up to 15,000 "
+    "text_sample": "GitHub Changelog Skip to content / Blog Changelog Docs Customer stories Try GitHub Copilot app See what's new Open menu Close menu Changelog Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.18 Retired GitHub Copilot models deprecated on December 18, 2026 Copilot DEC.18 Release GitHub Apps now trust Actions workflows as credentials × Actions Ecosystem and Accessibility Application Security … +2 DEC.18 Release Gemini Helium in GitHub Copilot Copilot DEC.18 Improvement AI Scan adds alerts for weak and classical cryptography Application Security DEC.18 Improvement Separate policy for Copilot in GitHub Mobile × Copilot Platform Governance … +1 DEC.18 Improvement Corrected VS Code agent counts in Copilot usage metrics × Copilot Enterprise Management Tools Account Management … +2 DEC.18 Improvement GitHub Copilot app versions now available in the usage metrics API × Copilot Enterprise Management Tools Account Management … +2 DEC.17 Improvement List GitHub Code Quality findings with the GitHub MCP server Application Security DEC.17 Improvement Rerun checks and manage reviews from pull request Overview Collaboration Tools DEC.17 Release Customize GitHub Copilot in the cloud with dotfiles Copilot DEC.17 Improvement Secret r"
   },
   {
     "id": "anthropic_news",
     "title": "Anthropic News",
     "url": "https://www.anthropic.com/news",
     "type": "industry",
-    "fetched_at": "20261218T050722Z",
+    "fetched_at": "20261219T045820Z",
     "status": 200,
     "error": null,
     "page_title": "Newsroom \\ Anthropic",
@@ -1107,36 +1103,36 @@
       },
       {
         "keyword": "Claude",
-        "excerpt": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 18, 2026 Science Dec 17, 2026 Introducing Claude Conjectures Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’"
+        "excerpt": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 19, 2026 Science Dec 17, 2026 Introducing Claude Conjectures Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’"
       },
       {
         "keyword": "workflow",
         "excerpt": "ing Agent Skills to the Agentic AI Foundation We’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025. Product Oct 22, 2026 Oct 22, 2026 Product Donating Agent Skills to the Age"
       }
     ],
-    "text_sample": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 18, 2026 Science Dec 17, 2026 Introducing Claude Conjectures Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them. Announcements Dec 10, 2026 Updating the alignment and AI R&D risk assessments from our August Risk Report We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development. Announcements Dec 5, 2026 Joint statement from Anthropic and OpenAI on recent advances in cryptography We&#x27;re publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government&#x27;s call to move quickly to post-quantum standards. Scaling laws Dec 4, 2026 Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI. Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude "
+    "text_sample": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 19, 2026 Science Dec 17, 2026 Introducing Claude Conjectures Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them. Announcements Dec 10, 2026 Updating the alignment and AI R&D risk assessments from our August Risk Report We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development. Announcements Dec 5, 2026 Joint statement from Anthropic and OpenAI on recent advances in cryptography We&#x27;re publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government&#x27;s call to move quickly to post-quantum standards. Scaling laws Dec 4, 2026 Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI. Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude "
   },
   {
     "id": "google_ai_developers",
     "title": "Google AI Developers Blog",
     "url": "https://developers.googleblog.com/en/search/?query=Gemini",
     "type": "industry",
-    "fetched_at": "20261218T050722Z",
+    "fetched_at": "20261219T045820Z",
     "status": 200,
     "error": null,
     "page_title": "Search - Google Developers Blog",
     "hits": [
       {
         "keyword": "agent",
-        "excerpt": "Wallet Wear OS Workspace Technology Select all AI Cloud Mobile Web DEC. 17, 2026 / Cloud Beyond the chat window: Calling Gemini Enterprise agents with A2A Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A server. This guide covers the managed A2A 0.3.0"
+        "excerpt": "as Matter Pay Play Search Smart Home TensorFlow TV Wallet Wear OS Workspace Technology Select all AI Cloud Mobile Web DEC. 18, 2026 / AI Go agentic across robotics domains with Gemini Helium and Google Antigravity We expand Google Antigravity&#x27;s robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium. DE"
       },
       {
         "keyword": "agents",
-        "excerpt": "Wallet Wear OS Workspace Technology Select all AI Cloud Mobile Web DEC. 17, 2026 / Cloud Beyond the chat window: Calling Gemini Enterprise agents with A2A Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A server. This guide covers the managed A2A 0.3.0"
+        "excerpt": "workflows. It details closed-loop evaluation architectures, safety gates, and engineering trade-offs for deploying governed, self-evolving agents on the Gemini Agent Platform. Developers learn how to build bounded feedback loops that continuously optimize runtime prompts, code, and control logic without risking production stability. DEC. 18, 2026 / AI Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQu"
       },
       {
         "keyword": "Chrome",
-        "excerpt": "ment/Agile Q&A Release Notes Solutions Solve Testing TotT Tutorials Product Select all Ads AI Edge Android Angular AR Assistant Auto Checks Chrome OS Chrome Web Cloud DeepMind Design Engineering Firebase Flutter Gemini Gemma Geo Go Google AI Studio Google Labs Google Pay IDX Kaggle Keras Matter Pay Play Search Smart Home TensorFlow TV Wallet Wear OS Workspace Technology Select all AI Cloud Mobile Web DEC. 17, 2026 /"
+        "excerpt": "ment/Agile Q&A Release Notes Solutions Solve Testing TotT Tutorials Product Select all Ads AI Edge Android Angular AR Assistant Auto Checks Chrome OS Chrome Web Cloud DeepMind Design Engineering Firebase Flutter Gemini Gemma Geo Go Google AI Studio Google Labs Google Pay IDX Kaggle Keras Matter Pay Play Search Smart Home TensorFlow TV Wallet Wear OS Workspace Technology Select all AI Cloud Mobile Web DEC. 18, 2026 /"
       },
       {
         "keyword": "CLI",
@@ -1145,10 +1141,6 @@
       {
         "keyword": "IDE",
         "excerpt": "Announcements Beginner Best Practices Business and Leadership Case Studies Code Health Community Documentation Events Explore Hard How-To Guides Industry Trends Influence Intermediate Learn Performance Problem-Solving Project Management/Agile Q&A Release Notes Solutions Solve Testing TotT Tutorials Product Select all Ads AI Edge Android Angular AR Assistant Auto Checks Chrome OS Chrome Web Cloud DeepMind Design Engin"
-      },
-      {
-        "keyword": "GitHub",
-        "excerpt": "strict programmatic callers without relying on static keys. Practical code samples and verification scripts are available via the companion GitHub repository. DEC. 8, 2026 / Mobile On-device structured decisions in Google AI Edge Gallery Discover how to run single-pass, on-device structured decisions (Boolean, Choice, and Score) in milliseconds using ML Kit and MediaPipe Tasks. Explore real-time AI Dino Run and Photo"
       },
       {
         "keyword": "MCP",
@@ -1164,25 +1156,21 @@
       },
       {
         "keyword": "developer",
-        "excerpt": "Search - Google Developers Blog Community/Events Learn Blog YouTube Search Community/Events Learn Blog YouTube Search for \"Gemini\" 281 results Clear filters Filter by Content Type Select all Announcements Beginner Best Practices Business and Leadership Case Studies Code Health Community Document"
+        "excerpt": "Search - Google Developers Blog Community/Events Learn Blog YouTube Search Community/Events Learn Blog YouTube Search for \"Gemini\" 284 results Clear filters Filter by Content Type Select all Announcements Beginner Best Practices Business and Leadership Case Studies Code Health Community Document"
       },
       {
         "keyword": "Gemini",
-        "excerpt": "Search - Google Developers Blog Community/Events Learn Blog YouTube Search Community/Events Learn Blog YouTube Search for \"Gemini\" 281 results Clear filters Filter by Content Type Select all Announcements Beginner Best Practices Business and Leadership Case Studies Code Health Community Documentation Events Explore Hard How-To Guides Industry Trends Influence Intermediate Learn Performance Problem-So"
+        "excerpt": "Search - Google Developers Blog Community/Events Learn Blog YouTube Search Community/Events Learn Blog YouTube Search for \"Gemini\" 284 results Clear filters Filter by Content Type Select all Announcements Beginner Best Practices Business and Leadership Case Studies Code Health Community Documentation Events Explore Hard How-To Guides Industry Trends Influence Intermediate Learn Performance Problem-So"
       },
       {
         "keyword": "Claude",
-        "excerpt": "d human-in-the-loop checkpoints. Alongside workflow graphs, the release includes bidirectional live streaming (Runner.runLive), first-party Claude, OpenAI, and Spring AI adapters, EnvironmentToolset, OpenTelemetry tracing, and Dev UI graph visualization. DEC. 8, 2026 / AI Securing machine-to-machine access to Gemini Enterprise agents This post explains how to secure machine-to-machine access to Gemini Enterprise agen"
+        "excerpt": "d human-in-the-loop checkpoints. Alongside workflow graphs, the release includes bidirectional live streaming (Runner.runLive), first-party Claude, OpenAI, and Spring AI adapters, EnvironmentToolset, OpenTelemetry tracing, and Dev UI graph visualization. Previous Next Filter Clear filters Content Type Select all Announcements Beginner Best Practices Business and Leadership Case Studies Code Health Community Documenta"
       },
       {
         "keyword": "workflow",
-        "excerpt": "EC. 17, 2026 / Cloud Beyond the chat window: Calling Gemini Enterprise agents with A2A Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A server. This guide covers the managed A2A 0.3.0 (HTTP+JSON) proxy architecture, when to pick A2A versus streamAssist"
-      },
-      {
-        "keyword": "authentication",
-        "excerpt": "access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Direct Google Identity, Direct Workload Identity Federation (WIF), and WIF with Service Account impersonation—allowing developers to restrict programmatic callers without relying on static keys. Practical code samples and verification scripts are available"
+        "excerpt": "ectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows. It details closed-loop evaluation architectures, safety gates, and engineering trade-offs for deploying governed, self-evolving agents on the Gemini Agent Platform. Developers learn how to build bounded feedback loops that continuously optimize runtime prompts, code, a"
       }
     ],
-    "text_sample": "Search - Google Developers Blog Community/Events Learn Blog YouTube Search Community/Events Learn Blog YouTube Search for \"Gemini\" 281 results Clear filters Filter by Content Type Select all Announcements Beginner Best Practices Business and Leadership Case Studies Code Health Community Documentation Events Explore Hard How-To Guides Industry Trends Influence Intermediate Learn Performance Problem-Solving Project Management/Agile Q&A Release Notes Solutions Solve Testing TotT Tutorials Product Select all Ads AI Edge Android Angular AR Assistant Auto Checks Chrome OS Chrome Web Cloud DeepMind Design Engineering Firebase Flutter Gemini Gemma Geo Go Google AI Studio Google Labs Google Pay IDX Kaggle Keras Matter Pay Play Search Smart Home TensorFlow TV Wallet Wear OS Workspace Technology Select all AI Cloud Mobile Web DEC. 17, 2026 / Cloud Beyond the chat window: Calling Gemini Enterprise agents with A2A Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A server. This guide covers the managed A2A 0.3.0 (HTTP+JSON) proxy architecture, when to pick A2A versus streamAssist, least-privilege IAM, and runnable curl, Python, and ADK code. DEC. 16, 2026 / AI Evaluating sandbox agents with Harbor on Gemini platform When an agen"
+    "text_sample": "Search - Google Developers Blog Community/Events Learn Blog YouTube Search Community/Events Learn Blog YouTube Search for \"Gemini\" 284 results Clear filters Filter by Content Type Select all Announcements Beginner Best Practices Business and Leadership Case Studies Code Health Community Documentation Events Explore Hard How-To Guides Industry Trends Influence Intermediate Learn Performance Problem-Solving Project Management/Agile Q&A Release Notes Solutions Solve Testing TotT Tutorials Product Select all Ads AI Edge Android Angular AR Assistant Auto Checks Chrome OS Chrome Web Cloud DeepMind Design Engineering Firebase Flutter Gemini Gemma Geo Go Google AI Studio Google Labs Google Pay IDX Kaggle Keras Matter Pay Play Search Smart Home TensorFlow TV Wallet Wear OS Workspace Technology Select all AI Cloud Mobile Web DEC. 18, 2026 / AI Go agentic across robotics domains with Gemini Helium and Google Antigravity We expand Google Antigravity&#x27;s robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium. DEC. 18, 2026 / AI Self evolving AI in practice: Six emerging enterprise patterns This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and "
   }
 ]
