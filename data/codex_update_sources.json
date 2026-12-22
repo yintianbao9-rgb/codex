@@ -4,7 +4,7 @@
     "title": "Codex Changelog",
     "url": "https://developers.openai.com/codex/changelog",
     "type": "official",
-    "fetched_at": "20261221T052229Z",
+    "fetched_at": "20261222T063530Z",
     "status": 200,
     "error": null,
     "page_title": "ChatGPT & Codex changelog | ChatGPT Learn",
@@ -109,7 +109,7 @@
     "title": "Codex App",
     "url": "https://developers.openai.com/codex/app",
     "type": "official",
-    "fetched_at": "20261221T052229Z",
+    "fetched_at": "20261222T063530Z",
     "status": 200,
     "error": null,
     "page_title": "ChatGPT desktop app | ChatGPT Learn",
@@ -214,7 +214,7 @@
     "title": "Codex CLI",
     "url": "https://developers.openai.com/codex/cli",
     "type": "official",
-    "fetched_at": "20261221T052229Z",
+    "fetched_at": "20261222T063530Z",
     "status": 200,
     "error": null,
     "page_title": "Codex CLI | ChatGPT Learn",
@@ -319,7 +319,7 @@
     "title": "Codex IDE",
     "url": "https://developers.openai.com/codex/ide",
     "type": "official",
-    "fetched_at": "20261221T052229Z",
+    "fetched_at": "20261222T063530Z",
     "status": 200,
     "error": null,
     "page_title": "Codex IDE extension | ChatGPT Learn",
@@ -424,7 +424,7 @@
     "title": "Codex Authentication",
     "url": "https://developers.openai.com/codex/auth",
     "type": "official",
-    "fetched_at": "20261221T052229Z",
+    "fetched_at": "20261222T063530Z",
     "status": 200,
     "error": null,
     "page_title": "Authentication | ChatGPT Learn",
@@ -529,7 +529,7 @@
     "title": "Codex Config Reference",
     "url": "https://developers.openai.com/codex/config-reference",
     "type": "official",
-    "fetched_at": "20261221T052229Z",
+    "fetched_at": "20261222T063530Z",
     "status": 200,
     "error": null,
     "page_title": "Configuration Reference | ChatGPT Learn",
@@ -638,7 +638,7 @@
     "title": "openai/codex Releases",
     "url": "https://github.com/openai/codex/releases",
     "type": "github",
-    "fetched_at": "20261221T052229Z",
+    "fetched_at": "20261222T063530Z",
     "status": 200,
     "error": null,
     "page_title": "Releases · openai/codex · GitHub",
@@ -652,36 +652,16 @@
         "excerpt": "itHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning a"
       },
       {
-        "keyword": "agents",
-        "excerpt": "06 ) Use Vim-style motions to copy transcript text and press Enter to open links in select mode. ( #67780 , #67667 ) Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable. ( #68016 , #68029 ) Open files and reveal them in your desktop file manager from the TUI sidebar on macOS and Linux. ( #68082 , #68294 ) Expand individual commands within grouped transcript en"
-      },
-      {
         "keyword": "automation",
         "excerpt": "tory hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certi"
       },
       {
-        "keyword": "CLI",
-        "excerpt": "r temporary HTTP startup failures. ( #67948 ) Keep mouse-wheel scrolling working when TUI mouse capture is disabled. ( #67596 ) Fix pasting clipboard images that are available only as PNGs in WSL. ( #67665 ) Prevent duplicate or incomplete replies from appearing after reconnecting to Cloud threads. ( #67796 , #68277 ) Documentation Refresh the $openai-docs skill’s model migration and prompting guidance, including how"
-      },
-      {
         "keyword": "IDE",
-        "excerpt": "pha.13 0.180.0-alpha.12 0.180.0-alpha.8 0.180.0-alpha.7 0.180.0-alpha.5 0.180.0-alpha.4 0.179.0 0.180.0-alpha.3 0.179.0-alpha.5.2 Collapse sidebar Releases --> Releases · openai/codex 0.180.0-alpha.14 0.180.0-alpha.14 Pre-release Pre-release Compare Choose a tag to compare Sorry, something went wrong. Filter Loading Sorry, something went wrong. Uh oh! There was an error while loading. Please reload this page . No res"
+        "excerpt": "0-alpha.20 0.180.0-alpha.19 0.180.0-alpha.18 0.180.0-alpha.16 0.180.0-alpha.15 0.180.0-alpha.14 0.180.0-alpha.13 0.180.0-alpha.12 Collapse sidebar Releases --> Releases · openai/codex 0.180.0-alpha.22 0.180.0-alpha.22 Pre-release Pre-release Compare Choose a tag to compare Sorry, something went wrong. Filter Loading Sorry, something went wrong. Uh oh! There was an error while loading. Please reload this page . No res"
       },
       {
         "keyword": "GitHub",
         "excerpt": "Releases · openai/codex · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforceme"
-      },
-      {
-        "keyword": "MCP",
-        "excerpt": "e TUI sidebar on macOS and Linux. ( #68082 , #68294 ) Expand individual commands within grouped transcript entries. ( #68270 ) Autocomplete MCP server names when using /mcp login . ( #67641 ) Bug Fixes Require separate approval when retrying a sandboxed command without sandbox restrictions. ( #67933 ) Preserve read-only sandbox restrictions when accessing directories through symlinks. ( #68036 ) Restore MCP tools on"
-      },
-      {
-        "keyword": "skills",
-        "excerpt": "itch after cyber refusals in the TUI @eagle-oai #67976 Use the Windows DNS resolver for network proxy TCP connections @chess-oai #67977 Let skills.list discover host skills without exposing local paths @adaley-openai #67978 Reuse unaffected MCP status catalogs when the OAuth store changes @jif-oai #67979 Show saved side chat shortcuts only when available in the TUI @etraut-openai #67980 Add --log-dir for direct app-s"
-      },
-      {
-        "keyword": "model",
-        "excerpt": "r incomplete replies from appearing after reconnecting to Cloud threads. ( #67796 , #68277 ) Documentation Refresh the $openai-docs skill’s model migration and prompting guidance, including how to update reasoning and Fast mode settings. ( #67984 ) Chores Bundle a statically linked ripgrep binary for Linux ARM64 so file searches work on Alpine Linux. ( #68001 ) Reduce startup overhead by overlapping Linux accessibili"
       },
       {
         "keyword": "release",
@@ -690,10 +670,6 @@
       {
         "keyword": "developer",
         "excerpt": "nvironments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in"
-      },
-      {
-        "keyword": "config",
-        "excerpt": "device-local pins for Cloud tasks in the TUI @bc-openai #68030 Expose realtime history recovery status on CodexThread @kchainani-oai #68032 Configure skill tool deferral and description length per model @paris-oai #68036 Preserve sandbox restrictions across symlink aliases @viyatb-oai #68038 Tag MCP discovery metrics with the session protocol flag and transport @tsarlandie-oai #68042 Report remote plugin archive down"
       }
     ],
     "text_sample": "Releases · openai/codex · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Univ"
@@ -703,7 +679,7 @@
     "title": "ChatGPT Release Notes",
     "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
     "type": "official",
-    "fetched_at": "20261221T052229Z",
+    "fetched_at": "20261222T063530Z",
     "status": 200,
     "error": null,
     "page_title": "ChatGPT release notes | OpenAI Help Center",
@@ -714,7 +690,7 @@
       },
       {
         "keyword": "ChatGPT",
-        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 2 days ago December 18, 2026 Live 1.2, video, and screen sharing"
+        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 3 days ago December 18, 2026 Live 1.2, video, and screen sharing"
       },
       {
         "keyword": "agent",
@@ -746,7 +722,7 @@
       },
       {
         "keyword": "IDE",
-        "excerpt": "lease notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 2 days ago December 18, 2026 Live 1.2, video, and screen sharing in ChatGPT Voice We’re rolling out Live 1.2 in ChatGPT Voice. On Free and Go, you can use it for audio-only conversations in ChatGPT on the web, on desktop, and in the iOS and Android apps. On Plus and all Pro plans, Live 1.2 also powers audio in Work. On"
+        "excerpt": "lease notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 3 days ago December 18, 2026 Live 1.2, video, and screen sharing in ChatGPT Voice We’re rolling out Live 1.2 in ChatGPT Voice. On Free and Go, you can use it for audio-only conversations in ChatGPT on the web, on desktop, and in the iOS and Android apps. On Plus and all Pro plans, Live 1.2 also powers audio in Work. On"
       },
       {
         "keyword": "GitHub",
@@ -774,7 +750,7 @@
       },
       {
         "keyword": "release",
-        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 2 days ago December 18, 2026 Live 1.2, video, and screen sharing in ChatG"
+        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 3 days ago December 18, 2026 Live 1.2, video, and screen sharing in ChatG"
       },
       {
         "keyword": "developer",
@@ -801,14 +777,14 @@
         "excerpt": "It is not available for Enterprise, Edu, or Healthcare workspaces, or in any workspace that requires single sign-on. Standard multi-factor authentication works, but you can’t currently sign in with Advanced Account Security turned on. We are working to make the app available to more users in the future. Use Reminders, Contacts, Home and Alarms on iPhone ChatGPT Plus and Pro users on iPhone can ask ChatGPT to look up"
       }
     ],
-    "text_sample": "ChatGPT release notes | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 2 days ago December 18, 2026 Live 1.2, video, and screen sharing in ChatGPT Voice We’re rolling out Live 1.2 in ChatGPT Voice. On Free and Go, you can use it for audio-only conversations in ChatGPT on the web, on desktop, and in the iOS and Android apps. On Plus and all Pro plans, Live 1.2 also powers audio in Work. On Plus and Pro, you can share your camera or screen while you talk in Chat or Work. Sharing is available only in the ChatGPT apps for iOS and Android. For example, show ChatGPT a menu as you flip through it and ask it to find vegetarian options. Update to the latest ChatGPT app to get started. We’re also adding 15 new voices across eligible plans, including Free and Go. Turning on video won’t use up your allowance any faster for Plus, Pro, and Business users. Learn more about ChatGPT Voice . Support for Intel-based Macs ends January 15, 2027 On January 15, 2027, OpenAI will end official support for the ChatGPT desktop app, the Codex CLI (including codex exec ), and the Codex IDE extension on Intel-based Macs. Existing installations will not be disabled. Check which processor your Mac uses to see how this change affects you. If your Mac already has Apple "
+    "text_sample": "ChatGPT release notes | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 3 days ago December 18, 2026 Live 1.2, video, and screen sharing in ChatGPT Voice We’re rolling out Live 1.2 in ChatGPT Voice. On Free and Go, you can use it for audio-only conversations in ChatGPT on the web, on desktop, and in the iOS and Android apps. On Plus and all Pro plans, Live 1.2 also powers audio in Work. On Plus and Pro, you can share your camera or screen while you talk in Chat or Work. Sharing is available only in the ChatGPT apps for iOS and Android. For example, show ChatGPT a menu as you flip through it and ask it to find vegetarian options. Update to the latest ChatGPT app to get started. We’re also adding 15 new voices across eligible plans, including Free and Go. Turning on video won’t use up your allowance any faster for Plus, Pro, and Business users. Learn more about ChatGPT Voice . Support for Intel-based Macs ends January 15, 2027 On January 15, 2027, OpenAI will end official support for the ChatGPT desktop app, the Codex CLI (including codex exec ), and the Codex IDE extension on Intel-based Macs. Existing installations will not be disabled. Check which processor your Mac uses to see how this change affects you. If your Mac already has Apple "
   },
   {
     "id": "openai_news",
     "title": "OpenAI News",
     "url": "https://openai.com/news/",
     "type": "industry",
-    "fetched_at": "20261221T052229Z",
+    "fetched_at": "20261222T063530Z",
     "status": 200,
     "error": null,
     "page_title": "OpenAI News | OpenAI",
@@ -823,11 +799,11 @@
       },
       {
         "keyword": "agent",
-        "excerpt": "Adoption Applied AI All Filter Sort Switch cards to show Media Switch cards to hide Media Staying in the loop: Measuring human oversight of agent-mediated AI research Research Dec 18, 2026 How we built Intelligent UI in ChatGPT Engineering Dec 18, 2026 Introducing GPT-Live-1.2 with full-duplex video Release Dec 18, 2026 Market beyond your means Product Dec 18, 2026 The judgement bubble Intelligence Age Dec 15, 2026 D"
+        "excerpt": "ation Dec 21, 2026 (opens in a new window) Introducing GPT-6.2 Cyber Product Dec 21, 2026 Staying in the loop: Measuring human oversight of agent-mediated AI research Research Dec 18, 2026 How we built Intelligent UI in ChatGPT Engineering Dec 18, 2026 Introducing GPT-Live-1.2 with full-duplex video Release Dec 18, 2026 Market beyond your means Product Dec 18, 2026 The judgement bubble Intelligence Age Dec 15, 2026 L"
       },
       {
         "keyword": "IDE",
-        "excerpt": "neering Science Security Intelligence Age Global Affairs AI Adoption Applied AI All Filter Sort Switch cards to show Media Switch cards to hide Media Staying in the loop: Measuring human oversight of agent-mediated AI research Research Dec 18, 2026 How we built Intelligent UI in ChatGPT Engineering Dec 18, 2026 Introducing GPT-Live-1.2 with full-duplex video Release Dec 18, 2026 Market beyond your means Product Dec 1"
+        "excerpt": "neering Science Security Intelligence Age Global Affairs AI Adoption Applied AI All Filter Sort Switch cards to show Media Switch cards to hide Media Introducing OpenAI Voyager Release Dec 21, 2026 GPT-Ada helps physicists make progress on decades-old problems Science Dec 21, 2026 Addendum to GPT‑6.3 Astra System Card: GPT‑Ada Publication Dec 21, 2026 (opens in a new window) Introducing GPT-6.2 Cyber Product Dec 21,"
       },
       {
         "keyword": "plugins",
@@ -839,21 +815,21 @@
       },
       {
         "keyword": "release",
-        "excerpt": "earch Research Dec 18, 2026 How we built Intelligent UI in ChatGPT Engineering Dec 18, 2026 Introducing GPT-Live-1.2 with full-duplex video Release Dec 18, 2026 Market beyond your means Product Dec 18, 2026 The judgement bubble Intelligence Age Dec 15, 2026 Dynamic Weird Machine Programming Research Dec 15, 2026 AI use is accelerating. So is the gap between companies. Company Dec 15, 2026 Meet Skydive Product Dec 14,"
+        "excerpt": "Age Global Affairs AI Adoption Applied AI All Filter Sort Switch cards to show Media Switch cards to hide Media Introducing OpenAI Voyager Release Dec 21, 2026 GPT-Ada helps physicists make progress on decades-old problems Science Dec 21, 2026 Addendum to GPT‑6.3 Astra System Card: GPT‑Ada Publication Dec 21, 2026 (opens in a new window) Introducing GPT-6.2 Cyber Product Dec 21, 2026 Staying in the loop: Measuring h"
       },
       {
         "keyword": "developer",
         "excerpt": "OpenAI News | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI All Company Research Product Safety and Alignment Eng"
       }
     ],
-    "text_sample": "OpenAI News | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI All Company Research Product Safety and Alignment Engineering Science Security Intelligence Age Global Affairs AI Adoption Applied AI All Filter Sort Switch cards to show Media Switch cards to hide Media Staying in the loop: Measuring human oversight of agent-mediated AI research Research Dec 18, 2026 How we built Intelligent UI in ChatGPT Engineering Dec 18, 2026 Introducing GPT-Live-1.2 with full-duplex video Release Dec 18, 2026 Market beyond your means Product Dec 18, 2026 The judgement bubble Intelligence Age Dec 15, 2026 Dynamic Weird Machine Programming Research Dec 15, 2026 AI use is accelerating. So is the gap between companies. Company Dec 15, 2026 Meet Skydive Product Dec 14, 2026 Preserving human understanding in the age of superintelligence Company Dec 14, 2026 Load more Research Research Research Index Research Overview Economic Research Latest Advancements Latest Advancements GPT-6.3 Astra GPT-6.2 GPT-6.1 Sol GPT-6 Astra Safety Safety Deployment Safety (opens in a new window) Security & Privacy Trust & Transparency Products Products ChatGPT (opens in a new window) ChatGPT "
+    "text_sample": "OpenAI News | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI All Company Research Product Safety and Alignment Engineering Science Security Intelligence Age Global Affairs AI Adoption Applied AI All Filter Sort Switch cards to show Media Switch cards to hide Media Introducing OpenAI Voyager Release Dec 21, 2026 GPT-Ada helps physicists make progress on decades-old problems Science Dec 21, 2026 Addendum to GPT‑6.3 Astra System Card: GPT‑Ada Publication Dec 21, 2026 (opens in a new window) Introducing GPT-6.2 Cyber Product Dec 21, 2026 Staying in the loop: Measuring human oversight of agent-mediated AI research Research Dec 18, 2026 How we built Intelligent UI in ChatGPT Engineering Dec 18, 2026 Introducing GPT-Live-1.2 with full-duplex video Release Dec 18, 2026 Market beyond your means Product Dec 18, 2026 The judgement bubble Intelligence Age Dec 15, 2026 Load more Research Research Research Index Research Overview Economic Research Latest Advancements Latest Advancements GPT-6.3 Astra GPT-6.2 GPT-6.1 Sol GPT-6 Astra Safety Safety Deployment Safety (opens in a new window) Security & Privacy Trust & Transparency Products Products ChatGPT (opens in"
   },
   {
     "id": "openai_research",
     "title": "OpenAI Research",
     "url": "https://openai.com/research/",
     "type": "industry",
-    "fetched_at": "20261221T052229Z",
+    "fetched_at": "20261222T063530Z",
     "status": 200,
     "error": null,
     "page_title": "Research | OpenAI",
@@ -894,18 +870,18 @@
     "title": "GitHub AI & ML Blog",
     "url": "https://github.blog/ai-and-ml/",
     "type": "industry",
-    "fetched_at": "20261221T052229Z",
+    "fetched_at": "20261222T063530Z",
     "status": 200,
     "error": null,
     "page_title": "The latest on AI & ML - The GitHub Blog",
     "hits": [
       {
         "keyword": "agent",
-        "excerpt": "ove the skills you use every day. Ronnie Geraghty , Kay Venkatrajan · December 16, 2026 How GitHub Copilot Fusion can save energy on coding agent tasks In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. Paull Young , Felipe Oviedo · December 15, 2026 Creative coding from algoraves to quantum computing We sat down w"
+        "excerpt": "ove the skills you use every day. Ronnie Geraghty , Kay Venkatrajan · December 16, 2026 How GitHub Copilot Fusion can save energy on coding agent tasks In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. Paull Young , Felipe Oviedo · December 15, 2026 We do newsletters, too Discover tips, technical guides, and best"
       },
       {
         "keyword": "agents",
-        "excerpt": "targeted advertising and campaign effectiveness. See the GitHub Privacy Statement for more details. Latest Copilot Fusion: #1 among coding agents, at one-third the cost Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. GitHub Staff · December 7, 2026 More agents, fe"
+        "excerpt": "per Char Stiles to discuss what it means to keep learning without limiting yourself. GPS · December 9, 2026 Copilot Fusion: #1 among coding agents, at one-third the cost Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. GitHub Staff · December 7, 2026 More agents, fe"
       },
       {
         "keyword": "automation",
@@ -933,7 +909,7 @@
       },
       {
         "keyword": "model",
-        "excerpt": "uides on GitHub’s own AI coding tool, GitHub Copilot, check out GitHub's official documentation. Featured How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. Cami Williams · December 17, 2026 How to use eva"
+        "excerpt": "they work, what they automate, and how you can build a skill of your own. Ashley Wolf · December 21, 2026 How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. Cami Williams · December 17, 2026 How to use eva"
       },
       {
         "keyword": "developer",
@@ -941,7 +917,7 @@
       },
       {
         "keyword": "workflow",
-        "excerpt": "Privacy Statement for more details. Latest Copilot Fusion: #1 among coding agents, at one-third the cost Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. GitHub Staff · December 7, 2026 More agents, fewer blind spots: Inside GitHub Copilot code review How Copilot co"
+        "excerpt": "limiting yourself. GPS · December 9, 2026 Copilot Fusion: #1 among coding agents, at one-third the cost Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. GitHub Staff · December 7, 2026 More agents, fewer blind spots: Inside GitHub Copilot code review How Copilot co"
       }
     ],
     "text_sample": "The latest on AI & ML - The GitHub Blog Skip to content / Blog Changelog Docs Customer stories Try GitHub Copilot app See what's new Open menu Close menu Categories AI & ML AI & ML Developer skills Developer skills Engineering Engineering Enterprise software Enterprise software News & insights News & insights Open Source Open Source Security Security Changelog Docs Customer stories See what's new Try GitHub Copilot app Back AI & ML Learn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry. Generative AI Learn how to build with generative AI. GitHub Copilot Change how you work with GitHub Copilot. LLMs Everything developers need to know about LLMs. Machine learning Machine learning tips, tricks, and best practices. Developer skills Resources for developers to grow in their skills and careers. Application development Insights and best practices for building apps. Career growth Tips & tricks to grow as a professional developer. GitHub Improve how you use GitHub at work. GitHub Education Learn how to move into your first professional role. Programming languages & frameworks Stay current on what’s new (or new again). Engineering Get an inside look at how we’re building the home for all developers. Architecture & optimization Discover how we deliver a performant and highly available experience across the GitHub platform. Engineering p"
@@ -951,7 +927,7 @@
     "title": "GitHub Changelog",
     "url": "https://github.blog/changelog/",
     "type": "industry",
-    "fetched_at": "20261221T052229Z",
+    "fetched_at": "20261222T063530Z",
     "status": 200,
     "error": null,
     "page_title": "GitHub Changelog",
@@ -1010,11 +986,11 @@
       },
       {
         "keyword": "model",
-        "excerpt": "Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.18 Retired GitHub Copilot models deprecated on December 18, 2026 Copilot DEC.18 Release GitHub Apps now trust Actions workflows as credentials × Actions Ecosystem and Accessibility Application Security … +2 DEC.18 Release Gemini Helium in GitHub Copilot Copilot DEC.18 Improvement AI Scan adds alerts for w"
+        "excerpt": "GitHub Copilot Copilot DEC.21 Release Code scanning webhook for completed SARIF uploads Application Security DEC.18 Retired GitHub Copilot models deprecated on December 18, 2026 Copilot DEC.18 Release GitHub Apps now trust Actions workflows as credentials × Actions Ecosystem and Accessibility Application Security … +2 DEC.18 Release Gemini Helium in GitHub Copilot Copilot DEC.18 Improvement AI Scan adds alerts for w"
       },
       {
         "keyword": "release",
-        "excerpt": "log Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.18 Retired GitHub Copilot models deprecated on December 18, 2026 Copilot DEC.18 Release GitHub Apps now trust Actions workflows as credentials × Actions Ecosystem and Accessibility Application Securit"
+        "excerpt": "log Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.21 Improvement Email notification fixes on github.com Community Engagement DEC.21 Release Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot Copilot DEC.21 Improvement Issue timeline preview on b"
       },
       {
         "keyword": "developer",
@@ -1026,11 +1002,11 @@
       },
       {
         "keyword": "Claude",
-        "excerpt": "Accessibility November 2026 NOV.30 Retired Deprecating redirect URI fragments for OAuth and GitHub Apps Application Security NOV.30 Retired Claude Opus 4.8 (fast) deprecated on November 30, 2026 Copilot NOV.30 Release Automation and more in GitHub Copilot for JetBrains Copilot NOV.30 Improvement GitHub Code Quality enablement and disablement fixes × Application Security Enterprise Management Tools … +1 NOV.30 Release"
+        "excerpt": "ments Retired Filters Clear all December 2026 DEC.21 Improvement Email notification fixes on github.com Community Engagement DEC.21 Release Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot Copilot DEC.21 Improvement Issue timeline preview on by default and draft issue status Projects and Issues DEC.21 Release GPT-Ada is now in private preview for GitHub Copilot Copilot DEC.21 Release Code scanning webhook for"
       },
       {
         "keyword": "workflow",
-        "excerpt": "all December 2026 DEC.18 Retired GitHub Copilot models deprecated on December 18, 2026 Copilot DEC.18 Release GitHub Apps now trust Actions workflows as credentials × Actions Ecosystem and Accessibility Application Security … +2 DEC.18 Release Gemini Helium in GitHub Copilot Copilot DEC.18 Improvement AI Scan adds alerts for weak and classical cryptography Application Security DEC.18 Improvement Separate policy for C"
+        "excerpt": "lication Security DEC.18 Retired GitHub Copilot models deprecated on December 18, 2026 Copilot DEC.18 Release GitHub Apps now trust Actions workflows as credentials × Actions Ecosystem and Accessibility Application Security … +2 DEC.18 Release Gemini Helium in GitHub Copilot Copilot DEC.18 Improvement AI Scan adds alerts for weak and classical cryptography Application Security DEC.18 Improvement Separate policy for C"
       },
       {
         "keyword": "computer use",
@@ -1049,14 +1025,14 @@
         "excerpt": "provement CodeQL 2.27.5/6 improves precision and updates bundled JDK Application Security DEC.4 Improvement GitHub Copilot server-to-server authentication is now generally available Copilot DEC.4 Improvement Pull request Overview updates for comments and reviews Collaboration Tools DEC.3 Release Copilot code review: Dependency vulnerability and license compliance scans × Copilot Supply Chain Security … +1 DEC.3 Relea"
       }
     ],
-    "text_sample": "GitHub Changelog Skip to content / Blog Changelog Docs Customer stories Try GitHub Copilot app See what's new Open menu Close menu Changelog Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.18 Retired GitHub Copilot models deprecated on December 18, 2026 Copilot DEC.18 Release GitHub Apps now trust Actions workflows as credentials × Actions Ecosystem and Accessibility Application Security … +2 DEC.18 Release Gemini Helium in GitHub Copilot Copilot DEC.18 Improvement AI Scan adds alerts for weak and classical cryptography Application Security DEC.18 Improvement Separate policy for Copilot in GitHub Mobile × Copilot Platform Governance … +1 DEC.18 Improvement Corrected VS Code agent counts in Copilot usage metrics × Copilot Enterprise Management Tools Account Management … +2 DEC.18 Improvement GitHub Copilot app versions now available in the usage metrics API × Copilot Enterprise Management Tools Account Management … +2 DEC.17 Improvement List GitHub Code Quality findings with the GitHub MCP server Application Security DEC.17 Improvement Rerun checks and manage reviews from pull request Overview Collaboration Tools DEC.17 Release Customize GitHub Copilot in the cloud with dotfiles Copilot DEC.17 Improvement Secret r"
+    "text_sample": "GitHub Changelog Skip to content / Blog Changelog Docs Customer stories Try GitHub Copilot app See what's new Open menu Close menu Changelog Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.21 Improvement Email notification fixes on github.com Community Engagement DEC.21 Release Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot Copilot DEC.21 Improvement Issue timeline preview on by default and draft issue status Projects and Issues DEC.21 Release GPT-Ada is now in private preview for GitHub Copilot Copilot DEC.21 Release Code scanning webhook for completed SARIF uploads Application Security DEC.18 Retired GitHub Copilot models deprecated on December 18, 2026 Copilot DEC.18 Release GitHub Apps now trust Actions workflows as credentials × Actions Ecosystem and Accessibility Application Security … +2 DEC.18 Release Gemini Helium in GitHub Copilot Copilot DEC.18 Improvement AI Scan adds alerts for weak and classical cryptography Application Security DEC.18 Improvement Separate policy for Copilot in GitHub Mobile × Copilot Platform Governance … +1 DEC.18 Improvement Corrected VS Code agent counts in Copilot usage metrics × Copilot Enterprise Management Tools Account Management … +2 DEC.18 Improvement GitHub Copi"
   },
   {
     "id": "anthropic_news",
     "title": "Anthropic News",
     "url": "https://www.anthropic.com/news",
     "type": "industry",
-    "fetched_at": "20261221T052229Z",
+    "fetched_at": "20261222T063530Z",
     "status": 200,
     "error": null,
     "page_title": "Newsroom \\ Anthropic",
@@ -1079,7 +1055,7 @@
       },
       {
         "keyword": "IDE",
-        "excerpt": "a for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them. Announcements Dec 10, 2026 Updating the alignment and AI R&D risk assessments from our August Risk Report We’re publishing two updates to our August 2026 Risk Report, on catast"
+        "excerpt": "a for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them. Announcements Dec 5, 2026 Joint statement from Anthropic and OpenAI on recent advances in cryptography We&#x27;re publishing a joint statement with OpenAI on recent advances in"
       },
       {
         "keyword": "GitHub",
@@ -1091,40 +1067,36 @@
       },
       {
         "keyword": "model",
-        "excerpt": "nt statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government&#x27;s call to move quickly to post-quantum standards. Scaling laws Dec 4, 2026 Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of usi"
+        "excerpt": "Try Claude News Latest news December 22, 2026 Announcements Dec 21, 2026 Introducing Claude Opus 5.6 and Claude Sonnet 5.6 More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes. Science Dec 17, 2026 Introducing Claude Conjectu"
       },
       {
         "keyword": "release",
-        "excerpt": "ing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government&#x27;s call to move quickly to post-quantum standards. Scaling laws Dec 4, 2026 Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbac"
-      },
-      {
-        "keyword": "developer",
-        "excerpt": "ernment to advance safe, responsible AI adoption. Strengthening our defenses against distillation attacks Illicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%. Safeguards Oct 12, 2026 Oct 12, 2026 Safeguards Strengthening our defenses against distillation attacks Il"
+        "excerpt": "ing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government&#x27;s call to move quickly to post-quantum standards. Alignment Dec 21, 2026 Sharing our current approach to aligning Claude We’re publishing two technical reports on our process for alignment. One provides an overview of our"
       },
       {
         "keyword": "Claude",
-        "excerpt": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 21, 2026 Science Dec 17, 2026 Introducing Claude Conjectures Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’"
+        "excerpt": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 22, 2026 Announcements Dec 21, 2026 Introducing Claude Opus 5.6 and Claude Sonnet 5.6 More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and"
       },
       {
         "keyword": "workflow",
         "excerpt": "ing Agent Skills to the Agentic AI Foundation We’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025. Product Oct 22, 2026 Oct 22, 2026 Product Donating Agent Skills to the Age"
       }
     ],
-    "text_sample": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 21, 2026 Science Dec 17, 2026 Introducing Claude Conjectures Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them. Announcements Dec 10, 2026 Updating the alignment and AI R&D risk assessments from our August Risk Report We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development. Announcements Dec 5, 2026 Joint statement from Anthropic and OpenAI on recent advances in cryptography We&#x27;re publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government&#x27;s call to move quickly to post-quantum standards. Scaling laws Dec 4, 2026 Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI. Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude "
+    "text_sample": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 22, 2026 Announcements Dec 21, 2026 Introducing Claude Opus 5.6 and Claude Sonnet 5.6 More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes. Science Dec 17, 2026 Introducing Claude Conjectures Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them. Announcements Dec 5, 2026 Joint statement from Anthropic and OpenAI on recent advances in cryptography We&#x27;re publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government&#x27;s call to move quickly to post-quantum standards. Alignment Dec 21, 2026 Sharing our current approach to aligning Claude We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and"
   },
   {
     "id": "google_ai_developers",
     "title": "Google AI Developers Blog",
     "url": "https://developers.googleblog.com/en/search/?query=Gemini",
     "type": "industry",
-    "fetched_at": "20261221T052229Z",
+    "fetched_at": "20261222T063530Z",
     "status": 200,
     "error": null,
     "page_title": "Search - Google Developers Blog",
     "hits": [
       {
         "keyword": "agent",
-        "excerpt": "as Matter Pay Play Search Smart Home TensorFlow TV Wallet Wear OS Workspace Technology Select all AI Cloud Mobile Web DEC. 18, 2026 / AI Go agentic across robotics domains with Gemini Helium and Google Antigravity We expand Google Antigravity&#x27;s robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium. DE"
+        "excerpt": "e Technology Select all AI Cloud Mobile Web DEC. 21, 2026 / Mobile Using decision models with A2UI A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent... DEC. 18, 2026 / AI Go agentic across robotics domains with Gemini Helium and Google Antigravity We expand Google Antigravity&#x27;s robotics support across domains, from planning and control, simulation, hardware desi"
       },
       {
         "keyword": "agents",
@@ -1132,7 +1104,7 @@
       },
       {
         "keyword": "Chrome",
-        "excerpt": "ment/Agile Q&A Release Notes Solutions Solve Testing TotT Tutorials Product Select all Ads AI Edge Android Angular AR Assistant Auto Checks Chrome OS Chrome Web Cloud DeepMind Design Engineering Firebase Flutter Gemini Gemma Geo Go Google AI Studio Google Labs Google Pay IDX Kaggle Keras Matter Pay Play Search Smart Home TensorFlow TV Wallet Wear OS Workspace Technology Select all AI Cloud Mobile Web DEC. 18, 2026 /"
+        "excerpt": "ment/Agile Q&A Release Notes Solutions Solve Testing TotT Tutorials Product Select all Ads AI Edge Android Angular AR Assistant Auto Checks Chrome OS Chrome Web Cloud DeepMind Design Engineering Firebase Flutter Gemini Gemma Geo Go Google AI Studio Google Labs Google Pay IDX Kaggle Keras Matter Pay Play Search Smart Home TensorFlow TV Wallet Wear OS Workspace Technology Select all AI Cloud Mobile Web DEC. 21, 2026 /"
       },
       {
         "keyword": "CLI",
@@ -1148,7 +1120,7 @@
       },
       {
         "keyword": "model",
-        "excerpt": "aphs, the release builds on recent enterprise additions including Spring AI and Spring Boot integration that works both ways (use Spring AI models and tools inside ADK agents, and run ADK agents inside Spring Boot apps), Gemini context caching, MCP and A2A enhancements, and Dev UI workflow graph visualization. DEC. 14, 2026 / AI Tuning evaluation metrics to your agent&#x27;s domain Built-in AutoRaters give you zero-s"
+        "excerpt": "ay Search Smart Home TensorFlow TV Wallet Wear OS Workspace Technology Select all AI Cloud Mobile Web DEC. 21, 2026 / Mobile Using decision models with A2UI A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent... DEC. 18, 2026 / AI Go agentic across robotics domains with Gemini Helium and Google Antigravity We expand Google Antigravity&#x27;s robotics support across dom"
       },
       {
         "keyword": "release",
@@ -1156,21 +1128,17 @@
       },
       {
         "keyword": "developer",
-        "excerpt": "Search - Google Developers Blog Community/Events Learn Blog YouTube Search Community/Events Learn Blog YouTube Search for \"Gemini\" 284 results Clear filters Filter by Content Type Select all Announcements Beginner Best Practices Business and Leadership Case Studies Code Health Community Document"
+        "excerpt": "Search - Google Developers Blog Community/Events Learn Blog YouTube Search Community/Events Learn Blog YouTube Search for \"Gemini\" 285 results Clear filters Filter by Content Type Select all Announcements Beginner Best Practices Business and Leadership Case Studies Code Health Community Document"
       },
       {
         "keyword": "Gemini",
-        "excerpt": "Search - Google Developers Blog Community/Events Learn Blog YouTube Search Community/Events Learn Blog YouTube Search for \"Gemini\" 284 results Clear filters Filter by Content Type Select all Announcements Beginner Best Practices Business and Leadership Case Studies Code Health Community Documentation Events Explore Hard How-To Guides Industry Trends Influence Intermediate Learn Performance Problem-So"
-      },
-      {
-        "keyword": "Claude",
-        "excerpt": "d human-in-the-loop checkpoints. Alongside workflow graphs, the release includes bidirectional live streaming (Runner.runLive), first-party Claude, OpenAI, and Spring AI adapters, EnvironmentToolset, OpenTelemetry tracing, and Dev UI graph visualization. Previous Next Filter Clear filters Content Type Select all Announcements Beginner Best Practices Business and Leadership Case Studies Code Health Community Documenta"
+        "excerpt": "Search - Google Developers Blog Community/Events Learn Blog YouTube Search Community/Events Learn Blog YouTube Search for \"Gemini\" 285 results Clear filters Filter by Content Type Select all Announcements Beginner Best Practices Business and Leadership Case Studies Code Health Community Documentation Events Explore Hard How-To Guides Industry Trends Influence Intermediate Learn Performance Problem-So"
       },
       {
         "keyword": "workflow",
         "excerpt": "ectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows. It details closed-loop evaluation architectures, safety gates, and engineering trade-offs for deploying governed, self-evolving agents on the Gemini Agent Platform. Developers learn how to build bounded feedback loops that continuously optimize runtime prompts, code, a"
       }
     ],
-    "text_sample": "Search - Google Developers Blog Community/Events Learn Blog YouTube Search Community/Events Learn Blog YouTube Search for \"Gemini\" 284 results Clear filters Filter by Content Type Select all Announcements Beginner Best Practices Business and Leadership Case Studies Code Health Community Documentation Events Explore Hard How-To Guides Industry Trends Influence Intermediate Learn Performance Problem-Solving Project Management/Agile Q&A Release Notes Solutions Solve Testing TotT Tutorials Product Select all Ads AI Edge Android Angular AR Assistant Auto Checks Chrome OS Chrome Web Cloud DeepMind Design Engineering Firebase Flutter Gemini Gemma Geo Go Google AI Studio Google Labs Google Pay IDX Kaggle Keras Matter Pay Play Search Smart Home TensorFlow TV Wallet Wear OS Workspace Technology Select all AI Cloud Mobile Web DEC. 18, 2026 / AI Go agentic across robotics domains with Gemini Helium and Google Antigravity We expand Google Antigravity&#x27;s robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium. DEC. 18, 2026 / AI Self evolving AI in practice: Six emerging enterprise patterns This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and "
+    "text_sample": "Search - Google Developers Blog Community/Events Learn Blog YouTube Search Community/Events Learn Blog YouTube Search for \"Gemini\" 285 results Clear filters Filter by Content Type Select all Announcements Beginner Best Practices Business and Leadership Case Studies Code Health Community Documentation Events Explore Hard How-To Guides Industry Trends Influence Intermediate Learn Performance Problem-Solving Project Management/Agile Q&A Release Notes Solutions Solve Testing TotT Tutorials Product Select all Ads AI Edge Android Angular AR Assistant Auto Checks Chrome OS Chrome Web Cloud DeepMind Design Engineering Firebase Flutter Gemini Gemma Geo Go Google AI Studio Google Labs Google Pay IDX Kaggle Keras Matter Pay Play Search Smart Home TensorFlow TV Wallet Wear OS Workspace Technology Select all AI Cloud Mobile Web DEC. 21, 2026 / Mobile Using decision models with A2UI A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent... DEC. 18, 2026 / AI Go agentic across robotics domains with Gemini Helium and Google Antigravity We expand Google Antigravity&#x27;s robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium. DEC. 18, 2026 / AI Self evolving AI in practice: Six emerging enterprise patterns This post examines recursive sel"
   }
 ]
