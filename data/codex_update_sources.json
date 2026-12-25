@@ -4,7 +4,7 @@
     "title": "Codex Changelog",
     "url": "https://developers.openai.com/codex/changelog",
     "type": "official",
-    "fetched_at": "20261224T055508Z",
+    "fetched_at": "20261225T054832Z",
     "status": 200,
     "error": null,
     "page_title": "ChatGPT & Codex changelog | ChatGPT Learn",
@@ -109,7 +109,7 @@
     "title": "Codex App",
     "url": "https://developers.openai.com/codex/app",
     "type": "official",
-    "fetched_at": "20261224T055508Z",
+    "fetched_at": "20261225T054832Z",
     "status": 200,
     "error": null,
     "page_title": "ChatGPT desktop app | ChatGPT Learn",
@@ -214,7 +214,7 @@
     "title": "Codex CLI",
     "url": "https://developers.openai.com/codex/cli",
     "type": "official",
-    "fetched_at": "20261224T055508Z",
+    "fetched_at": "20261225T054832Z",
     "status": 200,
     "error": null,
     "page_title": "Codex CLI | ChatGPT Learn",
@@ -319,7 +319,7 @@
     "title": "Codex IDE",
     "url": "https://developers.openai.com/codex/ide",
     "type": "official",
-    "fetched_at": "20261224T055508Z",
+    "fetched_at": "20261225T054832Z",
     "status": 200,
     "error": null,
     "page_title": "Codex IDE extension | ChatGPT Learn",
@@ -424,7 +424,7 @@
     "title": "Codex Authentication",
     "url": "https://developers.openai.com/codex/auth",
     "type": "official",
-    "fetched_at": "20261224T055508Z",
+    "fetched_at": "20261225T054832Z",
     "status": 200,
     "error": null,
     "page_title": "Authentication | ChatGPT Learn",
@@ -529,7 +529,7 @@
     "title": "Codex Config Reference",
     "url": "https://developers.openai.com/codex/config-reference",
     "type": "official",
-    "fetched_at": "20261224T055508Z",
+    "fetched_at": "20261225T054832Z",
     "status": 200,
     "error": null,
     "page_title": "Configuration Reference | ChatGPT Learn",
@@ -638,7 +638,7 @@
     "title": "openai/codex Releases",
     "url": "https://github.com/openai/codex/releases",
     "type": "github",
-    "fetched_at": "20261224T055508Z",
+    "fetched_at": "20261225T054832Z",
     "status": 200,
     "error": null,
     "page_title": "Releases · openai/codex · GitHub",
@@ -669,7 +669,7 @@
       },
       {
         "keyword": "IDE",
-        "excerpt": "alpha.14 0.180.0 0.181.0-alpha.9 0.181.0-alpha.8 0.181.0-alpha.7 0.181.0-alpha.6 0.181.0-alpha.5 0.181.0-alpha.4 0.181.0-alpha.13 Collapse sidebar Releases --> Releases · openai/codex 0.181.0-alpha.15 0.181.0-alpha.15 Pre-release Pre-release Compare Choose a tag to compare Sorry, something went wrong. Filter Loading Sorry, something went wrong. Uh oh! There was an error while loading. Please reload this page . No res"
+        "excerpt": "21 0.181.0-alpha.20 0.181.0-alpha.19 0.181.0-alpha.18 0.181.0-alpha.17 0.181.0-alpha.16 0.181.0-alpha.15 0.181.0-alpha.14 0.180.0 Collapse sidebar Releases --> Releases · openai/codex 0.181.0-alpha.22 0.181.0-alpha.22 Pre-release Pre-release Compare Choose a tag to compare Sorry, something went wrong. Filter Loading Sorry, something went wrong. Uh oh! There was an error while loading. Please reload this page . No res"
       },
       {
         "keyword": "GitHub",
@@ -715,18 +715,18 @@
     "title": "ChatGPT Release Notes",
     "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
     "type": "official",
-    "fetched_at": "20261224T055508Z",
+    "fetched_at": "20261225T054832Z",
     "status": 200,
     "error": null,
     "page_title": "ChatGPT release notes | OpenAI Help Center",
     "hits": [
       {
         "keyword": "Codex",
-        "excerpt": "s Review the latest updates and release notes for ChatGPT. Updated: 5 hours ago December 23, 2026 Add sound to your projects in ChatGPT and Codex You can now use text prompts to generate and layer realistic sound effects, ambience, instrumental music, and speech in Codex and Work in ChatGPT. Add sound to an existing project or create something new. Try asking “Add quiet rain throughout the scene and a creak when the"
+        "excerpt": "Review the latest updates and release notes for ChatGPT. Updated: 10 hours ago December 23, 2026 Add sound to your projects in ChatGPT and Codex You can now use text prompts to generate and layer realistic sound effects, ambience, instrumental music, and speech in Codex and Work in ChatGPT. Add sound to an existing project or create something new. Try asking “Add quiet rain throughout the scene and a creak when the"
       },
       {
         "keyword": "ChatGPT",
-        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 5 hours ago December 23, 2026 Add sound to your projects in ChatG"
+        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 10 hours ago December 23, 2026 Add sound to your projects in Chat"
       },
       {
         "keyword": "agent",
@@ -786,7 +786,7 @@
       },
       {
         "keyword": "release",
-        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 5 hours ago December 23, 2026 Add sound to your projects in ChatGPT and C"
+        "excerpt": "ChatGPT release notes | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 10 hours ago December 23, 2026 Add sound to your projects in ChatGPT and"
       },
       {
         "keyword": "developer",
@@ -813,14 +813,14 @@
         "excerpt": "It is not available for Enterprise, Edu, or Healthcare workspaces, or in any workspace that requires single sign-on. Standard multi-factor authentication works, but you can’t currently sign in with Advanced Account Security turned on. We are working to make the app available to more users in the future. Use Reminders, Contacts, Home and Alarms on iPhone ChatGPT Plus and Pro users on iPhone can ask ChatGPT to look up"
       }
     ],
-    "text_sample": "ChatGPT release notes | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 5 hours ago December 23, 2026 Add sound to your projects in ChatGPT and Codex You can now use text prompts to generate and layer realistic sound effects, ambience, instrumental music, and speech in Codex and Work in ChatGPT. Add sound to an existing project or create something new. Try asking “Add quiet rain throughout the scene and a creak when the door opens.” Sound generation is rolling out globally to all paid ChatGPT plans on web and desktop. In ChatGPT, higher reasoning is required. This feature isn’t currently available through the API. Learn more about generating sound in ChatGPT and Codex . December 22, 2026 Your dot can follow along in meetings With everyone’s permission, your dot can now follow along and transcribe meetings, so it can help with action items. Your dot uses your computer’s audio, so it doesn’t join the meeting as a participant. While you’re talking, you can message your dot privately to ask questions like “Did we agree to send the whole deck to the client or just the pricing slide?” Your dot can also offer to help with things you’ve promised to do. For example, if you say you’ll send the updated pricing audit by Friday, it can follow up proa"
+    "text_sample": "ChatGPT release notes | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT ChatGPT release notes ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 10 hours ago December 23, 2026 Add sound to your projects in ChatGPT and Codex You can now use text prompts to generate and layer realistic sound effects, ambience, instrumental music, and speech in Codex and Work in ChatGPT. Add sound to an existing project or create something new. Try asking “Add quiet rain throughout the scene and a creak when the door opens.” Sound generation is rolling out globally to all paid ChatGPT plans on web and desktop. In ChatGPT, higher reasoning is required. This feature isn’t currently available through the API. Learn more about generating sound in ChatGPT and Codex . December 22, 2026 Your dot can follow along in meetings With everyone’s permission, your dot can now follow along and transcribe meetings, so it can help with action items. Your dot uses your computer’s audio, so it doesn’t join the meeting as a participant. While you’re talking, you can message your dot privately to ask questions like “Did we agree to send the whole deck to the client or just the pricing slide?” Your dot can also offer to help with things you’ve promised to do. For example, if you say you’ll send the updated pricing audit by Friday, it can follow up pro"
   },
   {
     "id": "openai_news",
     "title": "OpenAI News",
     "url": "https://openai.com/news/",
     "type": "industry",
-    "fetched_at": "20261224T055508Z",
+    "fetched_at": "20261225T054832Z",
     "status": 200,
     "error": null,
     "page_title": "OpenAI News | OpenAI",
@@ -861,7 +861,7 @@
     "title": "OpenAI Research",
     "url": "https://openai.com/research/",
     "type": "industry",
-    "fetched_at": "20261224T055508Z",
+    "fetched_at": "20261225T054832Z",
     "status": 200,
     "error": null,
     "page_title": "Research | OpenAI",
@@ -902,7 +902,7 @@
     "title": "GitHub AI & ML Blog",
     "url": "https://github.blog/ai-and-ml/",
     "type": "industry",
-    "fetched_at": "20261224T055508Z",
+    "fetched_at": "20261225T054832Z",
     "status": 200,
     "error": null,
     "page_title": "The latest on AI & ML - The GitHub Blog",
@@ -959,7 +959,7 @@
     "title": "GitHub Changelog",
     "url": "https://github.blog/changelog/",
     "type": "industry",
-    "fetched_at": "20261224T055508Z",
+    "fetched_at": "20261225T054832Z",
     "status": 200,
     "error": null,
     "page_title": "GitHub Changelog",
@@ -978,11 +978,11 @@
       },
       {
         "keyword": "automation",
-        "excerpt": "iew Collaboration Tools DEC.15 Improvement Agent Merge in the cloud adds review fixes and easier rollout Copilot DEC.15 Improvement Copilot Automations: easier sharing and new tools Copilot DEC.15 Improvement Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount × Copilot Application Security Supply Chain Security … +2 DEC.15 Release GitHub Noodles is in technical preview × Coll"
+        "excerpt": "RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.24 Release Automations cron trigger and more in Copilot for JetBrains Copilot DEC.23 Improvement Secret scanning adds CrowdStrike and GoDaddy detectors Application Security DEC.22 Improvement Secret scanning adds a detector for Confluent Application Security DEC.22 Improvement Public monito"
       },
       {
         "keyword": "automations",
-        "excerpt": "iew Collaboration Tools DEC.15 Improvement Agent Merge in the cloud adds review fixes and easier rollout Copilot DEC.15 Improvement Copilot Automations: easier sharing and new tools Copilot DEC.15 Improvement Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount × Copilot Application Security Supply Chain Security … +2 DEC.15 Release GitHub Noodles is in technical preview × Coll"
+        "excerpt": "RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.24 Release Automations cron trigger and more in Copilot for JetBrains Copilot DEC.23 Improvement Secret scanning adds CrowdStrike and GoDaddy detectors Application Security DEC.22 Improvement Secret scanning adds a detector for Confluent Application Security DEC.22 Improvement Public monito"
       },
       {
         "keyword": "browser",
@@ -1022,7 +1022,7 @@
       },
       {
         "keyword": "release",
-        "excerpt": "log Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.23 Improvement Secret scanning adds CrowdStrike and GoDaddy detectors Application Security DEC.22 Improvement Secret scanning adds a detector for Confluent Application Security DEC.22 Improvement Publ"
+        "excerpt": "log Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.24 Release Automations cron trigger and more in Copilot for JetBrains Copilot DEC.23 Improvement Secret scanning adds CrowdStrike and GoDaddy detectors Application Security DEC.22 Improvement Secret s"
       },
       {
         "keyword": "developer",
@@ -1057,14 +1057,14 @@
         "excerpt": "provement CodeQL 2.27.5/6 improves precision and updates bundled JDK Application Security DEC.4 Improvement GitHub Copilot server-to-server authentication is now generally available Copilot DEC.4 Improvement Pull request Overview updates for comments and reviews Collaboration Tools DEC.3 Release Copilot code review: Dependency vulnerability and license compliance scans × Copilot Supply Chain Security … +1 DEC.3 Relea"
       }
     ],
-    "text_sample": "GitHub Changelog Skip to content / Blog Changelog Docs Customer stories Try GitHub Copilot app See what's new Open menu Close menu Changelog Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.23 Improvement Secret scanning adds CrowdStrike and GoDaddy detectors Application Security DEC.22 Improvement Secret scanning adds a detector for Confluent Application Security DEC.22 Improvement Public monitoring adds alerts for generic patterns Application Security DEC.21 Improvement Email notification fixes on github.com Community Engagement DEC.21 Release Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot Copilot DEC.21 Improvement Issue timeline preview on by default and draft issue status Projects and Issues DEC.21 Release GPT-Ada is now in private preview for GitHub Copilot Copilot DEC.21 Release Code scanning webhook for completed SARIF uploads Application Security DEC.18 Retired GitHub Copilot models deprecated on December 18, 2026 Copilot DEC.18 Release GitHub Apps now trust Actions workflows as credentials × Actions Ecosystem and Accessibility Application Security … +2 DEC.18 Release Gemini Helium in GitHub Copilot Copilot DEC.18 Improvement AI Scan adds alerts for weak and classical cryptography Application Sec"
+    "text_sample": "GitHub Changelog Skip to content / Blog Changelog Docs Customer stories Try GitHub Copilot app See what's new Open menu Close menu Changelog Docs Customer stories See what's new Try GitHub Copilot app Back to blog Changelog Copy RSS feed URL | Follow @ghchangelog on X All New releases Improvements Announcements Retired Filters Clear all December 2026 DEC.24 Release Automations cron trigger and more in Copilot for JetBrains Copilot DEC.23 Improvement Secret scanning adds CrowdStrike and GoDaddy detectors Application Security DEC.22 Improvement Secret scanning adds a detector for Confluent Application Security DEC.22 Improvement Public monitoring adds alerts for generic patterns Application Security DEC.21 Improvement Email notification fixes on github.com Community Engagement DEC.21 Release Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot Copilot DEC.21 Improvement Issue timeline preview on by default and draft issue status Projects and Issues DEC.21 Release GPT-Ada is now in private preview for GitHub Copilot Copilot DEC.21 Release Code scanning webhook for completed SARIF uploads Application Security DEC.18 Retired GitHub Copilot models deprecated on December 18, 2026 Copilot DEC.18 Release GitHub Apps now trust Actions workflows as credentials × Actions Ecosystem and Accessibility Application Security … +2 DEC.18 Release Gemini Helium in GitHub Copilot Copilot DEC.18 I"
   },
   {
     "id": "anthropic_news",
     "title": "Anthropic News",
     "url": "https://www.anthropic.com/news",
     "type": "industry",
-    "fetched_at": "20261224T055508Z",
+    "fetched_at": "20261225T054832Z",
     "status": 200,
     "error": null,
     "page_title": "Newsroom \\ Anthropic",
@@ -1099,7 +1099,7 @@
       },
       {
         "keyword": "model",
-        "excerpt": "Try Claude News Latest news December 24, 2026 Announcements Dec 21, 2026 Introducing Claude Opus 5.6 and Claude Sonnet 5.6 More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes. Science Dec 17, 2026 Introducing Claude Conjectu"
+        "excerpt": "Try Claude News Latest news December 25, 2026 Announcements Dec 21, 2026 Introducing Claude Opus 5.6 and Claude Sonnet 5.6 More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes. Science Dec 17, 2026 Introducing Claude Conjectu"
       },
       {
         "keyword": "release",
@@ -1107,21 +1107,21 @@
       },
       {
         "keyword": "Claude",
-        "excerpt": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 24, 2026 Announcements Dec 21, 2026 Introducing Claude Opus 5.6 and Claude Sonnet 5.6 More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and"
+        "excerpt": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 25, 2026 Announcements Dec 21, 2026 Introducing Claude Opus 5.6 and Claude Sonnet 5.6 More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and"
       },
       {
         "keyword": "workflow",
         "excerpt": "ing Agent Skills to the Agentic AI Foundation We’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025. Product Oct 22, 2026 Oct 22, 2026 Product Donating Agent Skills to the Age"
       }
     ],
-    "text_sample": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 24, 2026 Announcements Dec 21, 2026 Introducing Claude Opus 5.6 and Claude Sonnet 5.6 More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes. Science Dec 17, 2026 Introducing Claude Conjectures Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them. Announcements Dec 5, 2026 Joint statement from Anthropic and OpenAI on recent advances in cryptography We&#x27;re publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government&#x27;s call to move quickly to post-quantum standards. Alignment Dec 21, 2026 Sharing our current approach to aligning Claude We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and"
+    "text_sample": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 25, 2026 Announcements Dec 21, 2026 Introducing Claude Opus 5.6 and Claude Sonnet 5.6 More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes. Science Dec 17, 2026 Introducing Claude Conjectures Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them. Announcements Dec 5, 2026 Joint statement from Anthropic and OpenAI on recent advances in cryptography We&#x27;re publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government&#x27;s call to move quickly to post-quantum standards. Alignment Dec 21, 2026 Sharing our current approach to aligning Claude We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and"
   },
   {
     "id": "google_ai_developers",
     "title": "Google AI Developers Blog",
     "url": "https://developers.googleblog.com/en/search/?query=Gemini",
     "type": "industry",
-    "fetched_at": "20261224T055508Z",
+    "fetched_at": "20261225T054832Z",
     "status": 200,
     "error": null,
     "page_title": "Search - Google Developers Blog",
